@@ -71,6 +71,39 @@ until per-stream contributions are validated.
 Large raw data (15 GB radar, 7.5 GB HRRR, 295 MB built volumes) is
 git-ignored and reproducible via the fetch/preprocess scripts.
 
+## Reproducing the data (all public sources)
+
+The repo deliberately excludes the ~23 GB of raw/processed data; every
+source is public and anonymously downloadable, and the fetch scripts ship
+with the repo:
+
+```bash
+cd pipeline
+# 1. SPC tornado labels (per-year CSV -> event-filtered parquet)
+python fetch/fetch_spc.py --event 2024-05-21_greenfield_ia
+# 2. NEXRAD Level-II from the Unidata public S3 bucket
+#    (adjust --max-files to the event window; see script help)
+python fetch/fetch_nexrad.py --event 2024-05-21_greenfield_ia
+# 3. HRRR surface fields (post-2014 events only)
+python fetch/fetch_hrrr.py --event 2024-05-21_greenfield_ia
+# 4. Radar -> 461x461 km multi-channel volumes
+python preprocess/radar_preprocess.py --radar KDMX --date 20240521 \
+    --event 2024-05-21_greenfield_ia
+# 5. Per-track HRRR environmental sampling
+python ml/env_pertrack.py
+```
+
+- Event IDs, radars, and observation windows are registered in
+  `pipeline/ml/phase2_dataset.py` (`EVENTS`).
+- `pipeline/store/manifest.jsonl` records the source URL and SHA-256 of
+  every file downloaded during development — provenance for re-fetch or
+  verification.
+- Model checkpoints and ONNX exports **are** included, so the prototype
+  (`ml/prototype_pipeline.py`) and lead-time harness run without
+  retraining.
+- Exact per-phase commands for every experiment are in the research log
+  (`pipeline/README.md`, "Repro" sections).
+
 ## Running it
 
 ```bash
