@@ -4,7 +4,7 @@ A research prototype for **severe thunderstorm observation and prediction**:
 radar-based storm-core segmentation, storm tracking, tornadic-vs-nontornadic
 discrimination features, fixed-lead-time evaluation, radar nowcasting, and a
 browser-based 3D storm viewer — built and validated on consumer AMD GPUs
-(RX 6950 XT + RX 6700 XT) with PyTorch-DirectML and ONNX Runtime on native
+(RX 6950 XT will have to test more gpus later) with PyTorch-DirectML and ONNX Runtime on native
 Windows.
 
 > **Honesty note.** This is a *research prototype*, not an operational
