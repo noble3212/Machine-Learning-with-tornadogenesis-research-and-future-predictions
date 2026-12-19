@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Severe Storm Lab — Live Supercell &amp; Tornadogenesis Simulation</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#0a0d12;font-family:"Segoe UI",system-ui,sans-serif;color:#dfe7f2}
+  #app{position:fixed;inset:0}
+  .panel{position:absolute;background:rgba(10,14,20,.82);border:1px solid #2a3547;border-radius:10px;padding:12px 14px;backdrop-filter:blur(6px)}
+  #hud{top:12px;left:12px;width:272px}
+  #hud h1{font-size:13px;margin:0 0 8px;color:#8fd0ff;letter-spacing:.4px}
+  .row{display:flex;justify-content:space-between;font-size:12px;margin:3px 0}
+  .row b{color:#ffd27f;font-weight:600}
+  #stage{font-size:12px;margin-top:6px;padding:4px 8px;border-radius:6px;background:#16324a;color:#9fd8ff;text-align:center}
+  #ctrl{top:12px;right:12px;width:252px}
+  #ctrl h2{font-size:13px;margin:0 0 8px;color:#8fd0ff}
+  .slider{margin:8px 0}
+  .slider label{display:flex;justify-content:space-between;font-size:11px;color:#aebdd2}
+  .slider input{width:100%;accent-color:#4aa3ff}
+  button{background:#1d3c5e;color:#cfe6ff;border:1px solid #35597f;border-radius:6px;padding:6px 10px;font-size:12px;cursor:pointer;margin:3px 3px 0 0}
+  button:hover{background:#28527e}
+  button.rec{background:#5e1d1d;border-color:#a33}
+  button.rec.on{background:#a33;border-color:#f66}
+  #hint{bottom:12px;left:12px;font-size:11px;color:#7f90a8;max-width:460px}
+  #recstate{color:#ff8f8f;font-size:11px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<div class="panel" id="hud">
+  <h1>LIVE SIMULATION TELEMETRY</h1>
+  <div class="row"><span>Sim time</span><b id="t-time">0.0 min</b></div>
+  <div class="row"><span>Mesocyclone &zeta;</span><b id="t-meso">0.0 &times;10&#8315;&sup3; s&#8315;&sup1;</b></div>
+  <div class="row"><span>Near-ground &zeta;</span><b id="t-ground">0.0 &times;10&#8315;&sup3; s&#8315;&sup1;</b></div>
+  <div class="row"><span>Est. peak wind</span><b id="t-wind">0 km/h</b></div>
+  <div class="row"><span>Core &chi; / radius</span><b id="t-chi">&mdash;</b></div>
+  <div class="row"><span>EF proxy</span><b id="t-ef">&mdash;</b></div>
+  <div class="row"><span>Tornado on ground</span><b id="t-on">no</b></div>
+  <div id="stage">STAGE: &mdash;</div>
+</div>
+
+<div class="panel" id="ctrl">
+  <h2>ENVIRONMENT CONTROLS</h2>
+  <div class="slider"><label>CAPE (instability) <span id="v-cape"></span></label>
+    <input id="s-cape" type="range" min="500" max="5000" step="100" value="3000"></div>
+  <div class="slider"><label>0&ndash;1 km shear / SRH <span id="v-shear"></span></label>
+    <input id="s-shear" type="range" min="5" max="40" step="1" value="20"></div>
+  <div class="slider"><label>RFD cold-pool strength <span id="v-rfd"></span></label>
+    <input id="s-rfd" type="range" min="0" max="100" step="5" value="45"></div>
+  <div class="slider"><label>Inflow moisture <span id="v-moist"></span></label>
+    <input id="s-moist" type="range" min="0" max="100" step="5" value="70"></div>
+  <div>
+    <button id="b-auto">Auto lifecycle</button>
+    <button id="b-force">Force tornadogenesis</button>
+    <button id="b-reset">Reset storm</button>
+  </div>
+  <div>
+    <button id="b-rec" class="rec">&#9679; Record</button>
+    <button id="b-json">&#8681; JSON run</button>
+    <span id="recstate"></span>
+  </div>
+</div>
+
+<div class="panel" id="hint">
+  Drag = orbit &middot; Wheel = zoom &middot; Right-drag = pan &middot; <b>Record</b> captures the live canvas to a downloadable .webm.
+  Vortex model: near-ground vorticity stretching with RFD-occlusion suppression (Markowski &amp; Richardson framework).
+</div>
+
+<script type="module">
+import * as THREE from './lib/three.module.js';
+
+/* ============================== renderer / scene ============================== */
+const app = document.getElementById('app');
+const renderer = new THREE.WebGLRenderer({antialias:true, preserveDrawingBuffer:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.setSize(innerWidth,innerHeight);
+app.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0a0d12);
+scene.fog = new THREE.Fog(0x0a0d12, 320, 950);
+
+const camera = new THREE.PerspectiveCamera(55, innerWidth/innerHeight, 0.1, 3000);
+
+/* ---- minimal orbit controls ---- */
+const orbit = {theta:0.9, phi:1.12, dist:270, target:new THREE.Vector3(0,42,0)};
+function applyCam(){
+  const {theta,phi,dist,target}=orbit;
+  camera.position.set(
+    target.x + dist*Math.sin(phi)*Math.cos(theta),
+    target.y + dist*Math.cos(phi),
+    target.z + dist*Math.sin(phi)*Math.sin(theta));
+  camera.lookAt(target);
+}
+applyCam();
+let drag=null;
+renderer.domElement.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,b:e.button};});
+addEventListener('pointermove',e=>{
+  if(!drag)return;
+  const dx=e.clientX-drag.x, dy=e.clientY-drag.y; drag.x=e.clientX; drag.y=e.clientY;
+  if(drag.b===2){
+    const r=orbit.dist*0.0015;
+    const fwd=new THREE.Vector3(); camera.getWorldDirection(fwd);
+    const right=new THREE.Vector3().crossVectors(fwd,camera.up).normalize();
+    orbit.target.addScaledVector(right,-dx*r);
+    orbit.target.y+=dy*r;
+  }else{
+    orbit.theta-=dx*0.005; orbit.phi=Math.min(1.52,Math.max(0.15,orbit.phi-dy*0.005));
+  }
+  applyCam();
+});
+addEventListener('pointerup',()=>drag=null);
+renderer.domElement.addEventListener('contextmenu',e=>e.preventDefault());
+renderer.domElement.addEventListener('wheel',e=>{
+  orbit.dist=Math.min(900,Math.max(40,orbit.dist*(1+Math.sign(e.deltaY)*0.08)));
+  applyCam();
+},{passive:true});
+
+/* ---- lights ---- */
+scene.add(new THREE.HemisphereLight(0x5a6f8f,0x1a1408,0.9));
+const sun=new THREE.DirectionalLight(0xffe0b0,0.7); sun.position.set(-200,300,120); scene.add(sun);
+
+/* ============================== terrain ============================== */
+{
+  const g=new THREE.PlaneGeometry(1600,1600,110,110);
+  const pos=g.attributes.position;
+  for(let i=0;i<pos.count;i++){
+    const x=pos.getX(i),y=pos.getY(i);
+    pos.setZ(i, Math.sin(x*0.01)*Math.cos(y*0.013)*4 + Math.sin(x*0.05+y*0.04)*1.5);
+  }
+  g.computeVertexNormals();
+  const ground=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:0x2c3a24,roughness:1}));
+  ground.rotation.x=-Math.PI/2; ground.position.y=-2;
+  scene.add(ground);
+  const grid=new THREE.GridHelper(1600,80,0x334455,0x1c2733);
+  grid.position.y=0.05; scene.add(grid);
+}
+
+/* ============================== particle helpers ============================== */
+function softTexture(rgb,alphaEdge){
+  const c=document.createElement('canvas');c.width=c.height=64;
+  const ctx=c.getContext('2d');
+  const gr=ctx.createRadialGradient(32,32,2,32,32,30);
+  gr.addColorStop(0,`rgba(${rgb},1)`);
+  gr.addColorStop(1,`rgba(${rgb},${alphaEdge})`);
+  ctx.fillStyle=gr;ctx.fillRect(0,0,64,64);
+  return new THREE.CanvasTexture(c);
+}
+const TEX_SOFT=softTexture('255,255,255',0);
+
+function makePoints(n,size,color,opacity){
+  const geo=new THREE.BufferGeometry();
+  geo.setAttribute('position',new THREE.BufferAttribute(new Float32Array(n*3),3));
+  const mat=new THREE.PointsMaterial({size,map:TEX_SOFT,color,transparent:true,opacity,depthWrite:false});
+  const pts=new THREE.Points(geo,mat);
+  pts.frustumCulled=false;
+  scene.add(pts);
+  return pts;
+}
+
+const N_CLOUD=2400, N_WALL=650, N_UP=1400, N_RFD=800, N_TORN=2400, N_DEB=550;
+const cloudPts=makePoints(N_CLOUD,26,0x9aa7b8,0.45);
+const wallPts =makePoints(N_WALL,30,0x515c6b,0.75);
+const upPts   =makePoints(N_UP,6,0xbfd4e8,0.5);
+const rfdPts  =makePoints(N_RFD,7,0x6fa8dc,0.45);
+const tornPts =makePoints(N_TORN,5,0xd8cfc0,0.85);
+const debPts  =makePoints(N_DEB,4,0x8a7a5f,0.9);
+
+function rnd(a,b){return a+Math.random()*(b-a);}
+const cloudS=[];for(let i=0;i<N_CLOUD;i++)cloudS.push({r:rnd(25,200),a:rnd(0,6.283),y:rnd(95,138),w:rnd(.5,1)});
+const wallS=[];for(let i=0;i<N_WALL;i++)wallS.push({r:rnd(8,58),a:rnd(0,6.283),y:rnd(46,70),w:rnd(.8,1.5)});
+const upS=[];for(let i=0;i<N_UP;i++)upS.push({x:rnd(-170,40),z:rnd(-70,170),y:rnd(0,120),v:rnd(.5,1)});
+const rfdS=[];for(let i=0;i<N_RFD;i++)rfdS.push({x:rnd(-95,-15),z:rnd(-25,85),y:rnd(0,110),v:rnd(.4,1)});
+const tornS=[];for(let i=0;i<N_TORN;i++)tornS.push({y:rnd(0,1),a:rnd(0,6.283),rr:rnd(.55,1.45),v:rnd(.6,1.5)});
+const debS=[];for(let i=0;i<N_DEB;i++)debS.push({a:rnd(0,6.283),y:rnd(0,14),v:rnd(1,3)});
+
+/* ---- funnel mesh ---- */
+const FSEG=48, FRING=34;
+const funnelGeo=new THREE.BufferGeometry();
+{
+  const verts=new Float32Array((FRING+1)*(FSEG+1)*3);
+  const idx=[];
+  for(let j=0;j<FRING;j++)for(let i=0;i<FSEG;i++){
+    const a=j*(FSEG+1)+i,b=a+FSEG+1;
+    idx.push(a,b,a+1,b,b+1,a+1);
+  }
+  funnelGeo.setAttribute('position',new THREE.BufferAttribute(verts,3));
+  funnelGeo.setIndex(idx);
+}
+const funnelMat=new THREE.MeshStandardMaterial({color:0x4a463f,roughness:1,
+  transparent:true,opacity:0,side:THREE.DoubleSide,depthWrite:false});
+const funnel=new THREE.Mesh(funnelGeo,funnelMat);
+funnel.frustumCulled=false;
+scene.add(funnel);
+
+function updateFunnel(topY,groundR,topR,opacity,t){
+  const posAttr=funnelGeo.attributes.position;
+  let k=0;
+  for(let j=0;j<=FRING;j++){
+    const f=j/FRING;                       // 0 ground -> 1 top
+    const y=f*topY;
+    // radius profile: tight at ground, flaring aloft, with wiggle
+    const base=groundR+(topR-groundR)*Math.pow(f,0.75);
+    const wig=Math.sin(t*2.2+f*9)*base*0.10 + Math.sin(t*3.7+f*17)*base*0.05;
+    const r=Math.max(0.5,base+wig);
+    const cx=Math.sin(t*1.3)*f*6, cz=Math.cos(t*1.1)*f*5; // lean aloft
+    for(let i=0;i<=FSEG;i++){
+      const a=(i/FSEG)*Math.PI*2;
+      const wob=1+0.13*Math.sin(a*3+t*4+f*8);
+      posAttr.array[k++]=cx+Math.cos(a)*r*wob;
+      posAttr.array[k++]=y;
+      posAttr.array[k++]=cz+Math.sin(a)*r*wob;
+    }
+  }
+  posAttr.needsUpdate=true;
+  funnelMat.opacity=opacity;
+  funnelGeo.computeVertexNormals();
+}
+
+/* ============================== environment controls ============================== */
+const P={cape:3000,shear:20,rfd:45,moist:70};
+const S={t:0,stage:'DEVELOPING',zetaM:0,zetaG:0,I:0,onGround:false,force:0};
+let auto=true;
+
+const sliderDefs=[['s-cape','cape','v-cape',x=>x+' J/kg'],['s-shear','shear','v-shear',x=>x+' m/s'],
+                  ['s-rfd','rfd','v-rfd',x=>x+'%'],['s-moist','moist','v-moist',x=>x+'%']];
+for(const [id,key,vid,fmt] of sliderDefs){
+  const el=document.getElementById(id),lab=document.getElementById(vid);
+  const upd=()=>{P[key]=+el.value;lab.textContent=fmt(el.value);};
+  el.addEventListener('input',upd);upd();
+}
+function resetStorm(){S.t=0;S.stage='DEVELOPING';S.zetaM=0;S.zetaG=0;S.I=0;S.onGround=false;S.force=0;}
+document.getElementById('b-reset').onclick=resetStorm;
+document.getElementById('b-force').onclick=()=>{S.force=10;S.zetaG=Math.max(S.zetaG,7);};
+document.getElementById('b-auto').onclick=()=>{resetStorm();auto=true;};
+
+/* ============================== physics model ==============================
+   Grounded in the literature (see research overview §2):
+   - Mesocyclone vorticity grows with shear & CAPE (established).
+   - Near-ground vorticity grows by STRETCHING; tornadogenesis requires it to
+     organize coherently near the surface (Markowski & Richardson 2009).
+   - A strong RFD cold pool relative to shear causes occlusion/cut-off of inflow,
+     suppressing tornadogenesis ("too-cold RFD" hypothesis; still debated).
+   All rates are order-of-magnitude, not calibrated — this is a visual instrument.
+--------------------------------------------------------------------------- */
+function stepPhysics(dt){
+  S.t+=dt;
+  const capeF=P.cape/5000, shearF=P.shear/40, rfdF=P.rfd/100, moistF=P.moist/100;
+
+  if(auto){
+    const cyc=S.t%240;
+    if(cyc<35)S.stage='DEVELOPING';
+    else if(cyc<80)S.stage='MESOCYCLONE ORGANIZING';
+    else if(cyc<130)S.stage='TORNADIC THREAT';
+    else if(cyc<185)S.stage='TORNADO ON GROUND — MATURE';
+    else S.stage='OCCLUSION / DECAY';
+  }
+
+  const matureBoost=(S.stage==='TORNADIC THREAT'||S.stage==='TORNADO ON GROUND — MATURE')?1.25:
+                    (S.stage==='DEVELOPING'?0.25:1);
+  const zetaTarget=(2+11*shearF)*(0.45+0.55*capeF)*matureBoost;
+  S.zetaM+=(zetaTarget-S.zetaM)*dt*0.03;
+
+  // RFD occlusion: strong cold pool relative to shear strangles inflow
+  const occl=Math.max(0,Math.min(1,(rfdF-0.30-0.55*shearF)*2.2));
+
+  // stretching intensification of near-ground vorticity
+  const stretch=S.zetaM*dt*(0.05+0.10*capeF)*(1-0.85*occl);
+  const decay=S.zetaG*dt*0.045*(1+1.6*occl);
+  S.zetaG=Math.max(0,S.zetaG+stretch-decay+S.force*dt*0.8);
+  if(S.force>0)S.force-=dt;
+
+  // tornado intensity integrates above-threshold ground vorticity
+  const thresh=6.5*(1-0.4*moistF);
+  if(S.zetaG>thresh)S.I=Math.min(1,S.I+dt*0.03*(S.zetaG-thresh)/6);
+  else S.I=Math.max(0,S.I-dt*0.05);
+
+  S.onGround=S.I>0.12;
+  if(!auto){
+    if(S.onGround)S.stage=S.I>0.6?'TORNADO — INTENSE':'TORNADO ON GROUND';
+    else if(S.zetaM>4)S.stage='ROTATING STORM — NO TORNADO';
+    else S.stage='DEVELOPING';
+  }
+}
+
+/* wind & EF proxy — intensity-led, calibrated model:
+   I (tornado intensity) integrates super-threshold near-ground vorticity and
+   dominates the peak-wind estimate; near-ground ζ availability applies a
+   sub-linear correction. (An earlier χ·ζ·r formulation let a low ζ drag the
+   wind to ~130 km/h even at full concentration — inconsistent with EF labels.)
+   v_kmh = (50 + 280·I^1.3) · (0.6 + 0.4·min(ζ/30, 1.5))
+   Calibrated: weak/new ≈ 50–75 km/h (EF0–1), strong ≈ 180–260 (EF2–4),
+   extreme ≈ 330+ (EF5). Core χ/radius shown separately as diagnostics. */
+function vortexCore(){
+  const chi = 30 + 170*S.I;               // vorticity concentration factor (30×…200×)
+  const rCore = Math.max(10, 60 - 35*S.I);// core radius contracts 60 m → 25 m
+  return {chi, rCore};
+}
+function windKmh(){
+  const zf = 0.6 + 0.4*Math.min(S.zetaG/30, 1.5);
+  return (50 + 280*Math.pow(S.I,1.3)) * zf;
+}
+function efLabel(w){
+  if(w<40)return '— (sub-tornadic swirl)';
+  if(w<138)return 'EF0–EF1';
+  if(w<201)return 'EF2';
+  if(w<262)return 'EF3';
+  if(w<333)return 'EF4';
+  return 'EF5';
+}
+
+/* ============================== HUD ============================== */
+const hud={time:document.getElementById('t-time'),meso:document.getElementById('t-meso'),
+  ground:document.getElementById('t-ground'),wind:document.getElementById('t-wind'),
+  chi:document.getElementById('t-chi'),ef:document.getElementById('t-ef'),
+  on:document.getElementById('t-on'),stage:document.getElementById('stage')};
+let hudTimer=0;
+function updateHUD(dt){
+  hudTimer-=dt;if(hudTimer>0)return;hudTimer=0.2;
+  hud.time.textContent=(S.t/60).toFixed(1)+' min';
+  hud.meso.textContent=S.zetaM.toFixed(1)+' ×10⁻³ s⁻¹';
+  hud.ground.textContent=S.zetaG.toFixed(1)+' ×10⁻³ s⁻¹';
+  const w=windKmh();
+  hud.wind.textContent=Math.round(w)+' km/h';
+  const vc=vortexCore();
+  hud.chi.textContent='\u00d7'+Math.round(vc.chi)+' / '+Math.round(vc.rCore)+' m';
+  hud.ef.textContent=S.onGround?efLabel(w):'\u2014';
+  hud.on.textContent=S.onGround?'YES':'no';
+  hud.stage.textContent='STAGE: '+S.stage;
+  hud.stage.style.background=S.onGround?'#4a1d1d':'#16324a';
+  hud.stage.style.color=S.onGround?'#ffb0b0':'#9fd8ff';
+}
+
+/* ============================== animation ============================== */
+const clock=new THREE.Clock();
+let simSpeed=1; // simulated minutes per real second multiplier
+
+function animate(){
+  requestAnimationFrame(animate);
+  const dtReal=Math.min(clock.getDelta(),0.05);
+  const dt=dtReal*simSpeed;
+  stepPhysics(dt);
+  updateHUD(dtReal);
+
+  const t=S.t;
+  const capeF=P.cape/5000, shearF=P.shear/40, moistF=P.moist/100;
+  const rotSpeed=0.4+1.6*shearF*(0.4+0.6*capeF);
+
+  /* cloud deck: slow cyclonic rotation, inflow at altitude */
+  {
+    const a=cloudPts.geometry.attributes.position.array;
+    for(let i=0;i<N_CLOUD;i++){
+      const p=cloudS[i];
+      p.a+=dt*0.05*rotSpeed*p.w*(60/Math.max(30,p.r));
+      p.r-=dt*1.2*moistF*p.w; // inflow toward center
+      if(p.r<22){p.r=rnd(150,200);p.a=rnd(0,6.283);}
+      const x=Math.cos(p.a)*p.r, z=Math.sin(p.a)*p.r;
+      a[i*3]=x;a[i*3+1]=p.y+Math.sin(t*0.5+i)*2;a[i*3+2]=z;
+    }
+    cloudPts.geometry.attributes.position.needsUpdate=true;
+  }
+
+  /* wall cloud: lower, faster, only when organized */
+  {
+    const org=Math.min(1,S.zetaM/8);
+    wallPts.material.opacity=0.15+0.6*org;
+    const a=wallPts.geometry.attributes.position.array;
+    for(let i=0;i<N_WALL;i++){
+      const p=wallS[i];
+      p.a+=dt*0.14*rotSpeed*p.w;
+      const x=Math.cos(p.a)*p.r, z=Math.sin(p.a)*p.r;
+      a[i*3]=x;a[i*3+1]=p.y-(1-org)*6+Math.sin(t+i)*1.5;a[i*3+2]=z;
+    }
+    wallPts.geometry.attributes.position.needsUpdate=true;
+  }
+
+  /* updraft: inflow at surface then rise & tilt into the meso */
+  {
+    const a=upPts.geometry.attributes.position.array;
+    const upStrength=0.5+1.8*capeF;
+    for(let i=0;i<N_UP;i++){
+      const p=upS[i];
+      const dx=-p.x,dz=-p.z;const d=Math.hypot(dx,dz)+1;
+      p.x+=dx/d*dt*10*moistF; p.z+=dz/d*dt*10*moistF;
+      p.y+=dt*14*upStrength*p.v*(p.y<120?1:0);
+      if(p.y>=120||d<8){p.x=rnd(-170,-60);p.z=rnd(-70,170);p.y=rnd(0,6);}
+      // swirl as it approaches center
+      const swirl=dt*rotSpeed*(p.y>30?1.5:0.3);
+      const ca=Math.cos(swirl),sa=Math.sin(swirl);
+      const nx=p.x*ca-p.z*sa, nz=p.x*sa+p.z*ca; p.x=nx;p.z=nz;
+      a[i*3]=p.x;a[i*3+1]=p.y;a[i*3+2]=p.z;
+    }
+    upPts.geometry.attributes.position.needsUpdate=true;
+  }
+
+  /* RFD downdraft behind the mesocyclone, spreads at surface */
+  {
+    const a=rfdPts.geometry.attributes.position.array;
+    const rfdAct=0.3+1.4*(P.rfd/100);
+    rfdPts.material.opacity=0.1+0.45*(P.rfd/100);
+    for(let i=0;i<N_RFD;i++){
+      const p=rfdS[i];
+      if(p.y>2){p.y-=dt*16*rfdAct*p.v;}
+      else{p.x-=dt*10*rfdAct;p.z+=dt*3*rfdAct;}
+      if(p.x<-190||p.y<=2&&Math.random()<0.02){p.x=rnd(-95,-15);p.z=rnd(-25,85);p.y=rnd(60,110);}
+      a[i*3]=p.x;a[i*3+1]=Math.max(1,p.y);a[i*3+2]=p.z;
+    }
+    rfdPts.geometry.attributes.position.needsUpdate=true;
+  }
+
+  /* tornado vortex particles: angular momentum ~1/r, strong updraft */
+  {
+    const vis=S.I;
+    tornPts.material.opacity=0.15+0.7*vis;
+    const a=tornPts.geometry.attributes.position.array;
+    const topY=70+40*vis;
+    for(let i=0;i<N_TORN;i++){
+      const p=tornS[i];
+      p.y+=dt*(0.25+1.6*vis)*p.v;
+      if(p.y>1)p.y-=1;
+      const radius=(1.5+9*p.rr)*(0.3+0.9*p.y)*(0.4+1.3*vis); // tight at ground
+      p.a+=dt*(2+26*vis)/(0.5+p.y*3); // faster near ground
+      const x=Math.cos(p.a)*radius, z=Math.sin(p.a)*radius;
+      a[i*3]=x;a[i*3+1]=p.y*topY;a[i*3+2]=z;
+    }
+    tornPts.geometry.attributes.position.needsUpdate=true;
+
+    const groundR=2+14*vis, topR=groundR*4.5;
+    updateFunnel(topY*0.92,groundR,topR,Math.min(0.85,vis*1.1),t);
+  }
+
+  /* debris at the base */
+  {
+    debPts.material.opacity=S.onGround?0.9:0;
+    const a=debPts.geometry.attributes.position.array;
+    for(let i=0;i<N_DEB;i++){
+      const p=debS[i];
+      p.a+=dt*(1+9*S.I)*p.v;
+      p.y+=dt*(2+16*S.I)*p.v;
+      if(p.y>16){p.y=rnd(0,2);p.a=rnd(0,6.283);}
+      const r=3+10*S.I+p.y*0.5;
+      a[i*3]=Math.cos(p.a)*r;a[i*3+1]=p.y;a[i*3+2]=Math.sin(p.a)*r;
+    }
+    debPts.geometry.attributes.position.needsUpdate=true;
+  }
+
+  renderer.render(scene,camera);
+}
+animate();
+
+addEventListener('resize',()=>{
+  camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth,innerHeight);
+});
+
+/* ============================== recording ============================== */
+const recBtn=document.getElementById('b-rec'), recState=document.getElementById('recstate');
+let recorder=null, chunks=[];
+recBtn.onclick=()=>{
+  if(recorder&&recorder.state==='recording'){recorder.stop();return;}
+  const stream=renderer.domElement.captureStream(60);
+  const mime=MediaRecorder.isTypeSupported('video/webm;codecs=vp9')?'video/webm;codecs=vp9':'video/webm';
+  chunks=[];
+  recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:12_000_000});
+  recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};
+  recorder.onstop=()=>{
+    const blob=new Blob(chunks,{type:'video/webm'});
+    const url=URL.createObjectURL(blob);
+    const aEl=document.createElement('a');
+    aEl.href=url;
+    aEl.download=`stormsim_${new Date().toISOString().replace(/[:.]/g,'-')}.webm`;
+    aEl.click();
+    setTimeout(()=>URL.revokeObjectURL(url),5000);
+    recBtn.classList.remove('on');recBtn.innerHTML='&#9679; Record';recState.textContent='saved ✓';
+    setTimeout(()=>recState.textContent='',3000);
+    recorder=null;
+  };
+  recorder.start(1000);
+  recBtn.classList.add('on');recBtn.innerHTML='&#9632; Stop';recState.textContent='recording…';
+};
+
+/* ============================== telemetry JSON recorder ==============================
+   Samples storm state every JSON_DT sim-minutes into the storm-run/1 schema
+   (see pipeline/storms/schema.py). Click once to start, again to stop & download. */
+const jsonBtn=document.getElementById('b-json');
+const JSON_DT=0.5; // sim minutes between samples
+let jsonRec=null;
+function telemetrySample(){
+  const vc=vortexCore(), w=windKmh();
+  return {t_sim_min:+(S.t/60).toFixed(3), stage:S.stage,
+    zeta_meso_1e3_s:+S.zetaM.toFixed(2), zeta_ground_1e3_s:+S.zetaG.toFixed(2),
+    intensity:+S.I.toFixed(4), est_peak_wind_kmh:Math.round(w),
+    core_chi:Math.round(vc.chi), core_radius_m:Math.round(vc.rCore),
+    ef_proxy:S.onGround?efLabel(w):null, tornado_on_ground:S.onGround};
+}
+jsonBtn.onclick=()=>{
+  if(jsonRec){ // stop & download
+    const doc={schema:'storm-run/1',
+      created_utc:new Date().toISOString(), source:'viewer-sim',
+      environment:{cape:P.cape, shear_0_1km:P.shear, rfd_strength:P.rfd, inflow_moisture:P.moist},
+      sample_interval_sim_min:JSON_DT, samples:jsonRec.samples};
+    const blob=new Blob([JSON.stringify(doc,null,1)],{type:'application/json'});
+    const url=URL.createObjectURL(blob);
+    const aEl=document.createElement('a');
+    aEl.href=url; aEl.download=`stormrun_${Date.now()}.json`; aEl.click();
+    setTimeout(()=>URL.revokeObjectURL(url),5000);
+    jsonRec=null; jsonBtn.innerHTML='&#8681; JSON run'; recState.textContent='JSON saved \u2713';
+    setTimeout(()=>recState.textContent='',3000);
+    return;
+  }
+  jsonRec={samples:[], lastT:-1e9};
+  jsonRec.timer=setInterval(()=>{
+    if(S.t-jsonRec.lastT>=JSON_DT){jsonRec.lastT=S.t; jsonRec.samples.push(telemetrySample());}
+  },200);
+  jsonBtn.innerHTML='&#9632; Stop JSON'; recState.textContent='sampling telemetry\u2026';
+};
+</script>
+</body>
+</html>

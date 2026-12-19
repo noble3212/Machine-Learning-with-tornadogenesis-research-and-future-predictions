@@ -1,0 +1,10 @@
+{"epoch": 1, "train_loss": 1.2287, "iou": 0.2856, "dice": 0.4364, "precision": 0.2924, "recall": 0.983, "tp": 93770, "fp": 226905, "fn": 1617, "n_vol": 87, "val_stride": 3, "epoch_sec": 92.3, "elapsed_sec": 92.3}
+{"epoch": 2, "train_loss": 0.8234, "iou": 0.5845, "dice": 0.7212, "precision": 0.84, "recall": 0.7885, "tp": 75215, "fp": 14323, "fn": 20172, "n_vol": 87, "val_stride": 3, "epoch_sec": 91.9, "elapsed_sec": 184.2}
+{"epoch": 3, "train_loss": 0.6669, "iou": 0.6441, "dice": 0.768, "precision": 0.8556, "recall": 0.8553, "tp": 81585, "fp": 13774, "fn": 13802, "n_vol": 87, "val_stride": 3, "epoch_sec": 92.1, "elapsed_sec": 276.3}
+{"epoch": 4, "train_loss": 0.2065, "iou": 0.6696, "dice": 0.7915, "precision": 0.8077, "recall": 0.9077, "tp": 86585, "fp": 20610, "fn": 8802, "n_vol": 87, "val_stride": 3, "epoch_sec": 92.2, "elapsed_sec": 368.5}
+{"epoch": 5, "train_loss": 0.136, "iou": 0.6572, "dice": 0.7824, "precision": 0.751, "recall": 0.9396, "tp": 89625, "fp": 29716, "fn": 5762, "n_vol": 87, "val_stride": 3, "epoch_sec": 93.7, "elapsed_sec": 462.2}
+{"epoch": 6, "train_loss": 0.1111, "iou": 0.5927, "dice": 0.7232, "precision": 0.954, "recall": 0.707, "tp": 67435, "fp": 3255, "fn": 27952, "n_vol": 87, "val_stride": 3, "epoch_sec": 90.3, "elapsed_sec": 552.5}
+{"epoch": 7, "train_loss": 0.1119, "iou": 0.617, "dice": 0.7316, "precision": 0.9555, "recall": 0.7919, "tp": 75536, "fp": 3519, "fn": 19851, "n_vol": 87, "val_stride": 3, "epoch_sec": 85.2, "elapsed_sec": 637.7}
+{"epoch": 8, "train_loss": 0.0988, "iou": 0.674, "dice": 0.7877, "precision": 0.8206, "recall": 0.9283, "tp": 88548, "fp": 19353, "fn": 6839, "n_vol": 87, "val_stride": 3, "epoch_sec": 84.3, "elapsed_sec": 722.0}
+{"epoch": 9, "train_loss": 0.102, "iou": 0.6296, "dice": 0.7473, "precision": 0.9358, "recall": 0.7964, "tp": 75970, "fp": 5214, "fn": 19417, "n_vol": 87, "val_stride": 3, "epoch_sec": 88.2, "elapsed_sec": 810.2}
+{"epoch": 10, "train_loss": 0.1046, "iou": 0.4371, "dice": 0.5734, "precision": 0.9941, "recall": 0.5619, "tp": 53600, "fp": 319, "fn": 41787, "n_vol": 87, "val_stride": 3, "epoch_sec": 88.3, "elapsed_sec": 898.5}

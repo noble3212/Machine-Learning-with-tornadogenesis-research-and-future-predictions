@@ -1,0 +1,10 @@
+{
+  "id": "2011-04-27_superoutbreak",
+  "name": "Super Outbreak, 27-28 April 2011 (day 1)",
+  "window_utc": ["2011-04-27T11:00:00Z", "2011-04-28T06:00:00Z"],
+  "bbox": [-92.5, 29.5, -83.5, 37.0],
+  "radars": ["KOHX", "KMKX", "KDGX", "KHTX", "KGWX"],
+  "spc_years": [2011],
+  "label_types": ["tornado", "hail", "wind"],
+  "notes": "69+ hour-record EF5 outbreak; dense radar coverage; primary validation event. Label filter uses bbox+date (SPC time column ~1h ambiguous)."
+}

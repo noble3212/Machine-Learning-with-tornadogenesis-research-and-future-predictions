@@ -1,0 +1,38 @@
+[gpu-train] device=dml1 seed=1 epochs=30 lr=0.001
+[gpu-train] channels=['ref', 'vel', 'zdr', 'rho'] train=323 val=261
+[gpu-train] preloading...
+  train 100/323
+  train 200/323
+  train 300/323
+  val 100/261
+  val 200/261
+[gpu-train] preload done
+[gpu-train] resolved loss = bcedice
+[gpu-train] params=381,937
+[gpu-train dml1 s1] {"epoch": 1, "train_loss": 1.2112, "iou": 0.3038, "dice": 0.4557, "precision": 0.3413, "recall": 0.9907, "tp": 94496, "fp": 182380, "fn": 891, "n_vol": 87, "val_stride": 3, "epoch_sec": 42.4, "elapsed_sec": 42.4}
+[gpu-train dml1 s1] {"epoch": 2, "train_loss": 0.8409, "iou": 0.6043, "dice": 0.7249, "precision": 0.8535, "recall": 0.8456, "tp": 80664, "fp": 13844, "fn": 14723, "n_vol": 87, "val_stride": 3, "epoch_sec": 40.0, "elapsed_sec": 82.4}
+[gpu-train dml1 s1] {"epoch": 3, "train_loss": 0.7039, "iou": 0.6276, "dice": 0.7588, "precision": 0.7116, "recall": 0.9444, "tp": 90081, "fp": 36515, "fn": 5306, "n_vol": 87, "val_stride": 3, "epoch_sec": 38.9, "elapsed_sec": 121.4}
+[gpu-train dml1 s1] {"epoch": 4, "train_loss": 0.3955, "iou": 0.6628, "dice": 0.7784, "precision": 0.8506, "recall": 0.8742, "tp": 83391, "fp": 14645, "fn": 11996, "n_vol": 87, "val_stride": 3, "epoch_sec": 38.7, "elapsed_sec": 160.1}
+[gpu-train dml1 s1] {"epoch": 5, "train_loss": 0.1392, "iou": 0.689, "dice": 0.8035, "precision": 0.8059, "recall": 0.9143, "tp": 87217, "fp": 21006, "fn": 8170, "n_vol": 87, "val_stride": 3, "epoch_sec": 38.4, "elapsed_sec": 198.5}
+[gpu-train dml1 s1] {"epoch": 6, "train_loss": 0.0968, "iou": 0.6844, "dice": 0.7909, "precision": 0.9208, "recall": 0.8485, "tp": 80934, "fp": 6962, "fn": 14453, "n_vol": 87, "val_stride": 3, "epoch_sec": 37.6, "elapsed_sec": 236.2}
+[gpu-train dml1 s1] {"epoch": 7, "train_loss": 0.0879, "iou": 0.7054, "dice": 0.8137, "precision": 0.8693, "recall": 0.8714, "tp": 83123, "fp": 12496, "fn": 12264, "n_vol": 87, "val_stride": 3, "epoch_sec": 37.8, "elapsed_sec": 274.0}
+[gpu-train dml1 s1] {"epoch": 8, "train_loss": 0.0927, "iou": 0.6795, "dice": 0.7973, "precision": 0.9345, "recall": 0.7558, "tp": 72090, "fp": 5056, "fn": 23297, "n_vol": 87, "val_stride": 3, "epoch_sec": 37.6, "elapsed_sec": 311.6}
+[gpu-train dml1 s1] {"epoch": 9, "train_loss": 0.0846, "iou": 0.7377, "dice": 0.8345, "precision": 0.916, "recall": 0.887, "tp": 84610, "fp": 7754, "fn": 10777, "n_vol": 87, "val_stride": 3, "epoch_sec": 37.5, "elapsed_sec": 349.1}
+[gpu-train dml1 s1] {"epoch": 10, "train_loss": 0.0825, "iou": 0.7046, "dice": 0.8002, "precision": 0.849, "recall": 0.9296, "tp": 88672, "fp": 15772, "fn": 6715, "n_vol": 87, "val_stride": 3, "epoch_sec": 37.8, "elapsed_sec": 387.0}
+[gpu-train dml1 s1] {"epoch": 11, "train_loss": 0.0751, "iou": 0.7157, "dice": 0.8127, "precision": 0.9311, "recall": 0.87, "tp": 82990, "fp": 6145, "fn": 12397, "n_vol": 87, "val_stride": 3, "epoch_sec": 37.5, "elapsed_sec": 424.5}
+[gpu-train dml1 s1] {"epoch": 12, "train_loss": 0.0787, "iou": 0.7454, "dice": 0.8388, "precision": 0.8556, "recall": 0.956, "tp": 91189, "fp": 15391, "fn": 4198, "n_vol": 87, "val_stride": 3, "epoch_sec": 36.9, "elapsed_sec": 461.4}
+[gpu-train dml1 s1] {"epoch": 13, "train_loss": 0.0755, "iou": 0.7328, "dice": 0.8233, "precision": 0.9429, "recall": 0.8685, "tp": 82839, "fp": 5018, "fn": 12548, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.5, "elapsed_sec": 494.0}
+[gpu-train dml1 s1] {"epoch": 14, "train_loss": 0.0787, "iou": 0.7165, "dice": 0.8201, "precision": 0.8135, "recall": 0.9468, "tp": 90317, "fp": 20707, "fn": 5070, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.6, "elapsed_sec": 526.6}
+[gpu-train dml1 s1] {"epoch": 15, "train_loss": 0.0803, "iou": 0.7414, "dice": 0.8301, "precision": 0.9098, "recall": 0.9031, "tp": 86143, "fp": 8544, "fn": 9244, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.6, "elapsed_sec": 559.2}
+[gpu-train dml1 s1] {"epoch": 16, "train_loss": 0.0729, "iou": 0.7198, "dice": 0.8227, "precision": 0.826, "recall": 0.9547, "tp": 91067, "fp": 19185, "fn": 4320, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.5, "elapsed_sec": 591.7}
+[gpu-train dml1 s1] {"epoch": 17, "train_loss": 0.0666, "iou": 0.7512, "dice": 0.8403, "precision": 0.8953, "recall": 0.936, "tp": 89283, "fp": 10443, "fn": 6104, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.7, "elapsed_sec": 624.5}
+[gpu-train dml1 s1] {"epoch": 18, "train_loss": 0.0714, "iou": 0.7459, "dice": 0.8413, "precision": 0.9263, "recall": 0.8831, "tp": 84235, "fp": 6699, "fn": 11152, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.5, "elapsed_sec": 657.1}
+[gpu-train dml1 s1] {"epoch": 19, "train_loss": 0.0722, "iou": 0.7056, "dice": 0.8038, "precision": 0.95, "recall": 0.8613, "tp": 82158, "fp": 4326, "fn": 13229, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.6, "elapsed_sec": 689.7}
+[gpu-train dml1 s1] {"epoch": 20, "train_loss": 0.0764, "iou": 0.7582, "dice": 0.8501, "precision": 0.9314, "recall": 0.8935, "tp": 85228, "fp": 6273, "fn": 10159, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.6, "elapsed_sec": 722.3}
+[gpu-train dml1 s1] {"epoch": 21, "train_loss": 0.062, "iou": 0.7261, "dice": 0.8238, "precision": 0.9485, "recall": 0.8599, "tp": 82020, "fp": 4457, "fn": 13367, "n_vol": 87, "val_stride": 3, "epoch_sec": 34.2, "elapsed_sec": 756.5}
+[gpu-train dml1 s1] {"epoch": 22, "train_loss": 0.0628, "iou": 0.7117, "dice": 0.804, "precision": 0.9372, "recall": 0.8888, "tp": 84777, "fp": 5676, "fn": 10610, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.5, "elapsed_sec": 789.0}
+[gpu-train dml1 s1] {"epoch": 23, "train_loss": 0.0706, "iou": 0.749, "dice": 0.8405, "precision": 0.9309, "recall": 0.8938, "tp": 85254, "fp": 6324, "fn": 10133, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.5, "elapsed_sec": 821.4}
+[gpu-train dml1 s1] {"epoch": 24, "train_loss": 0.0635, "iou": 0.7292, "dice": 0.8316, "precision": 0.9191, "recall": 0.8505, "tp": 81125, "fp": 7139, "fn": 14262, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.6, "elapsed_sec": 854.0}
+[gpu-train dml1 s1] {"epoch": 25, "train_loss": 0.0667, "iou": 0.7498, "dice": 0.8418, "precision": 0.936, "recall": 0.8862, "tp": 84529, "fp": 5783, "fn": 10858, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.6, "elapsed_sec": 886.6}
+[gpu-train dml1 s1] {"epoch": 26, "train_loss": 0.0648, "iou": 0.6948, "dice": 0.7936, "precision": 0.8774, "recall": 0.937, "tp": 89380, "fp": 12492, "fn": 6007, "n_vol": 87, "val_stride": 3, "epoch_sec": 32.5, "elapsed_sec": 919.1}
+[gpu-train] early stop at epoch 26 (best dice 0.8501 @ 20)

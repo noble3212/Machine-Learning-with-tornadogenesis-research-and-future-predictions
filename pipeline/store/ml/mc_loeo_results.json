@@ -1,0 +1,230 @@
+{
+ "protocol": "3-event leave-one-event-out; train-only norm stats per fold; seed(s) recorded per run; labels = 45 dBZ algorithmic core masks",
+ "folds": {
+  "refvel_s0_test_KTLX20130520": {
+   "tag": "refvel",
+   "seed": 0,
+   "channels": [
+    "ref",
+    "vel"
+   ],
+   "params": 381649,
+   "best_val": {
+    "dice": 0.5382012233721419,
+    "epoch": 7
+   },
+   "full_val": {
+    "iou": 0.470653019678268,
+    "dice": 0.5404982249408904,
+    "precision": 0.9290090384851335,
+    "recall": 0.8691553025085327,
+    "tp": 113576,
+    "fp": 8679,
+    "fn": 17098,
+    "n_vol": 323
+   },
+   "fold": {
+    "train_eids": [
+     "KDMX20240521",
+     "KDMX20230331"
+    ],
+    "test_eid": "KTLX20130520",
+    "n_train": 321,
+    "n_val": 323,
+    "train_sec": 1065.2
+   }
+  },
+  "refvelzrhrho_s0_test_KTLX20130520": {
+   "tag": "refvelzrhrho",
+   "seed": 0,
+   "channels": [
+    "ref",
+    "vel",
+    "zdr",
+    "rho"
+   ],
+   "params": 381937,
+   "best_val": {
+    "dice": 0.5412601041833428,
+    "epoch": 24
+   },
+   "full_val": {
+    "iou": 0.4697269395874487,
+    "dice": 0.5410160428930783,
+    "precision": 0.8848269385564798,
+    "recall": 0.9085127875476376,
+    "tp": 118719,
+    "fp": 15453,
+    "fn": 11955,
+    "n_vol": 323
+   },
+   "fold": {
+    "train_eids": [
+     "KDMX20240521",
+     "KDMX20230331"
+    ],
+    "test_eid": "KTLX20130520",
+    "n_train": 321,
+    "n_val": 323,
+    "train_sec": 2504.0
+   }
+  },
+  "refvel_s0_test_KDMX20240521": {
+   "tag": "refvel",
+   "seed": 0,
+   "channels": [
+    "ref",
+    "vel"
+   ],
+   "params": 381649,
+   "best_val": {
+    "dice": 0.7914860876182089,
+    "epoch": 4
+   },
+   "full_val": {
+    "iou": 0.6649853382205863,
+    "dice": 0.7872513005617017,
+    "precision": 0.8059224887425314,
+    "recall": 0.9058661880993775,
+    "tp": 258440,
+    "fp": 62236,
+    "fn": 26856,
+    "n_vol": 261
+   },
+   "fold": {
+    "train_eids": [
+     "KTLX20130520",
+     "KDMX20230331"
+    ],
+    "test_eid": "KDMX20240521",
+    "n_train": 383,
+    "n_val": 261,
+    "train_sec": 913.8
+   }
+  },
+  "refvelzrhrho_s0_test_KDMX20240521": {
+   "tag": "refvelzrhrho",
+   "seed": 0,
+   "channels": [
+    "ref",
+    "vel",
+    "zdr",
+    "rho"
+   ],
+   "params": 381937,
+   "best_val": {
+    "dice": 0.8458137569522922,
+    "epoch": 12
+   },
+   "full_val": {
+    "iou": 0.7443165264962933,
+    "dice": 0.8406717381782312,
+    "precision": 0.8472153555781508,
+    "recall": 0.9550326678256968,
+    "tp": 272467,
+    "fp": 49136,
+    "fn": 12829,
+    "n_vol": 261
+   },
+   "fold": {
+    "train_eids": [
+     "KTLX20130520",
+     "KDMX20230331"
+    ],
+    "test_eid": "KDMX20240521",
+    "n_train": 383,
+    "n_val": 261,
+    "train_sec": 1692.1
+   }
+  },
+  "refvel_s0_test_KDMX20230331": {
+   "tag": "refvel",
+   "seed": 0,
+   "channels": [
+    "ref",
+    "vel"
+   ],
+   "params": 381649,
+   "best_val": {
+    "dice": 0.6141483775263522,
+    "epoch": 5
+   },
+   "full_val": {
+    "iou": 0.5383013296651504,
+    "dice": 0.6152786181944471,
+    "precision": 0.9284253578732107,
+    "recall": 0.8189666280118542,
+    "tp": 25424,
+    "fp": 1960,
+    "fn": 5620,
+    "n_vol": 60
+   },
+   "fold": {
+    "train_eids": [
+     "KTLX20130520",
+     "KDMX20240521"
+    ],
+    "test_eid": "KDMX20230331",
+    "n_train": 584,
+    "n_val": 60,
+    "train_sec": 1509.8
+   }
+  },
+  "refvelzrhrho_s0_test_KDMX20230331": {
+   "tag": "refvelzrhrho",
+   "seed": 0,
+   "channels": [
+    "ref",
+    "vel",
+    "zdr",
+    "rho"
+   ],
+   "params": 381937,
+   "best_val": {
+    "dice": 0.6673267562937667,
+    "epoch": 8
+   },
+   "full_val": {
+    "iou": 0.5953532289264468,
+    "dice": 0.6551688080544746,
+    "precision": 0.9081610102604578,
+    "recall": 0.9266202808916377,
+    "tp": 28766,
+    "fp": 2909,
+    "fn": 2278,
+    "n_vol": 60
+   },
+   "fold": {
+    "train_eids": [
+     "KTLX20130520",
+     "KDMX20240521"
+    ],
+    "test_eid": "KDMX20230331",
+    "n_train": 584,
+    "n_val": 60,
+    "train_sec": 1915.5
+   }
+  }
+ },
+ "paired_diff_refvelzrhrho_minus_refvel": {
+  "KTLX20130520": {
+   "dice": 0.0005,
+   "iou": -0.0009,
+   "precision": -0.0442,
+   "recall": 0.0394
+  },
+  "KDMX20240521": {
+   "dice": 0.0534,
+   "iou": 0.0793,
+   "precision": 0.0413,
+   "recall": 0.0492
+  },
+  "KDMX20230331": {
+   "dice": 0.0399,
+   "iou": 0.0571,
+   "precision": -0.0203,
+   "recall": 0.1077
+  }
+ },
+ "total_sec": 9638.9
+}

@@ -1,0 +1,14 @@
+{
+ "ref_mean": 26.41211700439453,
+ "ref_std": 13.44073486328125,
+ "ref_min": -8.0,
+ "ref_max": 78.5,
+ "vel_mean": 3.5245230197906494,
+ "vel_std": 16.174253463745117,
+ "n_ref_samples": 7467969,
+ "n_vel_samples": 6998969,
+ "core_dbz": 45.0,
+ "core_min_cells": 9,
+ "fill_ref": "train ref_min",
+ "fill_vel": "0.0"
+}

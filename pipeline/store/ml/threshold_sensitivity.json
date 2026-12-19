@@ -1,0 +1,82 @@
+{
+ "note": "labels are algorithmic (REF>=X dBZ blobs >=9 cells), not survey truth; each threshold evaluated against its own model",
+ "40": {
+  "dbz": 40.0,
+  "model": "model_dbz40.pt",
+  "n_vol": 258,
+  "dice": 0.954,
+  "iou": 0.9124,
+  "precision": 0.9524,
+  "recall": 0.9541,
+  "gt_core_total": 9075,
+  "pred_core_total": 40469,
+  "gt_coverage_frac": 0.03049,
+  "gt_count_stability": {
+   "mean_abs_delta": 4.541,
+   "lag1_autocorr": 0.949
+  },
+  "pred_count_stability": {
+   "mean_abs_delta": 17.051,
+   "lag1_autocorr": 0.979
+  }
+ },
+ "45": {
+  "dbz": 45.0,
+  "model": "model.pt",
+  "n_vol": 258,
+  "dice": 0.95,
+  "iou": 0.9053,
+  "precision": 0.962,
+  "recall": 0.9415,
+  "gt_core_total": 7279,
+  "pred_core_total": 16036,
+  "gt_coverage_frac": 0.01523,
+  "gt_count_stability": {
+   "mean_abs_delta": 3.623,
+   "lag1_autocorr": 0.947
+  },
+  "pred_count_stability": {
+   "mean_abs_delta": 8.946,
+   "lag1_autocorr": 0.955
+  }
+ },
+ "50": {
+  "dbz": 50.0,
+  "model": "model_dbz50.pt",
+  "n_vol": 258,
+  "dice": 0.7435,
+  "iou": 0.6022,
+  "precision": 0.9427,
+  "recall": 0.6539,
+  "gt_core_total": 5160,
+  "pred_core_total": 4954,
+  "gt_coverage_frac": 0.00686,
+  "gt_count_stability": {
+   "mean_abs_delta": 3.117,
+   "lag1_autocorr": 0.925
+  },
+  "pred_count_stability": {
+   "mean_abs_delta": 3.346,
+   "lag1_autocorr": 0.916
+  }
+ },
+ "cross_eval_45model": {
+  "vs_label_40": {
+   "dice_proxy": 0.6563,
+   "iou": 0.546
+  },
+  "vs_label_45": {
+   "dice_proxy": 0.9516,
+   "iou": 0.9053
+  },
+  "vs_label_50": {
+   "dice_proxy": 0.6304,
+   "iou": 0.4792
+  }
+ },
+ "label_agreement_iou": {
+  "40v45": 0.551,
+  "40v50": 0.2698,
+  "45v50": 0.4762
+ }
+}

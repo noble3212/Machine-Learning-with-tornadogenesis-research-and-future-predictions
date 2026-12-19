@@ -1,0 +1,217 @@
+{
+ "purpose": "Cross-cycle environmental comparison for the 2024-05-21 Greenfield IA event. Pre-event cycles (16-20Z) give the pre-tornadogenesis baseline; 21Z (~1 h after 19:57Z touchdown) is retained for comparison only and should NOT be used as predictive input.",
+ "touchdown_utc": "2024-05-21T19:57:00Z",
+ "cycles": {
+  "16": {
+   "init_time": "2024-05-21T16:00:00Z",
+   "forecast_hour": 0.0,
+   "valid_time": "2024-05-21T16:00:00Z",
+   "file": "store\\hrrr\\2024-05-21_greenfield_ia\\hrrr.20240521_t16z_wrfsfcf00.grib2"
+  },
+  "17": {
+   "init_time": "2024-05-21T17:00:00Z",
+   "forecast_hour": 0.0,
+   "valid_time": "2024-05-21T17:00:00Z",
+   "file": "store\\hrrr\\2024-05-21_greenfield_ia\\hrrr.20240521_t17z_wrfsfcf00.grib2"
+  },
+  "18": {
+   "init_time": "2024-05-21T18:00:00Z",
+   "forecast_hour": 0.0,
+   "valid_time": "2024-05-21T18:00:00Z",
+   "file": "store\\hrrr\\2024-05-21_greenfield_ia\\hrrr.20240521_t18z_wrfsfcf00.grib2"
+  },
+  "19": {
+   "init_time": "2024-05-21T19:00:00Z",
+   "forecast_hour": 0.0,
+   "valid_time": "2024-05-21T19:00:00Z",
+   "file": "store\\hrrr\\2024-05-21_greenfield_ia\\hrrr.20240521_t19z_wrfsfcf00.grib2"
+  },
+  "20": {
+   "init_time": "2024-05-21T20:00:00Z",
+   "forecast_hour": 0.0,
+   "valid_time": "2024-05-21T20:00:00Z",
+   "file": "store\\hrrr\\2024-05-21_greenfield_ia\\hrrr.20240521_t20z_wrfsfcf00.grib2"
+  },
+  "21": {
+   "init_time": "2024-05-21T21:00:00Z",
+   "forecast_hour": 0.0,
+   "valid_time": "2024-05-21T21:00:00Z",
+   "file": "store\\hrrr\\2024-05-21_greenfield_ia\\hrrr.20240521_t21z_wrfsfcf00.grib2"
+  }
+ },
+ "variables": {
+  "16": {
+   "cape_surface": 520.0,
+   "cin_surface": -190.0,
+   "hlcy_0_1km": 238.7,
+   "hlcy_0_3km": 432.0,
+   "bulk_shear_850_500hPa": 25.35,
+   "pwat": 34.47,
+   "mslp_analysis": 99852.0,
+   "tmp_2m": 292.37,
+   "dpt_2m": 291.5,
+   "u_10m": -5.98,
+   "v_10m": 2.5,
+   "gust_surface": 10.43,
+   "cape_pfgl_9k": 700.0,
+   "cin_pfgl_9k": -135.0
+  },
+  "17": {
+   "cape_surface": 1450.0,
+   "cin_surface": -46.0,
+   "hlcy_0_1km": 160.4,
+   "hlcy_0_3km": 244.0,
+   "bulk_shear_850_500hPa": 27.12,
+   "pwat": 36.46,
+   "mslp_analysis": 99734.0,
+   "tmp_2m": 293.67,
+   "dpt_2m": 292.89,
+   "u_10m": -4.24,
+   "v_10m": 5.09,
+   "gust_surface": 10.12,
+   "cape_pfgl_9k": 1060.0,
+   "cin_pfgl_9k": -88.0
+  },
+  "18": {
+   "cape_surface": 2900.0,
+   "cin_surface": 0.0,
+   "hlcy_0_1km": 154.0,
+   "hlcy_0_3km": 167.0,
+   "bulk_shear_850_500hPa": 20.96,
+   "pwat": 33.34,
+   "mslp_analysis": 99559.0,
+   "tmp_2m": 295.52,
+   "dpt_2m": 294.33,
+   "u_10m": -2.03,
+   "v_10m": 6.54,
+   "gust_surface": 14.43,
+   "cape_pfgl_9k": 2210.0,
+   "cin_pfgl_9k": -13.0
+  },
+  "19": {
+   "cape_surface": 3920.0,
+   "cin_surface": 0.0,
+   "hlcy_0_1km": 138.8,
+   "hlcy_0_3km": 181.0,
+   "bulk_shear_850_500hPa": 22.13,
+   "pwat": 30.92,
+   "mslp_analysis": 99426.0,
+   "tmp_2m": 298.89,
+   "dpt_2m": 295.29,
+   "u_10m": -0.98,
+   "v_10m": 10.56,
+   "gust_surface": 16.33,
+   "cape_pfgl_9k": 2730.0,
+   "cin_pfgl_9k": 0.0
+  },
+  "20": {
+   "cape_surface": 3810.0,
+   "cin_surface": -4.0,
+   "hlcy_0_1km": 176.4,
+   "hlcy_0_3km": 276.0,
+   "bulk_shear_850_500hPa": 24.04,
+   "pwat": 38.11,
+   "mslp_analysis": 99274.0,
+   "tmp_2m": 298.98,
+   "dpt_2m": 294.82,
+   "u_10m": -2.38,
+   "v_10m": 11.12,
+   "gust_surface": 18.14,
+   "cape_pfgl_9k": 2990.0,
+   "cin_pfgl_9k": -1.0
+  },
+  "21": {
+   "cape_surface": 1680.0,
+   "cin_surface": 0.0,
+   "hlcy_0_1km": 29.3,
+   "hlcy_0_3km": 157.0,
+   "bulk_shear_850_500hPa": 22.06,
+   "pwat": 34.57,
+   "mslp_analysis": 99349.0,
+   "tmp_2m": 293.37,
+   "dpt_2m": 292.79,
+   "u_10m": 11.62,
+   "v_10m": 4.8,
+   "gust_surface": 19.97,
+   "cape_pfgl_9k": 1330.0,
+   "cin_pfgl_9k": -5.0
+  }
+ },
+ "pre_event_range_16_20Z": {
+  "cape_surface": {
+   "min": 520.0,
+   "max": 3920.0,
+   "range": 3400.0
+  },
+  "cin_surface": {
+   "min": -190.0,
+   "max": 0.0,
+   "range": 190.0
+  },
+  "hlcy_0_1km": {
+   "min": 138.8,
+   "max": 238.7,
+   "range": 99.9
+  },
+  "hlcy_0_3km": {
+   "min": 167.0,
+   "max": 432.0,
+   "range": 265.0
+  },
+  "bulk_shear_850_500hPa": {
+   "min": 20.96,
+   "max": 27.12,
+   "range": 6.16
+  },
+  "pwat": {
+   "min": 30.92,
+   "max": 38.11,
+   "range": 7.19
+  },
+  "mslp_analysis": {
+   "min": 99274.0,
+   "max": 99852.0,
+   "range": 578.0
+  },
+  "tmp_2m": {
+   "min": 292.37,
+   "max": 298.98,
+   "range": 6.61
+  },
+  "dpt_2m": {
+   "min": 291.5,
+   "max": 295.29,
+   "range": 3.79
+  },
+  "u_10m": {
+   "min": -5.98,
+   "max": -0.98,
+   "range": 5.0
+  },
+  "v_10m": {
+   "min": 2.5,
+   "max": 11.12,
+   "range": 8.62
+  },
+  "gust_surface": {
+   "min": 10.12,
+   "max": 18.14,
+   "range": 8.02
+  },
+  "cape_pfgl_9k": {
+   "min": 700.0,
+   "max": 2990.0,
+   "range": 2290.0
+  },
+  "cin_pfgl_9k": {
+   "min": -135.0,
+   "max": 0.0,
+   "range": 135.0
+  }
+ },
+ "notes": [
+  "wrfsfcf00 f00 analyses: init == valid, forecast_hour 0.",
+  "Missing from this product (documented, not substituted): SRH, LCL, storm-relative shear; fetch additional HRRR products if needed.",
+  "Nearest-grid-point sample (3 km Lambert CONUS grid); no spatial averaging."
+ ]
+}

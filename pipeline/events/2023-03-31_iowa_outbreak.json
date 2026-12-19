@@ -1,0 +1,11 @@
+{
+  "id": "2023-03-31_iowa_outbreak",
+  "name": "Iowa tornado outbreak, 31 March 2023",
+  "window_utc": ["2023-03-31T17:00:00Z", "2023-04-01T00:00:00Z"],
+  "bbox": [-93.1, 40.9, -90.9, 42.65],
+  "radars": ["KDMX"],
+  "spc_years": [2023],
+  "label_types": ["tornado"],
+  "hrrr": true,
+  "notes": "Third-event validation (Phase 2 LOEO). 21 tornado reports within 230 km of KDMX (mag dist: 1x4, 1x3, 8x2, 7x1, 1x0, 3x-9); raw time column 14:36-16:41 (ambiguous ~1h: 19:36-21:41Z CDT or 20:36-22:41Z CST reading - both inside window). Radar window 17Z-00Z covers pre-event baseline + both interpretations. Dual-pol verified: REF/VEL/SW/ZDR/RHO together at el 11-16 and 19-23 (VCP 212). KDMX only per scope control; KDVN optional 4th event."
+}

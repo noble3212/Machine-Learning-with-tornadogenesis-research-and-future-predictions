@@ -1,0 +1,8 @@
+{
+ "cpu_ms_per_vol": 62.0,
+ "gpu_ms_per_vol": 23.9,
+ "speedup": 2.6,
+ "max_abs_diff": 2.6702880859375e-05,
+ "mask_agreement": 1.0,
+ "gpu_device": "dml0"
+}

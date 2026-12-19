@@ -1,0 +1,101 @@
+{
+ "config": {
+  "steps": 30,
+  "model": "SmallUNet(2,16)",
+  "data": "synthetic 8x2x256x256, seed 0",
+  "opt": "AdamW lr 2e-4",
+  "loss": "Dice+MSE-on-sigmoid (DML-safe)"
+ },
+ "runs": {
+  "cpu": {
+   "device": "cpu",
+   "steps": 30,
+   "ms_per_step_median": 419.74,
+   "ms_per_step_mean": 426.48,
+   "warmup_dropped_median": 416.86,
+   "loss_first5": [
+    1.23231,
+    1.23251,
+    1.23182,
+    1.23205,
+    1.23114
+   ],
+   "loss_last5": [
+    1.21883,
+    1.21832,
+    1.21624,
+    1.21672,
+    1.2152
+   ],
+   "loss_mean": 1.22492,
+   "vram_mb": null,
+   "n_params": 381649
+  },
+  "dml0": {
+   "device": "dml0",
+   "steps": 30,
+   "ms_per_step_median": 105.72,
+   "ms_per_step_mean": 153.92,
+   "warmup_dropped_median": 105.43,
+   "loss_first5": [
+    1.23231,
+    1.23251,
+    1.23182,
+    1.23205,
+    1.23114
+   ],
+   "loss_last5": [
+    1.21883,
+    1.21832,
+    1.21624,
+    1.21672,
+    1.2152
+   ],
+   "loss_mean": 1.22492,
+   "vram_mb": null,
+   "n_params": 381649
+  },
+  "dml1": {
+   "device": "dml1",
+   "steps": 30,
+   "ms_per_step_median": 151.7,
+   "ms_per_step_mean": 305.44,
+   "warmup_dropped_median": 146.24,
+   "loss_first5": [
+    1.23231,
+    1.23251,
+    1.23182,
+    1.23205,
+    1.23114
+   ],
+   "loss_last5": [
+    1.21883,
+    1.21832,
+    1.21624,
+    1.21672,
+    1.2152
+   ],
+   "loss_mean": 1.22492,
+   "vram_mb": null,
+   "n_params": 381649
+  }
+ },
+ "consistency_cpu_vs_dml0": {
+  "max_rel_dev": 0.0,
+  "mean_rel_dev": 0.0,
+  "note": "loss-curve agreement within tolerance; NOT bitwise"
+ },
+ "speedup_vs_cpu": {
+  "dml0": 3.97,
+  "dml1": 2.77
+ },
+ "concurrency_demo": {
+  "date": "2026-12-18",
+  "method": "two processes, one per DML device, simultaneous 30-step benchmarks",
+  "dml0_concurrent_ms_per_step": 143.38,
+  "dml0_alone_ms_per_step": 105.72,
+  "dml1_concurrent_ms_per_step": 135.25,
+  "dml1_alone_ms_per_step": 151.7,
+  "note": "both cards train simultaneously; dml0 degrades ~36% under contention, combined throughput ~1.5x single-card. One-process-per-device is the supported pattern (multi-device single process hits an autograd engine assert)."
+ }
+}

@@ -1,0 +1,37 @@
+C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\train_segmenter.py:226: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  tot += float(loss)
+train: 539 volumes | val: 258 volumes
+train events: [('KOHX', '20110427'), ('KOHX', '20110428')]  val events: [('KDMX', '20240521')]
+model params: 381,649
+{"epoch": 1, "train_loss": 1.3732, "iou": 0.2871, "dice": 0.4399, "precision": 0.7414, "recall": 0.289, "tp": 483120, "fp": 168542, "fn": 1188423, "n_vol": 258, "epoch_sec": 165.1, "elapsed_sec": 165.1}
+{"epoch": 2, "train_loss": 1.0928, "iou": 0.5952, "dice": 0.7436, "precision": 0.6267, "recall": 0.943, "tp": 1576239, "fp": 938847, "fn": 95304, "n_vol": 258, "epoch_sec": 162.1, "elapsed_sec": 327.2}
+{"epoch": 3, "train_loss": 0.8841, "iou": 0.565, "dice": 0.7177, "precision": 0.5257, "recall": 0.9906, "tp": 1655782, "fp": 1493645, "fn": 15761, "n_vol": 258, "epoch_sec": 158.9, "elapsed_sec": 486.2}
+{"epoch": 4, "train_loss": 0.7559, "iou": 0.5886, "dice": 0.7354, "precision": 0.5395, "recall": 0.9961, "tp": 1664995, "fp": 1420977, "fn": 6548, "n_vol": 258, "epoch_sec": 151.9, "elapsed_sec": 638.1}
+{"epoch": 5, "train_loss": 0.6758, "iou": 0.4422, "dice": 0.6069, "precision": 0.3998, "recall": 0.9995, "tp": 1670654, "fp": 2507939, "fn": 889, "n_vol": 258, "epoch_sec": 161.8, "elapsed_sec": 799.9}
+{"epoch": 6, "train_loss": 0.6022, "iou": 0.6783, "dice": 0.8048, "precision": 0.9734, "recall": 0.6555, "tp": 1095673, "fp": 29933, "fn": 575870, "n_vol": 258, "epoch_sec": 160.5, "elapsed_sec": 960.3}
+{"epoch": 7, "train_loss": 0.5661, "iou": 0.7059, "dice": 0.826, "precision": 0.9669, "recall": 0.6949, "tp": 1161582, "fp": 39739, "fn": 509961, "n_vol": 258, "epoch_sec": 167.5, "elapsed_sec": 1127.8}
+{"epoch": 8, "train_loss": 0.5401, "iou": 0.6466, "dice": 0.7796, "precision": 0.5982, "recall": 0.9969, "tp": 1666288, "fp": 1119115, "fn": 5255, "n_vol": 258, "epoch_sec": 161.6, "elapsed_sec": 1289.4}
+{"epoch": 9, "train_loss": 0.5175, "iou": 0.7471, "dice": 0.853, "precision": 0.7236, "recall": 0.9882, "tp": 1651738, "fp": 630796, "fn": 19805, "n_vol": 258, "epoch_sec": 158.7, "elapsed_sec": 1448.2}
+{"epoch": 10, "train_loss": 0.4958, "iou": 0.7827, "dice": 0.877, "precision": 0.9618, "recall": 0.7819, "tp": 1307024, "fp": 51941, "fn": 364519, "n_vol": 258, "epoch_sec": 162.2, "elapsed_sec": 1610.4}
+{"epoch": 11, "train_loss": 0.4835, "iou": 0.8016, "dice": 0.8889, "precision": 0.965, "recall": 0.8011, "tp": 1339128, "fp": 48596, "fn": 332415, "n_vol": 258, "epoch_sec": 163.2, "elapsed_sec": 1773.6}
+{"epoch": 12, "train_loss": 0.4749, "iou": 0.6419, "dice": 0.7764, "precision": 0.5914, "recall": 0.9975, "tp": 1667394, "fp": 1151919, "fn": 4149, "n_vol": 258, "epoch_sec": 162.8, "elapsed_sec": 1936.4}
+{"epoch": 13, "train_loss": 0.4599, "iou": 0.6371, "dice": 0.7732, "precision": 0.5831, "recall": 0.9995, "tp": 1670674, "fp": 1194395, "fn": 869, "n_vol": 258, "epoch_sec": 162.5, "elapsed_sec": 2098.9}
+{"epoch": 14, "train_loss": 0.4399, "iou": 0.774, "dice": 0.8708, "precision": 0.7483, "recall": 0.9905, "tp": 1655591, "fp": 557024, "fn": 15952, "n_vol": 258, "epoch_sec": 155.1, "elapsed_sec": 2254.0}
+{"epoch": 15, "train_loss": 0.3832, "iou": 0.6373, "dice": 0.7739, "precision": 0.9956, "recall": 0.5937, "tp": 992317, "fp": 4382, "fn": 679226, "n_vol": 258, "epoch_sec": 162.4, "elapsed_sec": 2416.4}
+{"epoch": 16, "train_loss": 0.264, "iou": 0.8217, "dice": 0.9006, "precision": 0.8013, "recall": 0.9846, "tp": 1645738, "fp": 408084, "fn": 25805, "n_vol": 258, "epoch_sec": 145.8, "elapsed_sec": 2562.2}
+{"epoch": 17, "train_loss": 0.1862, "iou": 0.8544, "dice": 0.9211, "precision": 0.9836, "recall": 0.8588, "tp": 1435472, "fp": 23889, "fn": 236071, "n_vol": 258, "epoch_sec": 144.6, "elapsed_sec": 2706.8}
+{"epoch": 18, "train_loss": 0.1524, "iou": 0.6098, "dice": 0.752, "precision": 0.5542, "recall": 0.9997, "tp": 1671087, "fp": 1344303, "fn": 456, "n_vol": 258, "epoch_sec": 145.9, "elapsed_sec": 2852.7}
+{"epoch": 19, "train_loss": 0.1355, "iou": 0.8642, "dice": 0.9269, "precision": 0.9193, "recall": 0.9378, "tp": 1567639, "fp": 137681, "fn": 103904, "n_vol": 258, "epoch_sec": 142.8, "elapsed_sec": 2995.5}
+{"epoch": 20, "train_loss": 0.1308, "iou": 0.8056, "dice": 0.8904, "precision": 0.7775, "recall": 0.9979, "tp": 1668115, "fp": 477397, "fn": 3428, "n_vol": 258, "epoch_sec": 142.8, "elapsed_sec": 3138.3}
+{"epoch": 21, "train_loss": 0.1295, "iou": 0.7423, "dice": 0.849, "precision": 0.6989, "recall": 0.9981, "tp": 1668437, "fp": 718742, "fn": 3106, "n_vol": 258, "epoch_sec": 142.8, "elapsed_sec": 3281.1}
+{"epoch": 22, "train_loss": 0.1298, "iou": 0.5958, "dice": 0.7396, "precision": 0.5294, "recall": 0.9992, "tp": 1670255, "fp": 1484586, "fn": 1288, "n_vol": 258, "epoch_sec": 142.3, "elapsed_sec": 3423.4}
+{"epoch": 23, "train_loss": 0.1142, "iou": 0.8952, "dice": 0.9445, "precision": 0.9384, "recall": 0.9563, "tp": 1598460, "fp": 104850, "fn": 73083, "n_vol": 258, "epoch_sec": 143.4, "elapsed_sec": 3566.9}
+{"epoch": 24, "train_loss": 0.113, "iou": 0.8978, "dice": 0.9458, "precision": 0.9093, "recall": 0.9798, "tp": 1637744, "fp": 163338, "fn": 33799, "n_vol": 258, "epoch_sec": 142.5, "elapsed_sec": 3709.4}
+{"epoch": 25, "train_loss": 0.1077, "iou": 0.8771, "dice": 0.9341, "precision": 0.8738, "recall": 0.992, "tp": 1658129, "fp": 239434, "fn": 13414, "n_vol": 258, "epoch_sec": 142.4, "elapsed_sec": 3851.8}
+{"epoch": 26, "train_loss": 0.1097, "iou": 0.8304, "dice": 0.9062, "precision": 0.8102, "recall": 0.9933, "tp": 1660273, "fp": 389008, "fn": 11270, "n_vol": 258, "epoch_sec": 142.9, "elapsed_sec": 3994.7}
+{"epoch": 27, "train_loss": 0.1211, "iou": 0.6773, "dice": 0.8036, "precision": 0.6274, "recall": 0.9986, "tp": 1669170, "fp": 991249, "fn": 2373, "n_vol": 258, "epoch_sec": 142.8, "elapsed_sec": 4137.5}
+{"epoch": 28, "train_loss": 0.1121, "iou": 0.8539, "dice": 0.9203, "precision": 0.8342, "recall": 0.9924, "tp": 1658849, "fp": 329775, "fn": 12694, "n_vol": 258, "epoch_sec": 142.3, "elapsed_sec": 4279.8}
+{"epoch": 29, "train_loss": 0.1045, "iou": 0.9124, "dice": 0.954, "precision": 0.9524, "recall": 0.9541, "tp": 1594810, "fp": 79788, "fn": 76733, "n_vol": 258, "epoch_sec": 142.0, "elapsed_sec": 4421.8}
+{"epoch": 30, "train_loss": 0.1124, "iou": 0.8513, "dice": 0.9187, "precision": 0.8342, "recall": 0.9894, "tp": 1653855, "fp": 328777, "fn": 17688, "n_vol": 258, "epoch_sec": 142.9, "elapsed_sec": 4564.7}
+done. best val dice 0.9540 (epoch 29); model -> C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\model_dbz40.pt

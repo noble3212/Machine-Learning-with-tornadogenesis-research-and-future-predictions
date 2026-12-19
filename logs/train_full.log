@@ -1,0 +1,15 @@
+C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\train_segmenter.py:197: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  tot += float(loss)
+train: 539 volumes | val: 258 volumes
+train events: [('KOHX', '20110427'), ('KOHX', '20110428')]  val events: [('KDMX', '20240521')]
+model params: 381,649
+{"epoch": 1, "train_loss": 1.024, "iou": 0.6333, "dice": 0.773, "precision": 0.7528, "recall": 0.8359, "tp": 698187, "fp": 229284, "fn": 137075, "n_vol": 258, "epoch_sec": 139.8, "elapsed_sec": 139.8}
+{"epoch": 2, "train_loss": 0.6329, "iou": 0.5627, "dice": 0.715, "precision": 0.5346, "recall": 0.9882, "tp": 825396, "fp": 718581, "fn": 9866, "n_vol": 258, "epoch_sec": 142.1, "elapsed_sec": 281.9}
+{"epoch": 3, "train_loss": 0.5581, "iou": 0.6078, "dice": 0.7497, "precision": 0.56, "recall": 0.9861, "tp": 823638, "fp": 647141, "fn": 11624, "n_vol": 258, "epoch_sec": 136.0, "elapsed_sec": 417.9}
+{"epoch": 4, "train_loss": 0.4901, "iou": 0.3934, "dice": 0.5575, "precision": 0.9982, "recall": 0.3623, "tp": 302636, "fp": 554, "fn": 532626, "n_vol": 258, "epoch_sec": 134.7, "elapsed_sec": 552.5}
+{"epoch": 5, "train_loss": 0.3184, "iou": 0.0, "dice": 0.0, "precision": 0.0, "recall": 0.0, "tp": 0, "fp": 0, "fn": 835262, "n_vol": 258, "epoch_sec": 141.3, "elapsed_sec": 693.8}
+{"epoch": 6, "train_loss": 0.2584, "iou": 0.1195, "dice": 0.2036, "precision": 0.9996, "recall": 0.091, "tp": 75974, "fp": 34, "fn": 759288, "n_vol": 258, "epoch_sec": 134.2, "elapsed_sec": 828.0}
+{"epoch": 7, "train_loss": 0.2543, "iou": 0.045, "dice": 0.0812, "precision": 0.9999, "recall": 0.0309, "tp": 25808, "fp": 2, "fn": 809454, "n_vol": 258, "epoch_sec": 132.2, "elapsed_sec": 960.3}
+early stop at epoch 7 (best dice 0.7730 @ 1)
+done. best val dice 0.7730 (epoch 1); model -> C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\model.pt

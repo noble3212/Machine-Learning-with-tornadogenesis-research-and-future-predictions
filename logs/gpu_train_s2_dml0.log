@@ -1,0 +1,30 @@
+[gpu-train] device=dml0 seed=2 epochs=30 lr=0.001
+[gpu-train] channels=['ref', 'vel', 'zdr', 'rho'] train=323 val=261
+[gpu-train] preloading...
+  train 100/323
+  train 200/323
+  train 300/323
+  val 100/261
+  val 200/261
+[gpu-train] preload done
+[gpu-train] resolved loss = bcedice
+[gpu-train] params=381,937
+[gpu-train dml0 s2] {"epoch": 1, "train_loss": 1.2744, "iou": 0.3687, "dice": 0.5193, "precision": 0.4549, "recall": 0.9273, "tp": 88452, "fp": 105995, "fn": 6935, "n_vol": 87, "val_stride": 3, "epoch_sec": 31.1, "elapsed_sec": 31.1}
+[gpu-train dml0 s2] {"epoch": 2, "train_loss": 0.9209, "iou": 0.5076, "dice": 0.6543, "precision": 0.5473, "recall": 0.9632, "tp": 91881, "fp": 76001, "fn": 3506, "n_vol": 87, "val_stride": 3, "epoch_sec": 31.3, "elapsed_sec": 62.4}
+[gpu-train dml0 s2] {"epoch": 3, "train_loss": 0.779, "iou": 0.6092, "dice": 0.7284, "precision": 0.876, "recall": 0.8249, "tp": 78685, "fp": 11141, "fn": 16702, "n_vol": 87, "val_stride": 3, "epoch_sec": 31.2, "elapsed_sec": 93.7}
+[gpu-train dml0 s2] {"epoch": 4, "train_loss": 0.7079, "iou": 0.67, "dice": 0.7868, "precision": 0.8894, "recall": 0.8351, "tp": 79653, "fp": 9910, "fn": 15734, "n_vol": 87, "val_stride": 3, "epoch_sec": 30.9, "elapsed_sec": 124.6}
+[gpu-train dml0 s2] {"epoch": 5, "train_loss": 0.4322, "iou": 0.6483, "dice": 0.7595, "precision": 0.8978, "recall": 0.8461, "tp": 80707, "fp": 9184, "fn": 14680, "n_vol": 87, "val_stride": 3, "epoch_sec": 30.9, "elapsed_sec": 155.6}
+[gpu-train dml0 s2] {"epoch": 6, "train_loss": 0.1297, "iou": 0.7017, "dice": 0.8064, "precision": 0.8443, "recall": 0.915, "tp": 87275, "fp": 16090, "fn": 8112, "n_vol": 87, "val_stride": 3, "epoch_sec": 33.5, "elapsed_sec": 189.1}
+[gpu-train dml0 s2] {"epoch": 7, "train_loss": 0.1035, "iou": 0.6827, "dice": 0.7919, "precision": 0.821, "recall": 0.9258, "tp": 88308, "fp": 19247, "fn": 7079, "n_vol": 87, "val_stride": 3, "epoch_sec": 31.1, "elapsed_sec": 220.3}
+[gpu-train dml0 s2] {"epoch": 8, "train_loss": 0.0873, "iou": 0.6921, "dice": 0.7987, "precision": 0.8067, "recall": 0.9515, "tp": 90756, "fp": 21751, "fn": 4631, "n_vol": 87, "val_stride": 3, "epoch_sec": 31.2, "elapsed_sec": 251.5}
+[gpu-train dml0 s2] {"epoch": 9, "train_loss": 0.0922, "iou": 0.6882, "dice": 0.8042, "precision": 0.8765, "recall": 0.8235, "tp": 78553, "fp": 11069, "fn": 16834, "n_vol": 87, "val_stride": 3, "epoch_sec": 31.2, "elapsed_sec": 282.7}
+[gpu-train dml0 s2] {"epoch": 10, "train_loss": 0.0914, "iou": 0.7262, "dice": 0.8253, "precision": 0.8575, "recall": 0.9392, "tp": 89591, "fp": 14892, "fn": 5796, "n_vol": 87, "val_stride": 3, "epoch_sec": 31.3, "elapsed_sec": 314.0}
+[gpu-train dml0 s2] {"epoch": 11, "train_loss": 0.0795, "iou": 0.6611, "dice": 0.7716, "precision": 0.7863, "recall": 0.9473, "tp": 90364, "fp": 24557, "fn": 5023, "n_vol": 87, "val_stride": 3, "epoch_sec": 31.4, "elapsed_sec": 345.4}
+[gpu-train dml0 s2] {"epoch": 12, "train_loss": 0.0784, "iou": 0.7169, "dice": 0.8196, "precision": 0.8201, "recall": 0.9586, "tp": 91437, "fp": 20055, "fn": 3950, "n_vol": 87, "val_stride": 3, "epoch_sec": 45.1, "elapsed_sec": 390.6}
+[gpu-train dml0 s2] {"epoch": 13, "train_loss": 0.0833, "iou": 0.7219, "dice": 0.8252, "precision": 0.8267, "recall": 0.9518, "tp": 90793, "fp": 19035, "fn": 4594, "n_vol": 87, "val_stride": 3, "epoch_sec": 30.6, "elapsed_sec": 421.2}
+[gpu-train dml0 s2] {"epoch": 14, "train_loss": 0.0823, "iou": 0.6631, "dice": 0.7841, "precision": 0.9054, "recall": 0.7859, "tp": 74964, "fp": 7828, "fn": 20423, "n_vol": 87, "val_stride": 3, "epoch_sec": 31.1, "elapsed_sec": 452.3}
+[gpu-train dml0 s2] {"epoch": 15, "train_loss": 0.0801, "iou": 0.6948, "dice": 0.7959, "precision": 0.855, "recall": 0.9462, "tp": 90254, "fp": 15302, "fn": 5133, "n_vol": 87, "val_stride": 3, "epoch_sec": 31.0, "elapsed_sec": 483.4}
+[gpu-train dml0 s2] {"epoch": 16, "train_loss": 0.0775, "iou": 0.7269, "dice": 0.8188, "precision": 0.9073, "recall": 0.9149, "tp": 87267, "fp": 8918, "fn": 8120, "n_vol": 87, "val_stride": 3, "epoch_sec": 31.1, "elapsed_sec": 514.5}
+[gpu-train] early stop at epoch 16 (best dice 0.8253 @ 10)
+[gpu-train] FULL val (all 261 volumes): {"iou": 0.7221830870744468, "dice": 0.8229142945780126, "precision": 0.8538107794805162, "recall": 0.9397257585104594, "tp": 268100, "fp": 45904, "fn": 17196, "n_vol": 261}
+[gpu-train] wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\gpu_train_results.json

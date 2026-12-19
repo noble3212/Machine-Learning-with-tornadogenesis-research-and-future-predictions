@@ -1,0 +1,149 @@
+{
+ "built_utc": "2026-12-17T09:14:51.613121Z",
+ "labeling": {
+  "torn_km": 40.0,
+  "neg_km": 80.0,
+  "window_min": 120.0,
+  "time_candidates_h": [
+   -1.0,
+   0.0,
+   1.0
+  ],
+  "note": "SPC time column ambiguous ~1h; Moore mag-5 row additionally matched to official 2013-05-21T00:03Z"
+ },
+ "vel_caveat": "VEL grid is max-composite; vel_min/rotation proxy is a lower bound on true velocity-couplet strength",
+ "events": [
+  {
+   "event": "KOHX20110427",
+   "role": "train",
+   "out": "tracks_KOHX20110427.npz",
+   "class_feature_medians": {
+    "tornadic": {
+     "n_scans": 4.0,
+     "duration_min": 17.483,
+     "motion_kmh": 102.579,
+     "area_mean": 16.75,
+     "area_max": 31.0,
+     "area_trend": -0.981,
+     "ref_max_max": 55.0,
+     "ref_trend": 1.711,
+     "vel_max_max": 28.0,
+     "vel_min_min": -24.5,
+     "rot_max": 50.5
+    },
+    "nontornadic": {
+     "n_scans": 4.0,
+     "duration_min": 17.483,
+     "motion_kmh": 94.563,
+     "area_mean": 16.0,
+     "area_max": 30.0,
+     "area_trend": -5.258,
+     "ref_max_max": 53.5,
+     "ref_trend": 0.003,
+     "vel_max_max": 26.5,
+     "vel_min_min": -17.5,
+     "rot_max": 27.5
+    }
+   }
+  },
+  {
+   "event": "KOHX20110428",
+   "role": "train",
+   "out": "tracks_KOHX20110428.npz",
+   "class_feature_medians": {
+    "tornadic": {
+     "n_scans": 3.0,
+     "duration_min": 8.767,
+     "motion_kmh": 98.546,
+     "area_mean": 12.6,
+     "area_max": 16.0,
+     "area_trend": -7.427,
+     "ref_max_max": 60.5,
+     "ref_trend": 0.711,
+     "vel_max_max": 28.0,
+     "vel_min_min": -25.0,
+     "rot_max": 53.0
+    },
+    "nontornadic": {
+     "n_scans": 3.0,
+     "duration_min": 13.15,
+     "motion_kmh": 95.937,
+     "area_mean": 14.0,
+     "area_max": 21.5,
+     "area_trend": 1.097,
+     "ref_max_max": 55.0,
+     "ref_trend": 1.23,
+     "vel_max_max": 28.5,
+     "vel_min_min": -27.25,
+     "rot_max": 54.75
+    }
+   }
+  },
+  {
+   "event": "KTLX20130520",
+   "role": "heldout",
+   "out": "tracks_KTLX20130520.npz",
+   "class_feature_medians": {
+    "tornadic": {
+     "n_scans": 4.0,
+     "duration_min": 13.733,
+     "motion_kmh": 66.816,
+     "area_mean": 27.357,
+     "area_max": 47.0,
+     "area_trend": -16.413,
+     "ref_max_max": 58.5,
+     "ref_trend": 2.827,
+     "vel_max_max": 21.5,
+     "vel_min_min": -7.5,
+     "rot_max": 21.5
+    },
+    "nontornadic": {
+     "n_scans": 3.0,
+     "duration_min": 12.025,
+     "motion_kmh": 71.605,
+     "area_mean": 18.0,
+     "area_max": 30.0,
+     "area_trend": 1.469,
+     "ref_max_max": 59.5,
+     "ref_trend": 3.375,
+     "vel_max_max": 26.0,
+     "vel_min_min": -22.5,
+     "rot_max": 39.75
+    }
+   }
+  },
+  {
+   "event": "KDMX20240521",
+   "role": "heldout",
+   "out": "tracks_KDMX20240521.npz",
+   "class_feature_medians": {
+    "tornadic": {
+     "n_scans": 2.0,
+     "duration_min": 13.35,
+     "motion_kmh": 76.098,
+     "area_mean": 39.325,
+     "area_max": 45.5,
+     "area_trend": 135.25,
+     "ref_max_max": 59.75,
+     "ref_trend": 2.087,
+     "vel_max_max": 25.5,
+     "vel_min_min": -23.0,
+     "rot_max": 48.0
+    },
+    "nontornadic": {
+     "n_scans": 3.0,
+     "duration_min": 15.833,
+     "motion_kmh": 57.819,
+     "area_mean": 15.0,
+     "area_max": 24.0,
+     "area_trend": -2.44,
+     "ref_max_max": 56.5,
+     "ref_trend": -0.219,
+     "vel_max_max": 23.5,
+     "vel_min_min": -9.5,
+     "rot_max": 26.0
+    }
+   }
+  }
+ ]
+}

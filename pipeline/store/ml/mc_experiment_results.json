@@ -1,0 +1,85 @@
+{
+ "train": {
+  "radar": "KTLX",
+  "date": "20130520",
+  "n": 323
+ },
+ "val": {
+  "radar": "KDMX",
+  "date": "20240521",
+  "n": 261
+ },
+ "val_stride_per_epoch": 3,
+ "variants": {
+  "refvel": {
+   "tag": "refvel",
+   "channels": [
+    "ref",
+    "vel"
+   ],
+   "params": 381649,
+   "best_val": {
+    "dice": 0.7931387906813017,
+    "epoch": 7
+   },
+   "full_val": {
+    "iou": 0.6804927719585782,
+    "dice": 0.7946735357540148,
+    "precision": 0.8784373304395008,
+    "recall": 0.8512001570298917,
+    "tp": 242844,
+    "fp": 33606,
+    "fn": 42452,
+    "n_vol": 261
+   }
+  },
+  "refvelsw": {
+   "tag": "refvelsw",
+   "channels": [
+    "ref",
+    "vel",
+    "sw"
+   ],
+   "params": 381793,
+   "best_val": {
+    "dice": 0.7552577875391911,
+    "epoch": 13
+   },
+   "full_val": {
+    "iou": 0.6361230926941995,
+    "dice": 0.7533912446543182,
+    "precision": 0.8590391207205207,
+    "recall": 0.8678915932925804,
+    "tp": 247606,
+    "fp": 40630,
+    "fn": 37690,
+    "n_vol": 261
+   }
+  },
+  "full": {
+   "tag": "full",
+   "channels": [
+    "ref",
+    "vel",
+    "sw",
+    "zdr",
+    "rho"
+   ],
+   "params": 382081,
+   "best_val": {
+    "dice": 0.8448965677928785,
+    "epoch": 26
+   },
+   "full_val": {
+    "iou": 0.7517663865277383,
+    "dice": 0.8416340599636787,
+    "precision": 0.8953558765026377,
+    "recall": 0.9435042902809714,
+    "tp": 269178,
+    "fp": 31460,
+    "fn": 16118,
+    "n_vol": 261
+   }
+  }
+ }
+}

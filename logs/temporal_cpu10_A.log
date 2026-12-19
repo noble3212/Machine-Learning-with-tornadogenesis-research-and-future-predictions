@@ -1,0 +1,11 @@
+device=cpu
+KTLX20130520: 316 tracks (38 pos) env_missing_frac=1.00
+KDMX20240521: 512 tracks (81 pos) env_missing_frac=0.00
+KDMX20230331: 139 tracks (93 pos) env_missing_frac=0.00
+  [radar] test KTLX20130520: AUC 0.474+-0.019 CSI 0.098+-0.007 FAR 0.889+-0.008
+  [radar+env] test KTLX20130520: AUC 0.666+-0.061 CSI 0.119+-0.031 FAR 0.792+-0.07
+  [radar] test KDMX20240521: AUC 0.407+-0.035 CSI 0.114+-0.015 FAR 0.872+-0.015
+  [radar+env] test KDMX20240521: AUC 0.824+-0.018 CSI 0.417+-0.024 FAR 0.289+-0.05
+  [radar] test KDMX20230331: AUC 0.375+-0.045 CSI 0.067+-0.018 FAR 0.543+-0.042
+  [radar+env] test KDMX20230331: AUC 0.484+-0.045 CSI 0.14+-0.029 FAR 0.455+-0.065
+wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\..\store\ml\phase2\temporal_results_cpu10_partA.json

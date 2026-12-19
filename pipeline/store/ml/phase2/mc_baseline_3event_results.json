@@ -1,0 +1,343 @@
+{
+ "protocol": "leave-one-event-out across 3 mc events; FEAT11 vs FEAT14 vs FEAT16 on identical npz files; baselines only. FEAT14 = FEAT16 minus sw_ring_max/sw_core_mean (classification analogue of REF+VEL+ZDR+RHO winner).",
+ "n_base_features": 11,
+ "feat_groups": {
+  "feat11": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "feat14": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   13,
+   14,
+   15
+  ],
+  "feat16": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ "comparisons": {
+  "train_KDMX20240521+KDMX20230331_test_KTLX20130520_11col": {
+   "n_train": 651,
+   "n_train_by_event": {
+    "KDMX20240521": 512,
+    "KDMX20230331": 139
+   },
+   "n_test": 316,
+   "n_test_pos": 38,
+   "logreg": {
+    "tp": 9,
+    "fp": 98,
+    "fn": 29,
+    "pod": 0.237,
+    "far": 0.916,
+    "csi": 0.066,
+    "precision": 0.084,
+    "recall": 0.237
+   },
+   "brier": 0.242,
+   "ece": 0.2895,
+   "auc": 0.452,
+   "per_report_any_track_flagged": {
+    "n": 2,
+    "frac": 1.0
+   }
+  },
+  "train_KDMX20240521+KDMX20230331_test_KTLX20130520_14col": {
+   "n_train": 651,
+   "n_train_by_event": {
+    "KDMX20240521": 512,
+    "KDMX20230331": 139
+   },
+   "n_test": 316,
+   "n_test_pos": 38,
+   "logreg": {
+    "tp": 11,
+    "fp": 59,
+    "fn": 27,
+    "pod": 0.289,
+    "far": 0.843,
+    "csi": 0.113,
+    "precision": 0.157,
+    "recall": 0.289
+   },
+   "brier": 0.1598,
+   "ece": 0.1755,
+   "auc": 0.697,
+   "per_report_any_track_flagged": {
+    "n": 2,
+    "frac": 1.0
+   }
+  },
+  "train_KDMX20240521+KDMX20230331_test_KTLX20130520_16col": {
+   "n_train": 651,
+   "n_train_by_event": {
+    "KDMX20240521": 512,
+    "KDMX20230331": 139
+   },
+   "n_test": 316,
+   "n_test_pos": 38,
+   "logreg": {
+    "tp": 12,
+    "fp": 57,
+    "fn": 26,
+    "pod": 0.316,
+    "far": 0.826,
+    "csi": 0.126,
+    "precision": 0.174,
+    "recall": 0.316
+   },
+   "brier": 0.1558,
+   "ece": 0.1757,
+   "auc": 0.716,
+   "per_report_any_track_flagged": {
+    "n": 2,
+    "frac": 1.0
+   }
+  },
+  "train_KTLX20130520+KDMX20230331_test_KDMX20240521_11col": {
+   "n_train": 455,
+   "n_train_by_event": {
+    "KTLX20130520": 316,
+    "KDMX20230331": 139
+   },
+   "n_test": 512,
+   "n_test_pos": 81,
+   "logreg": {
+    "tp": 44,
+    "fp": 313,
+    "fn": 37,
+    "pod": 0.543,
+    "far": 0.877,
+    "csi": 0.112,
+    "precision": 0.123,
+    "recall": 0.543
+   },
+   "brier": 0.4369,
+   "ece": 0.5183,
+   "auc": 0.434,
+   "per_report_any_track_flagged": {
+    "n": 9,
+    "frac": 0.556
+   }
+  },
+  "train_KTLX20130520+KDMX20230331_test_KDMX20240521_14col": {
+   "n_train": 455,
+   "n_train_by_event": {
+    "KTLX20130520": 316,
+    "KDMX20230331": 139
+   },
+   "n_test": 512,
+   "n_test_pos": 81,
+   "logreg": {
+    "tp": 58,
+    "fp": 274,
+    "fn": 23,
+    "pod": 0.716,
+    "far": 0.825,
+    "csi": 0.163,
+    "precision": 0.175,
+    "recall": 0.716
+   },
+   "brier": 0.3866,
+   "ece": 0.4611,
+   "auc": 0.628,
+   "per_report_any_track_flagged": {
+    "n": 9,
+    "frac": 0.667
+   }
+  },
+  "train_KTLX20130520+KDMX20230331_test_KDMX20240521_16col": {
+   "n_train": 455,
+   "n_train_by_event": {
+    "KTLX20130520": 316,
+    "KDMX20230331": 139
+   },
+   "n_test": 512,
+   "n_test_pos": 81,
+   "logreg": {
+    "tp": 59,
+    "fp": 264,
+    "fn": 22,
+    "pod": 0.728,
+    "far": 0.817,
+    "csi": 0.171,
+    "precision": 0.183,
+    "recall": 0.728
+   },
+   "brier": 0.3846,
+   "ece": 0.4569,
+   "auc": 0.642,
+   "per_report_any_track_flagged": {
+    "n": 9,
+    "frac": 0.778
+   }
+  },
+  "train_KTLX20130520+KDMX20240521_test_KDMX20230331_11col": {
+   "n_train": 828,
+   "n_train_by_event": {
+    "KTLX20130520": 316,
+    "KDMX20240521": 512
+   },
+   "n_test": 139,
+   "n_test_pos": 93,
+   "logreg": {
+    "tp": 52,
+    "fp": 24,
+    "fn": 41,
+    "pod": 0.559,
+    "far": 0.316,
+    "csi": 0.444,
+    "precision": 0.684,
+    "recall": 0.559
+   },
+   "brier": 0.2481,
+   "ece": 0.1576,
+   "auc": 0.566,
+   "per_report_any_track_flagged": {
+    "n": 11,
+    "frac": 1.0
+   }
+  },
+  "train_KTLX20130520+KDMX20240521_test_KDMX20230331_14col": {
+   "n_train": 828,
+   "n_train_by_event": {
+    "KTLX20130520": 316,
+    "KDMX20240521": 512
+   },
+   "n_test": 139,
+   "n_test_pos": 93,
+   "logreg": {
+    "tp": 26,
+    "fp": 15,
+    "fn": 67,
+    "pod": 0.28,
+    "far": 0.366,
+    "csi": 0.241,
+    "precision": 0.634,
+    "recall": 0.28
+   },
+   "brier": 0.452,
+   "ece": 0.4368,
+   "auc": 0.39,
+   "per_report_any_track_flagged": {
+    "n": 11,
+    "frac": 0.727
+   }
+  },
+  "train_KTLX20130520+KDMX20240521_test_KDMX20230331_16col": {
+   "n_train": 828,
+   "n_train_by_event": {
+    "KTLX20130520": 316,
+    "KDMX20240521": 512
+   },
+   "n_test": 139,
+   "n_test_pos": 93,
+   "logreg": {
+    "tp": 23,
+    "fp": 16,
+    "fn": 70,
+    "pod": 0.247,
+    "far": 0.41,
+    "csi": 0.211,
+    "precision": 0.59,
+    "recall": 0.247
+   },
+   "brier": 0.4654,
+   "ece": 0.488,
+   "auc": 0.433,
+   "per_report_any_track_flagged": {
+    "n": 11,
+    "frac": 0.545
+   }
+  },
+  "univariate_auc_KTLX20130520": {
+   "sw_core_mean": 0.011,
+   "zdr_core_max": 0.893,
+   "zdr_core_min": 0.849,
+   "rot_max": 0.234,
+   "vel_min_min": 0.744,
+   "vel_max_max": 0.28,
+   "rho_core_min": 0.681,
+   "n_scans": 0.324,
+   "area_mean": 0.671,
+   "duration_min": 0.344,
+   "sw_ring_max": 0.344,
+   "area_max": 0.592,
+   "ref_max_max": 0.41,
+   "motion_kmh": 0.425,
+   "area_trend": 0.436,
+   "ref_trend": 0.544
+  },
+  "univariate_auc_KDMX20240521": {
+   "vel_min_min": 0.147,
+   "vel_max_max": 0.842,
+   "rot_max": 0.839,
+   "motion_kmh": 0.746,
+   "sw_ring_max": 0.698,
+   "area_max": 0.696,
+   "area_mean": 0.69,
+   "duration_min": 0.637,
+   "ref_max_max": 0.636,
+   "zdr_core_max": 0.625,
+   "n_scans": 0.615,
+   "area_trend": 0.594,
+   "rho_core_min": 0.552,
+   "ref_trend": 0.537,
+   "zdr_core_min": 0.515,
+   "sw_core_mean": 0.498
+  },
+  "univariate_auc_KDMX20230331": {
+   "area_trend": 0.294,
+   "vel_min_min": 0.66,
+   "rot_max": 0.373,
+   "ref_trend": 0.375,
+   "sw_ring_max": 0.394,
+   "ref_max_max": 0.399,
+   "sw_core_mean": 0.421,
+   "vel_max_max": 0.43,
+   "n_scans": 0.562,
+   "duration_min": 0.556,
+   "area_max": 0.546,
+   "rho_core_min": 0.454,
+   "zdr_core_min": 0.467,
+   "zdr_core_max": 0.468,
+   "area_mean": 0.526,
+   "motion_kmh": 0.507
+  }
+ }
+}

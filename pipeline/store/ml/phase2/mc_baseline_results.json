@@ -1,0 +1,126 @@
+{
+ "protocol": "leave-one-event-out between mc events; FEAT11 vs FEAT16 on identical npz files; baselines only",
+ "n_base_features": 11,
+ "comparisons": {
+  "train_KDMX20240521_test_KTLX20130520_feat11": {
+   "n_train": 512,
+   "n_test": 316,
+   "n_test_pos": 38,
+   "logreg": {
+    "tp": 10,
+    "fp": 132,
+    "fn": 28,
+    "pod": 0.263,
+    "far": 0.93,
+    "csi": 0.059,
+    "precision": 0.07,
+    "recall": 0.263
+   },
+   "brier": 0.2924,
+   "auc": 0.345,
+   "per_report_any_track_flagged": {
+    "n": 2,
+    "frac": 1.0
+   }
+  },
+  "train_KDMX20240521_test_KTLX20130520_feat16": {
+   "n_train": 512,
+   "n_test": 316,
+   "n_test_pos": 38,
+   "logreg": {
+    "tp": 26,
+    "fp": 42,
+    "fn": 12,
+    "pod": 0.684,
+    "far": 0.618,
+    "csi": 0.325,
+    "precision": 0.382,
+    "recall": 0.684
+   },
+   "brier": 0.1162,
+   "auc": 0.868,
+   "per_report_any_track_flagged": {
+    "n": 2,
+    "frac": 1.0
+   }
+  },
+  "train_KTLX20130520_test_KDMX20240521_feat11": {
+   "n_train": 316,
+   "n_test": 512,
+   "n_test_pos": 81,
+   "logreg": {
+    "tp": 33,
+    "fp": 258,
+    "fn": 48,
+    "pod": 0.407,
+    "far": 0.887,
+    "csi": 0.097,
+    "precision": 0.113,
+    "recall": 0.407
+   },
+   "brier": 0.3989,
+   "auc": 0.389,
+   "per_report_any_track_flagged": {
+    "n": 9,
+    "frac": 0.556
+   }
+  },
+  "train_KTLX20130520_test_KDMX20240521_feat16": {
+   "n_train": 316,
+   "n_test": 512,
+   "n_test_pos": 81,
+   "logreg": {
+    "tp": 41,
+    "fp": 121,
+    "fn": 40,
+    "pod": 0.506,
+    "far": 0.747,
+    "csi": 0.203,
+    "precision": 0.253,
+    "recall": 0.506
+   },
+   "brier": 0.2682,
+   "auc": 0.676,
+   "per_report_any_track_flagged": {
+    "n": 9,
+    "frac": 0.556
+   }
+  }
+ },
+ "univariate_auc_KTLX20130520": {
+  "sw_core_mean": 0.011,
+  "zdr_core_max": 0.893,
+  "zdr_core_min": 0.849,
+  "rot_max": 0.234,
+  "vel_min_min": 0.744,
+  "vel_max_max": 0.28,
+  "rho_core_min": 0.681,
+  "n_scans": 0.324,
+  "area_mean": 0.671,
+  "duration_min": 0.344,
+  "sw_ring_max": 0.344,
+  "area_max": 0.592,
+  "ref_max_max": 0.41,
+  "motion_kmh": 0.425,
+  "area_trend": 0.436,
+  "ref_trend": 0.544
+ },
+ "univariate_auc_KDMX20240521": {
+  "vel_min_min": 0.147,
+  "vel_max_max": 0.842,
+  "rot_max": 0.839,
+  "motion_kmh": 0.746,
+  "sw_ring_max": 0.698,
+  "area_max": 0.696,
+  "area_mean": 0.69,
+  "duration_min": 0.637,
+  "ref_max_max": 0.636,
+  "zdr_core_max": 0.625,
+  "n_scans": 0.615,
+  "area_trend": 0.594,
+  "rho_core_min": 0.552,
+  "ref_trend": 0.537,
+  "zdr_core_min": 0.515,
+  "sw_core_mean": 0.498
+ }
+}

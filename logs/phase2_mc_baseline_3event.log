@@ -1,0 +1,13 @@
+[train_KDMX20240521+KDMX20230331_test_KTLX20130520_11col] AUC 0.452  CSI 0.066  FAR 0.916  ECE 0.2895
+[train_KDMX20240521+KDMX20230331_test_KTLX20130520_14col] AUC 0.697  CSI 0.113  FAR 0.843  ECE 0.1755
+[train_KDMX20240521+KDMX20230331_test_KTLX20130520_16col] AUC 0.716  CSI 0.126  FAR 0.826  ECE 0.1757
+[train_KTLX20130520+KDMX20230331_test_KDMX20240521_11col] AUC 0.434  CSI 0.112  FAR 0.877  ECE 0.5183
+[train_KTLX20130520+KDMX20230331_test_KDMX20240521_14col] AUC 0.628  CSI 0.163  FAR 0.825  ECE 0.4611
+[train_KTLX20130520+KDMX20230331_test_KDMX20240521_16col] AUC 0.642  CSI 0.171  FAR 0.817  ECE 0.4569
+[train_KTLX20130520+KDMX20240521_test_KDMX20230331_11col] AUC 0.566  CSI 0.444  FAR 0.316  ECE 0.1576
+[train_KTLX20130520+KDMX20240521_test_KDMX20230331_14col] AUC 0.39  CSI 0.241  FAR 0.366  ECE 0.4368
+[train_KTLX20130520+KDMX20240521_test_KDMX20230331_16col] AUC 0.433  CSI 0.211  FAR 0.41  ECE 0.488
+[KTLX20130520] top univariate: sw_core_mean=0.011, zdr_core_max=0.893, zdr_core_min=0.849, rot_max=0.234, vel_min_min=0.744, vel_max_max=0.28
+[KDMX20240521] top univariate: vel_min_min=0.147, vel_max_max=0.842, rot_max=0.839, motion_kmh=0.746, sw_ring_max=0.698, area_max=0.696
+[KDMX20230331] top univariate: area_trend=0.294, vel_min_min=0.66, rot_max=0.373, ref_trend=0.375, sw_ring_max=0.394, ref_max_max=0.399
+wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\..\store\ml\phase2\mc_baseline_3event_results.json

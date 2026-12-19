@@ -1,0 +1,793 @@
+{
+ "epochs": 60,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "folds": {
+  "KTLX20130520": {
+   "train": [
+    "KDMX20240521",
+    "KDMX20230331",
+    "KOHX20211211",
+    "KDGX20190418"
+   ],
+   "test": "KTLX20130520",
+   "variants": {
+    "radar": {
+     "auc": [
+      0.73,
+      0.036
+     ],
+     "tp": [
+      27.333,
+      0.471
+     ],
+     "fp": [
+      92.667,
+      13.072
+     ],
+     "fn": [
+      10.667,
+      0.471
+     ],
+     "pod": [
+      0.72,
+      0.012
+     ],
+     "far": [
+      0.769,
+      0.025
+     ],
+     "csi": [
+      0.211,
+      0.021
+     ],
+     "precision": [
+      0.231,
+      0.025
+     ],
+     "recall": [
+      0.72,
+      0.012
+     ],
+     "ece": [
+      0.295,
+      0.037
+     ],
+     "brier": [
+      0.242,
+      0.036
+     ]
+    },
+    "radar+env": {
+     "auc": [
+      0.766,
+      0.018
+     ],
+     "tp": [
+      18.0,
+      2.16
+     ],
+     "fp": [
+      48.0,
+      1.633
+     ],
+     "fn": [
+      20.0,
+      2.16
+     ],
+     "pod": [
+      0.474,
+      0.057
+     ],
+     "far": [
+      0.728,
+      0.017
+     ],
+     "csi": [
+      0.209,
+      0.021
+     ],
+     "precision": [
+      0.272,
+      0.017
+     ],
+     "recall": [
+      0.474,
+      0.057
+     ],
+     "ece": [
+      0.143,
+      0.001
+     ],
+     "brier": [
+      0.16,
+      0.002
+     ]
+    }
+   }
+  },
+  "KDMX20240521": {
+   "train": [
+    "KTLX20130520",
+    "KDMX20230331",
+    "KOHX20211211",
+    "KDGX20190418"
+   ],
+   "test": "KDMX20240521",
+   "variants": {
+    "radar": {
+     "auc": [
+      0.658,
+      0.008
+     ],
+     "tp": [
+      65.333,
+      2.055
+     ],
+     "fp": [
+      264.667,
+      6.65
+     ],
+     "fn": [
+      15.667,
+      2.055
+     ],
+     "pod": [
+      0.807,
+      0.026
+     ],
+     "far": [
+      0.802,
+      0.008
+     ],
+     "csi": [
+      0.189,
+      0.009
+     ],
+     "precision": [
+      0.198,
+      0.008
+     ],
+     "recall": [
+      0.807,
+      0.026
+     ],
+     "ece": [
+      0.471,
+      0.006
+     ],
+     "brier": [
+      0.427,
+      0.009
+     ]
+    },
+    "radar+env": {
+     "auc": [
+      0.587,
+      0.032
+     ],
+     "tp": [
+      67.0,
+      2.16
+     ],
+     "fp": [
+      306.0,
+      14.72
+     ],
+     "fn": [
+      14.0,
+      2.16
+     ],
+     "pod": [
+      0.827,
+      0.027
+     ],
+     "far": [
+      0.82,
+      0.01
+     ],
+     "csi": [
+      0.173,
+      0.01
+     ],
+     "precision": [
+      0.18,
+      0.01
+     ],
+     "recall": [
+      0.827,
+      0.027
+     ],
+     "ece": [
+      0.541,
+      0.021
+     ],
+     "brier": [
+      0.504,
+      0.019
+     ]
+    }
+   }
+  },
+  "KDMX20230331": {
+   "train": [
+    "KTLX20130520",
+    "KDMX20240521",
+    "KOHX20211211",
+    "KDGX20190418"
+   ],
+   "test": "KDMX20230331",
+   "variants": {
+    "radar": {
+     "auc": [
+      0.288,
+      0.012
+     ],
+     "tp": [
+      19.0,
+      2.449
+     ],
+     "fp": [
+      21.667,
+      2.625
+     ],
+     "fn": [
+      74.0,
+      2.449
+     ],
+     "pod": [
+      0.204,
+      0.027
+     ],
+     "far": [
+      0.533,
+      0.011
+     ],
+     "csi": [
+      0.165,
+      0.018
+     ],
+     "precision": [
+      0.467,
+      0.011
+     ],
+     "recall": [
+      0.204,
+      0.027
+     ],
+     "ece": [
+      0.535,
+      0.017
+     ],
+     "brier": [
+      0.536,
+      0.016
+     ]
+    },
+    "radar+env": {
+     "auc": [
+      0.332,
+      0.011
+     ],
+     "tp": [
+      4.333,
+      0.943
+     ],
+     "fp": [
+      7.0,
+      0.816
+     ],
+     "fn": [
+      88.667,
+      0.943
+     ],
+     "pod": [
+      0.047,
+      0.01
+     ],
+     "far": [
+      0.62,
+      0.063
+     ],
+     "csi": [
+      0.044,
+      0.01
+     ],
+     "precision": [
+      0.38,
+      0.063
+     ],
+     "recall": [
+      0.047,
+      0.01
+     ],
+     "ece": [
+      0.65,
+      0.014
+     ],
+     "brier": [
+      0.65,
+      0.012
+     ]
+    }
+   }
+  },
+  "KOHX20211211": {
+   "train": [
+    "KTLX20130520",
+    "KDMX20240521",
+    "KDMX20230331",
+    "KDGX20190418"
+   ],
+   "test": "KOHX20211211",
+   "variants": {
+    "radar": {
+     "auc": [
+      0.557,
+      0.01
+     ],
+     "tp": [
+      205.0,
+      1.633
+     ],
+     "fp": [
+      31.333,
+      0.943
+     ],
+     "fn": [
+      93.0,
+      1.633
+     ],
+     "pod": [
+      0.688,
+      0.006
+     ],
+     "far": [
+      0.133,
+      0.003
+     ],
+     "csi": [
+      0.622,
+      0.005
+     ],
+     "precision": [
+      0.867,
+      0.003
+     ],
+     "recall": [
+      0.688,
+      0.006
+     ],
+     "ece": [
+      0.281,
+      0.007
+     ],
+     "brier": [
+      0.291,
+      0.007
+     ]
+    },
+    "radar+env": {
+     "auc": [
+      0.523,
+      0.009
+     ],
+     "tp": [
+      170.333,
+      4.497
+     ],
+     "fp": [
+      24.0,
+      1.414
+     ],
+     "fn": [
+      127.667,
+      4.497
+     ],
+     "pod": [
+      0.572,
+      0.015
+     ],
+     "far": [
+      0.124,
+      0.008
+     ],
+     "csi": [
+      0.529,
+      0.015
+     ],
+     "precision": [
+      0.876,
+      0.008
+     ],
+     "recall": [
+      0.572,
+      0.015
+     ],
+     "ece": [
+      0.388,
+      0.006
+     ],
+     "brier": [
+      0.376,
+      0.005
+     ]
+    }
+   }
+  },
+  "KDGX20190418": {
+   "train": [
+    "KTLX20130520",
+    "KDMX20240521",
+    "KDMX20230331",
+    "KOHX20211211"
+   ],
+   "test": "KDGX20190418",
+   "variants": {
+    "radar": {
+     "auc": [
+      0.872,
+      0.01
+     ],
+     "tp": [
+      259.667,
+      2.055
+     ],
+     "fp": [
+      6.0,
+      0.0
+     ],
+     "fn": [
+      49.333,
+      2.055
+     ],
+     "pod": [
+      0.84,
+      0.007
+     ],
+     "far": [
+      0.023,
+      0.0
+     ],
+     "csi": [
+      0.824,
+      0.007
+     ],
+     "precision": [
+      0.977,
+      0.0
+     ],
+     "recall": [
+      0.84,
+      0.007
+     ],
+     "ece": [
+      0.172,
+      0.003
+     ],
+     "brier": [
+      0.118,
+      0.005
+     ]
+    },
+    "radar+env": {
+     "auc": [
+      0.591,
+      0.02
+     ],
+     "tp": [
+      177.667,
+      3.399
+     ],
+     "fp": [
+      11.0,
+      1.633
+     ],
+     "fn": [
+      131.333,
+      3.399
+     ],
+     "pod": [
+      0.575,
+      0.011
+     ],
+     "far": [
+      0.058,
+      0.008
+     ],
+     "csi": [
+      0.555,
+      0.01
+     ],
+     "precision": [
+      0.942,
+      0.008
+     ],
+     "recall": [
+      0.575,
+      0.011
+     ],
+     "ece": [
+      0.374,
+      0.005
+     ],
+     "brier": [
+      0.341,
+      0.004
+     ]
+    }
+   }
+  }
+ },
+ "reference_precursors": {
+  "protocol": "3-event LOEO; early-window = track points strictly before the SPC-report anchor (pseudo-anchor = track midpoint for non-tornadic; documented bias). feat11 reference uses whole-track aggregates (sees post-anchor data).",
+  "early_names": [
+   "rot_slope",
+   "ref_slope",
+   "area_slope",
+   "rot_max_jump",
+   "n_early",
+   "early_span_min"
+  ],
+  "comparisons": {
+   "train_KDMX20240521+KDMX20230331_test_KTLX20130520_feat11": {
+    "n_train": 416,
+    "n_test": 238,
+    "n_test_pos": 21,
+    "dropped_no_early_train": 235,
+    "dropped_no_early_test": 78,
+    "logreg": {
+     "tp": 10,
+     "fp": 65,
+     "fn": 11,
+     "pod": 0.476,
+     "far": 0.867,
+     "csi": 0.116,
+     "precision": 0.133,
+     "recall": 0.476
+    },
+    "auc": 0.591,
+    "brier": 0.2025,
+    "ece": 0.2789
+   },
+   "train_KDMX20240521+KDMX20230331_test_KTLX20130520_early": {
+    "n_train": 230,
+    "n_test": 181,
+    "n_test_pos": 10,
+    "dropped_no_early_train": 421,
+    "dropped_no_early_test": 135,
+    "logreg": {
+     "tp": 2,
+     "fp": 42,
+     "fn": 8,
+     "pod": 0.2,
+     "far": 0.955,
+     "csi": 0.038,
+     "precision": 0.045,
+     "recall": 0.2
+    },
+    "auc": 0.576,
+    "brier": 0.1706,
+    "ece": 0.2764
+   },
+   "train_KDMX20240521+KDMX20230331_test_KTLX20130520_feat11+early": {
+    "n_train": 230,
+    "n_test": 181,
+    "n_test_pos": 10,
+    "dropped_no_early_train": 421,
+    "dropped_no_early_test": 135,
+    "logreg": {
+     "tp": 6,
+     "fp": 49,
+     "fn": 4,
+     "pod": 0.6,
+     "far": 0.891,
+     "csi": 0.102,
+     "precision": 0.109,
+     "recall": 0.6
+    },
+    "auc": 0.553,
+    "brier": 0.1911,
+    "ece": 0.3127
+   },
+   "train_KTLX20130520+KDMX20230331_test_KDMX20240521_feat11": {
+    "n_train": 331,
+    "n_test": 323,
+    "n_test_pos": 57,
+    "dropped_no_early_train": 124,
+    "dropped_no_early_test": 189,
+    "logreg": {
+     "tp": 25,
+     "fp": 191,
+     "fn": 32,
+     "pod": 0.439,
+     "far": 0.884,
+     "csi": 0.101,
+     "precision": 0.116,
+     "recall": 0.439
+    },
+    "auc": 0.344,
+    "brier": 0.4997,
+    "ece": 0.553
+   },
+   "train_KTLX20130520+KDMX20230331_test_KDMX20240521_early": {
+    "n_train": 219,
+    "n_test": 192,
+    "n_test_pos": 33,
+    "dropped_no_early_train": 236,
+    "dropped_no_early_test": 320,
+    "logreg": {
+     "tp": 11,
+     "fp": 73,
+     "fn": 22,
+     "pod": 0.333,
+     "far": 0.869,
+     "csi": 0.104,
+     "precision": 0.131,
+     "recall": 0.333
+    },
+    "auc": 0.482,
+    "brier": 0.286,
+    "ece": 0.3374
+   },
+   "train_KTLX20130520+KDMX20230331_test_KDMX20240521_feat11+early": {
+    "n_train": 219,
+    "n_test": 192,
+    "n_test_pos": 33,
+    "dropped_no_early_train": 236,
+    "dropped_no_early_test": 320,
+    "logreg": {
+     "tp": 7,
+     "fp": 82,
+     "fn": 26,
+     "pod": 0.212,
+     "far": 0.921,
+     "csi": 0.061,
+     "precision": 0.079,
+     "recall": 0.212
+    },
+    "auc": 0.293,
+    "brier": 0.416,
+    "ece": 0.4657
+   },
+   "train_KTLX20130520+KDMX20240521_test_KDMX20230331_feat11": {
+    "n_train": 561,
+    "n_test": 93,
+    "n_test_pos": 66,
+    "dropped_no_early_train": 267,
+    "dropped_no_early_test": 46,
+    "logreg": {
+     "tp": 29,
+     "fp": 11,
+     "fn": 37,
+     "pod": 0.439,
+     "far": 0.275,
+     "csi": 0.377,
+     "precision": 0.725,
+     "recall": 0.439
+    },
+    "auc": 0.523,
+    "brier": 0.2856,
+    "ece": 0.2425
+   },
+   "train_KTLX20130520+KDMX20240521_test_KDMX20230331_early": {
+    "n_train": 373,
+    "n_test": 38,
+    "n_test_pos": 24,
+    "dropped_no_early_train": 455,
+    "dropped_no_early_test": 101,
+    "logreg": {
+     "tp": 13,
+     "fp": 6,
+     "fn": 11,
+     "pod": 0.542,
+     "far": 0.316,
+     "csi": 0.433,
+     "precision": 0.684,
+     "recall": 0.542
+    },
+    "auc": 0.655,
+    "brier": 0.2276,
+    "ece": 0.2178
+   },
+   "train_KTLX20130520+KDMX20240521_test_KDMX20230331_feat11+early": {
+    "n_train": 373,
+    "n_test": 38,
+    "n_test_pos": 24,
+    "dropped_no_early_train": 455,
+    "dropped_no_early_test": 101,
+    "logreg": {
+     "tp": 13,
+     "fp": 6,
+     "fn": 11,
+     "pod": 0.542,
+     "far": 0.316,
+     "csi": 0.433,
+     "precision": 0.684,
+     "recall": 0.542
+    },
+    "auc": 0.637,
+    "brier": 0.2466,
+    "ece": 0.1769
+   }
+  },
+  "pre_post_report_deltas_KTLX20130520": {
+   "rot": {
+    "n_tracks": 8,
+    "median_pre": 25.625,
+    "median_post": 42.75
+   },
+   "ref": {
+    "n_tracks": 8,
+    "median_pre": 58.25,
+    "median_post": 56.875
+   },
+   "area": {
+    "n_tracks": 8,
+    "median_pre": 80.0,
+    "median_post": 87.0
+   }
+  },
+  "pre_post_report_deltas_KDMX20240521": {
+   "rot": {
+    "n_tracks": 41,
+    "median_pre": 24.25,
+    "median_post": 47.25
+   },
+   "ref": {
+    "n_tracks": 41,
+    "median_pre": 55.5,
+    "median_post": 55.0
+   },
+   "area": {
+    "n_tracks": 41,
+    "median_pre": 12.0,
+    "median_post": 11.0
+   }
+  },
+  "pre_post_report_deltas_KDMX20230331": {
+   "rot": {
+    "n_tracks": 32,
+    "median_pre": 36.125,
+    "median_post": 34.0
+   },
+   "ref": {
+    "n_tracks": 32,
+    "median_pre": 57.25,
+    "median_post": 57.5
+   },
+   "area": {
+    "n_tracks": 32,
+    "median_pre": 18.25,
+    "median_post": 12.5
+   }
+  },
+  "univariate_early_auc_KTLX20130520": {
+   "area_slope": 0.695,
+   "ref_slope": 0.625,
+   "rot_slope": 0.58,
+   "rot_max_jump": 0.569,
+   "n_early": 0.471,
+   "early_span_min": 0.51
+  },
+  "univariate_early_auc_KDMX20240521": {
+   "rot_max_jump": 0.659,
+   "rot_slope": 0.605,
+   "ref_slope": 0.402,
+   "early_span_min": 0.551,
+   "n_early": 0.542,
+   "area_slope": 0.52
+  },
+  "univariate_early_auc_KDMX20230331": {
+   "early_span_min": 0.654,
+   "area_slope": 0.381,
+   "n_early": 0.597,
+   "rot_max_jump": 0.573,
+   "rot_slope": 0.443,
+   "ref_slope": 0.482
+  }
+ }
+}

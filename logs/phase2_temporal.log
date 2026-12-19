@@ -1,0 +1,10 @@
+KTLX20130520: 316 tracks (38 pos) env_missing_frac=1.00
+KDMX20240521: 512 tracks (81 pos) env_missing_frac=0.62
+KDMX20230331: 139 tracks (93 pos) env_missing_frac=0.00
+  [radar] test KTLX20130520: AUC 0.55+-0.062 CSI 0.124+-0.023 FAR 0.858+-0.028
+  [radar+env] test KTLX20130520: AUC 0.617+-0.04 CSI 0.082+-0.011 FAR 0.882+-0.016
+  [radar] test KDMX20240521: AUC 0.433+-0.014 CSI 0.123+-0.001 FAR 0.861+-0.0
+  [radar+env] test KDMX20240521: AUC 0.247+-0.031 CSI 0.008+-0.006 FAR 0.989+-0.008
+  [radar] test KDMX20230331: AUC 0.395+-0.012 CSI 0.063+-0.013 FAR 0.518+-0.081
+  [radar+env] test KDMX20230331: AUC 0.245+-0.029 CSI 0.103+-0.039 FAR 0.62+-0.023
+wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\..\store\ml\phase2\temporal_results.json

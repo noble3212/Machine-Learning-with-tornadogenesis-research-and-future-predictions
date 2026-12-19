@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\prototype_pipeline.py", line 265, in <module>
+    main()
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\prototype_pipeline.py", line 261, in main
+    run_event(eid, args.device, args.nowcast_stride)
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\prototype_pipeline.py", line 215, in run_event
+    preds, seg_series = stream_segmentation(recs, stats_path, onnx_path,
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\prototype_pipeline.py", line 79, in stream_segmentation
+    preds = p2d.segment_event(recs, mc_stats, device, mc=True,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\phase2_dataset.py", line 140, in segment_event
+    sess = dml.get_session(onnx_path, device_id=device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\gpu\dml.py", line 57, in get_session
+    import onnxruntime as ort
+ModuleNotFoundError: No module named 'onnxruntime'

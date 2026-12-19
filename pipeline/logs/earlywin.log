@@ -1,0 +1,72 @@
+loaded KTLX20130520: 361 tracks, 38 pos
+loaded KDMX20240521: 984 tracks, 81 pos
+loaded KDMX20230331: 190 tracks, 93 pos
+loaded KOHX20211211: 518 tracks, 298 pos
+loaded KDGX20190418: 439 tracks, 309 pos
+KTLX20130520 E1_n_early: {'n_train': 565, 'n_test': 221, 'n_train_pos': 286, 'n_test_pos': 13, 'auc': 0.471, 'pr_auc': 0.064, 'ece': np.float64(0.4698), 'brier': 0.279, 'tp': 8, 'fp': 121, 'fn': 5, 'pod': 0.615, 'far': 0.938, 'csi': 0.06, 'precision': 0.062, 'recall': 0.615, 'dropped_train_no_early': 764, 'dropped_test_no_early': 95}
+KTLX20130520 E2_early_met: {'n_train': 390, 'n_test': 181, 'n_train_pos': 212, 'n_test_pos': 10, 'auc': 0.535, 'pr_auc': 0.061, 'ece': np.float64(0.4974), 'brier': 0.338, 'tp': 7, 'fp': 80, 'fn': 3, 'pod': 0.7, 'far': 0.92, 'csi': 0.078, 'precision': 0.08, 'recall': 0.7, 'dropped_train_no_early': 939, 'dropped_test_no_early': 135}
+KTLX20130520 E3_met_plus_n: {'n_train': 390, 'n_test': 181, 'n_train_pos': 212, 'n_test_pos': 10, 'auc': 0.523, 'pr_auc': 0.059, 'ece': np.float64(0.4718), 'brier': 0.315, 'tp': 7, 'fp': 80, 'fn': 3, 'pod': 0.7, 'far': 0.92, 'csi': 0.078, 'precision': 0.08, 'recall': 0.7, 'dropped_train_no_early': 939, 'dropped_test_no_early': 135}
+KTLX20130520 E4_matched_E2: auc=[0.657, 0.076] pr_auc=[0.665, 0.09]
+KDMX20240521 E1_n_early: {'n_train': 507, 'n_test': 279, 'n_train_pos': 253, 'n_test_pos': 46, 'auc': 0.458, 'pr_auc': 0.154, 'ece': np.float64(0.3563), 'brier': 0.272, 'tp': 33, 'fp': 188, 'fn': 13, 'pod': 0.717, 'far': 0.851, 'csi': 0.141, 'precision': 0.149, 'recall': 0.717, 'dropped_train_no_early': 626, 'dropped_test_no_early': 233}
+KDMX20240521 E2_early_met: {'n_train': 379, 'n_test': 192, 'n_train_pos': 189, 'n_test_pos': 33, 'auc': 0.44, 'pr_auc': 0.275, 'ece': np.float64(0.3455), 'brier': 0.262, 'tp': 15, 'fp': 103, 'fn': 18, 'pod': 0.455, 'far': 0.873, 'csi': 0.11, 'precision': 0.127, 'recall': 0.455, 'dropped_train_no_early': 754, 'dropped_test_no_early': 320}
+KDMX20240521 E3_met_plus_n: {'n_train': 379, 'n_test': 192, 'n_train_pos': 189, 'n_test_pos': 33, 'auc': 0.644, 'pr_auc': 0.356, 'ece': np.float64(0.3546), 'brier': 0.264, 'tp': 25, 'fp': 100, 'fn': 8, 'pod': 0.758, 'far': 0.8, 'csi': 0.188, 'precision': 0.2, 'recall': 0.758, 'dropped_train_no_early': 754, 'dropped_test_no_early': 320}
+KDMX20240521 E4_matched_E2: auc=[0.734, 0.04] pr_auc=[0.799, 0.038]
+KDMX20230331 E1_n_early: {'n_train': 727, 'n_test': 59, 'n_train_pos': 263, 'n_test_pos': 36, 'auc': 0.403, 'pr_auc': 0.569, 'ece': np.float64(0.0931), 'brier': 0.255, 'tp': 25, 'fp': 19, 'fn': 11, 'pod': 0.694, 'far': 0.432, 'csi': 0.455, 'precision': 0.568, 'recall': 0.694, 'dropped_train_no_early': 779, 'dropped_test_no_early': 80}
+KDMX20230331 E2_early_met: {'n_train': 533, 'n_test': 38, 'n_train_pos': 198, 'n_test_pos': 24, 'auc': 0.613, 'pr_auc': 0.719, 'ece': np.float64(0.2047), 'brier': 0.249, 'tp': 12, 'fp': 5, 'fn': 12, 'pod': 0.5, 'far': 0.294, 'csi': 0.414, 'precision': 0.706, 'recall': 0.5, 'dropped_train_no_early': 973, 'dropped_test_no_early': 101}
+KDMX20230331 E3_met_plus_n: {'n_train': 533, 'n_test': 38, 'n_train_pos': 198, 'n_test_pos': 24, 'auc': 0.509, 'pr_auc': 0.619, 'ece': np.float64(0.1924), 'brier': 0.256, 'tp': 13, 'fp': 6, 'fn': 11, 'pod': 0.542, 'far': 0.316, 'csi': 0.433, 'precision': 0.684, 'recall': 0.542, 'dropped_train_no_early': 973, 'dropped_test_no_early': 101}
+KDMX20230331 E4_matched_E2: auc=[0.586, 0.025] pr_auc=[0.585, 0.024]
+KOHX20211211 E1_n_early: {'n_train': 680, 'n_test': 106, 'n_train_pos': 210, 'n_test_pos': 89, 'auc': 0.242, 'pr_auc': 0.758, 'ece': np.float64(0.3283), 'brier': 0.254, 'tp': 58, 'fp': 17, 'fn': 31, 'pod': 0.652, 'far': 0.227, 'csi': 0.547, 'precision': 0.773, 'recall': 0.652, 'dropped_train_no_early': 619, 'dropped_test_no_early': 240}
+KOHX20211211 E2_early_met: {'n_train': 504, 'n_test': 67, 'n_train_pos': 160, 'n_test_pos': 62, 'auc': 0.6, 'pr_auc': 0.951, 'ece': np.float64(0.4127), 'brier': 0.255, 'tp': 34, 'fp': 1, 'fn': 28, 'pod': 0.548, 'far': 0.029, 'csi': 0.54, 'precision': 0.971, 'recall': 0.548, 'dropped_train_no_early': 795, 'dropped_test_no_early': 279}
+KOHX20211211 E3_met_plus_n: {'n_train': 504, 'n_test': 67, 'n_train_pos': 160, 'n_test_pos': 62, 'auc': 0.487, 'pr_auc': 0.944, 'ece': np.float64(0.39), 'brier': 0.248, 'tp': 34, 'fp': 3, 'fn': 28, 'pod': 0.548, 'far': 0.081, 'csi': 0.523, 'precision': 0.919, 'recall': 0.548, 'dropped_train_no_early': 795, 'dropped_test_no_early': 279}
+KOHX20211211 E4_matched_E2: auc=[0.64, 0.173] pr_auc=[0.702, 0.153]
+KDGX20190418 E1_n_early: {'n_train': 665, 'n_test': 121, 'n_train_pos': 184, 'n_test_pos': 115, 'auc': 0.129, 'pr_auc': 0.903, 'ece': np.float64(0.443), 'brier': 0.247, 'tp': 77, 'fp': 6, 'fn': 38, 'pod': 0.67, 'far': 0.072, 'csi': 0.636, 'precision': 0.928, 'recall': 0.67, 'dropped_train_no_early': 648, 'dropped_test_no_early': 211}
+KDGX20190418 E2_early_met: {'n_train': 478, 'n_test': 93, 'n_train_pos': 129, 'n_test_pos': 93, 'degenerate': True, 'auc': None, 'pr_auc': None, 'ece': np.float64(0.524), 'brier': 0.286, 'tp': 25, 'fp': 0, 'fn': 68, 'pod': 0.269, 'far': 0.0, 'csi': 0.269, 'precision': 1.0, 'recall': 0.269, 'dropped_train_no_early': 835, 'dropped_test_no_early': 239}
+KDGX20190418 E3_met_plus_n: {'n_train': 478, 'n_test': 93, 'n_train_pos': 129, 'n_test_pos': 93, 'degenerate': True, 'auc': None, 'pr_auc': None, 'ece': np.float64(0.502), 'brier': 0.272, 'tp': 31, 'fp': 0, 'fn': 62, 'pod': 0.333, 'far': 0.0, 'csi': 0.333, 'precision': 1.0, 'recall': 0.333, 'dropped_train_no_early': 835, 'dropped_test_no_early': 239}
+KDGX20190418 E4_matched_E2: auc=None pr_auc=None
+wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\..\store\ml\phase2\earlywin_results.json
+{
+ "E1_n_early": {
+  "auc_mean_over_defined_folds": [
+   0.341,
+   0.134
+  ],
+  "pr_auc_mean_over_defined_folds": [
+   0.49,
+   0.33
+  ],
+  "n_folds_with_auc": 5
+ },
+ "E2_early_met": {
+  "auc_mean_over_defined_folds": [
+   0.547,
+   0.068
+  ],
+  "pr_auc_mean_over_defined_folds": [
+   0.501,
+   0.352
+  ],
+  "n_folds_with_auc": 4
+ },
+ "E3_met_plus_n": {
+  "auc_mean_over_defined_folds": [
+   0.541,
+   0.061
+  ],
+  "pr_auc_mean_over_defined_folds": [
+   0.494,
+   0.326
+  ],
+  "n_folds_with_auc": 4
+ },
+ "E4_matched_E2": {
+  "auc_mean_over_defined_folds": [
+   0.654,
+   0.053
+  ],
+  "pr_auc_mean_over_defined_folds": [
+   0.688,
+   0.077
+  ],
+  "n_folds_with_auc": 4
+ }
+}

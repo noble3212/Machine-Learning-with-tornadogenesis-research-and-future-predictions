@@ -1,0 +1,11 @@
+{
+  "id": "2013-05-20_moore_ef5",
+  "name": "Moore, OK EF5 tornado, 20 May 2013",
+  "window_utc": ["2013-05-20T18:00:00Z", "2013-05-21T03:00:00Z"],
+  "bbox": [-98.2, 34.7, -96.6, 35.9],
+  "radars": ["KTLX", "KPMX"],
+  "spc_years": [2013],
+  "label_types": ["tornado", "wind"],
+  "hrrr": false,
+  "notes": "Violent-EF5 radar-observed tornado (official touchdown 6:03 PM CDT = 2013-05-21T00:03Z). PRE-HRRR: use ERA5/NARR for environment. SPC `time` column unreliable for this row; bbox filter used."
+}

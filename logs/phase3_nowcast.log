@@ -1,0 +1,55 @@
+=== fold A: train ['KTLX20130520', 'KDMX20230331'] -> test KDMX20240521 ===
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+REF stats (train-only): mean=13.88 std=13.07 n=1451278
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+  KTLX20130520: 323 vols -> 322 pairs
+  KDMX20230331: 60 vols -> 59 pairs
+    preloaded 100/261
+    preloaded 200/261
+  test KDMX20240521: 261 vols -> 260 pairs
+params=381,505
+  epoch 1: loss=0.58496 val_rmse=6.496 val_r=0.8542 val_dice=0.3343 (24.9s)
+  epoch 2: loss=0.23351 val_rmse=6.043 val_r=0.8802 val_dice=0.4756 (50.2s)
+  epoch 3: loss=0.18373 val_rmse=5.79 val_r=0.8865 val_dice=0.4476 (75.5s)
+  epoch 4: loss=0.18821 val_rmse=5.982 val_r=0.8902 val_dice=0.3132 (100.8s)
+  epoch 5: loss=0.16432 val_rmse=5.763 val_r=0.891 val_dice=0.4243 (126.4s)
+  epoch 6: loss=0.1624 val_rmse=5.633 val_r=0.8937 val_dice=0.4195 (151.9s)
+  epoch 7: loss=0.15401 val_rmse=5.642 val_r=0.893 val_dice=0.5069 (177.1s)
+  epoch 8: loss=0.14706 val_rmse=5.877 val_r=0.8905 val_dice=0.2561 (201.8s)
+  epoch 9: loss=0.13006 val_rmse=5.739 val_r=0.8942 val_dice=0.5336 (226.9s)
+  epoch 10: loss=0.12736 val_rmse=5.643 val_r=0.8946 val_dice=0.3424 (251.4s)
+  epoch 11: loss=0.13627 val_rmse=5.613 val_r=0.8968 val_dice=0.5349 (276.6s)
+  epoch 12: loss=0.12392 val_rmse=5.51 val_r=0.8978 val_dice=0.5014 (300.7s)
+=== fold B: train ['KDMX20240521', 'KDMX20230331'] -> test KTLX20130520 ===
+    preloaded 100/261
+    preloaded 200/261
+REF stats (train-only): mean=20.49 std=12.56 n=2324962
+    preloaded 100/261
+    preloaded 200/261
+  KDMX20240521: 261 vols -> 260 pairs
+  KDMX20230331: 60 vols -> 59 pairs
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+  test KTLX20130520: 323 vols -> 322 pairs
+params=381,505
+  epoch 1: loss=0.74285 val_rmse=6.676 val_r=0.8871 val_dice=0.4285 (22.3s)
+  epoch 2: loss=0.34512 val_rmse=5.369 val_r=0.9126 val_dice=0.5109 (44.0s)
+  epoch 3: loss=0.28661 val_rmse=4.989 val_r=0.926 val_dice=0.532 (65.8s)
+  epoch 4: loss=0.25815 val_rmse=5.357 val_r=0.9178 val_dice=0.4822 (88.1s)
+  epoch 5: loss=0.24355 val_rmse=5.342 val_r=0.9169 val_dice=0.3316 (110.1s)
+  epoch 6: loss=0.23385 val_rmse=4.915 val_r=0.9298 val_dice=0.5199 (132.0s)
+  epoch 7: loss=0.22559 val_rmse=5.018 val_r=0.927 val_dice=0.4042 (154.9s)
+  epoch 8: loss=0.22595 val_rmse=5.678 val_r=0.906 val_dice=0.2934 (177.3s)
+  epoch 9: loss=0.21668 val_rmse=5.305 val_r=0.916 val_dice=0.4715 (198.8s)
+  epoch 10: loss=0.21105 val_rmse=5.279 val_r=0.916 val_dice=0.4767 (221.3s)
+  epoch 11: loss=0.21514 val_rmse=5.855 val_r=0.8958 val_dice=0.3289 (242.9s)
+  epoch 12: loss=0.19159 val_rmse=5.121 val_r=0.9205 val_dice=0.512 (264.7s)
+
+wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\phase3\nowcast_results.json
+fold A: model rmse=5.626 r=0.8963 dice=0.533 | persistence rmse=8.185 r=0.7731 dice=0.4207
+fold B: model rmse=4.972 r=0.9262 dice=0.5334 | persistence rmse=8.739 r=0.7741 dice=0.5848

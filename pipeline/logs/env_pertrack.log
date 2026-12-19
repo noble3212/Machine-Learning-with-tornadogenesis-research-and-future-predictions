@@ -1,0 +1,47 @@
+[KDGX20190418] sampling 439 track positions from C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\hrrr\2019-04-18_se_outbreak
+   sampled 2019-04-18T15:00:00Z (hrrr.20190418_t15z_wrfsfcf00.grib2)
+   sampled 2019-04-18T16:00:00Z (hrrr.20190418_t16z_wrfsfcf00.grib2)
+   sampled 2019-04-18T17:00:00Z (hrrr.20190418_t17z_wrfsfcf00.grib2)
+   sampled 2019-04-18T18:00:00Z (hrrr.20190418_t18z_wrfsfcf00.grib2)
+   sampled 2019-04-18T19:00:00Z (hrrr.20190418_t19z_wrfsfcf00.grib2)
+   sampled 2019-04-18T20:00:00Z (hrrr.20190418_t20z_wrfsfcf00.grib2)
+   sampled 2019-04-18T21:00:00Z (hrrr.20190418_t21z_wrfsfcf00.grib2)
+   sampled 2019-04-18T22:00:00Z (hrrr.20190418_t22z_wrfsfcf00.grib2)
+   sampled 2019-04-18T23:00:00Z (hrrr.20190418_t23z_wrfsfcf00.grib2)
+[KDGX20190418] wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\phase2\env_tracks_KDGX20190418.npz  tracks=439 missing=1
+[KDMX20230331] sampling 190 track positions from C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\hrrr\2023-03-31_iowa_outbreak
+   sampled 2023-03-31T16:00:00Z (hrrr.20230331_t16z_wrfsfcf00.grib2)
+   sampled 2023-03-31T17:00:00Z (hrrr.20230331_t17z_wrfsfcf00.grib2)
+   sampled 2023-03-31T18:00:00Z (hrrr.20230331_t18z_wrfsfcf00.grib2)
+   sampled 2023-03-31T19:00:00Z (hrrr.20230331_t19z_wrfsfcf00.grib2)
+   sampled 2023-03-31T20:00:00Z (hrrr.20230331_t20z_wrfsfcf00.grib2)
+   sampled 2023-03-31T21:00:00Z (hrrr.20230331_t21z_wrfsfcf00.grib2)
+   sampled 2023-03-31T22:00:00Z (hrrr.20230331_t22z_wrfsfcf00.grib2)
+   sampled 2023-03-31T23:00:00Z (hrrr.20230331_t23z_wrfsfcf00.grib2)
+   sampled 2023-04-01T00:00:00Z (hrrr.20230401_t00z_wrfsfcf00.grib2)
+[KDMX20230331] wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\phase2\env_tracks_KDMX20230331.npz  tracks=190 missing=0
+[KDMX20240521] sampling 984 track positions from C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\hrrr\2024-05-21_greenfield_ia
+   sampled 2024-05-21T16:00:00Z (hrrr.20240521_t16z_wrfsfcf00.grib2)
+   sampled 2024-05-21T17:00:00Z (hrrr.20240521_t17z_wrfsfcf00.grib2)
+   sampled 2024-05-21T18:00:00Z (hrrr.20240521_t18z_wrfsfcf00.grib2)
+   sampled 2024-05-21T19:00:00Z (hrrr.20240521_t19z_wrfsfcf00.grib2)
+   sampled 2024-05-21T20:00:00Z (hrrr.20240521_t20z_wrfsfcf00.grib2)
+   sampled 2024-05-21T21:00:00Z (hrrr.20240521_t21z_wrfsfcf00.grib2)
+[KDMX20240521] wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\phase2\env_tracks_KDMX20240521.npz  tracks=984 missing=721
+[KOHX20211211] sampling 518 track positions from C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\hrrr\2021-12-11_ky_outbreak
+   sampled 2021-12-10T23:00:00Z (hrrr.20211210_t23z_wrfsfcf00.grib2)
+   sampled 2021-12-11T00:00:00Z (hrrr.20211211_t00z_wrfsfcf00.grib2)
+   sampled 2021-12-11T01:00:00Z (hrrr.20211211_t01z_wrfsfcf00.grib2)
+   sampled 2021-12-11T02:00:00Z (hrrr.20211211_t02z_wrfsfcf00.grib2)
+   sampled 2021-12-11T03:00:00Z (hrrr.20211211_t03z_wrfsfcf00.grib2)
+   sampled 2021-12-11T04:00:00Z (hrrr.20211211_t04z_wrfsfcf00.grib2)
+   sampled 2021-12-11T05:00:00Z (hrrr.20211211_t05z_wrfsfcf00.grib2)
+   sampled 2021-12-11T06:00:00Z (hrrr.20211211_t06z_wrfsfcf00.grib2)
+   sampled 2021-12-11T07:00:00Z (hrrr.20211211_t07z_wrfsfcf00.grib2)
+   sampled 2021-12-11T08:00:00Z (hrrr.20211211_t08z_wrfsfcf00.grib2)
+   sampled 2021-12-11T09:00:00Z (hrrr.20211211_t09z_wrfsfcf00.grib2)
+   sampled 2021-12-11T10:00:00Z (hrrr.20211211_t10z_wrfsfcf00.grib2)
+   sampled 2021-12-11T11:00:00Z (hrrr.20211211_t11z_wrfsfcf00.grib2)
+   sampled 2021-12-11T12:00:00Z (hrrr.20211211_t12z_wrfsfcf00.grib2)
+   sampled 2021-12-11T13:00:00Z (hrrr.20211211_t13z_wrfsfcf00.grib2)
+[KOHX20211211] wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\phase2\env_tracks_KOHX20211211.npz  tracks=518 missing=0

@@ -1,0 +1,20 @@
+[KTLX20130520] [mc] loading volumes
+[KTLX20130520] 323 volumes, radar (35.3331, -97.2775)
+    segmented 323 volumes in 5.6s
+[KTLX20130520] tracking
+Traceback (most recent call last):
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\phase2_dataset.py", line 512, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\phase2_dataset.py", line 507, in main
+    per_event.append(run_event(eid, cfg, args.device, mc=args.mc))
+                     ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\phase2_dataset.py", line 411, in run_event
+    feat, pts_feat, pts_tmin = track_features(geom, lab_per_vol,
+                               ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+                                              cstats_per_vol, utcs)
+                                              ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\phase2_dataset.py", line 301, in track_features
+    pts_feat[i, : a.shape[0]] = a
+    ~~~~~~~~^^^^^^^^^^^^^^^^^
+ValueError: could not broadcast input array from shape (2,10) into shape (2,16)

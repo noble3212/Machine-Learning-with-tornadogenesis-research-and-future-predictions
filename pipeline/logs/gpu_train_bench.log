@@ -1,0 +1,63 @@
+﻿== benchmarking cpu (30 steps) ...
+{
+ "device": "cpu",
+ "steps": 30,
+ "ms_per_step_median": 408.28,
+ "ms_per_step_mean": 418.85,
+ "warmup_dropped_median": 409.46,
+ "loss_first5": [
+  1.75535,
+  1.75483,
+  1.7533,
+  1.75272,
+  1.75111
+ ],
+ "loss_last5": [
+  1.72358,
+  1.72212,
+  1.71888,
+  1.71857,
+  1.71575
+ ],
+ "loss_mean": 1.73728,
+ "vram_mb": null,
+ "n_params": 381649
+}
+== benchmarking dml0 (30 steps) ...
+python.exe : C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-
+project\pipeline\store\venv311\Lib\site-packages\torch\nn\functional.py:3244: UserWarning: The operator 
+'aten::log_sigmoid_forward' is not currently supported on the DML backend and will fall back to run on the CPU. This 
+may have performance implications. (Triggered internally at 
+C:\__w\1\s\pytorch-directml-plugin\torch_directml\csrc\dml\dml_cpu_fallback.cpp:17.)
+At line:1 char:1
++ & 'store\venv311\Scripts\python.exe' ml\gpu_train_bench.py --device a ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\user3\...llback.cpp:17.):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  return torch.binary_cross_entropy_with_logits(input, target, weight, pos_weight, reduction_enum)
+Traceback (most recent call last):
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-proje
+ct\pipeline\ml\gpu_train_bench.py", line 168, in <module>
+    main()
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-proje
+ct\pipeline\ml\gpu_train_bench.py", line 141, in main
+    results[d] = bench(d, args.steps)
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-proje
+ct\pipeline\ml\gpu_train_bench.py", line 98, in bench
+    loss.backward()
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-proje
+ct\pipeline\store\venv311\Lib\site-packages\torch\_tensor.py", line 521, in backward
+    torch.autograd.backward(
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-proje
+ct\pipeline\store\venv311\Lib\site-packages\torch\autograd\__init__.py", line 289, in backward
+    _engine_run_backward(
+  File "C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-proje
+ct\pipeline\store\venv311\Lib\site-packages\torch\autograd\graph.py", line 769, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: 0 <= device.index() && device.index() < static_cast<c10::DeviceIndex>(device_ready_queues_.size()) 
+INTERNAL ASSERT FAILED at 
+"C:\\actions-runner\\_work\\pytorch\\pytorch\\builder\\windows\\pytorch\\torch\\csrc\\autograd\\engine.cpp":1451, 
+please report a bug to PyTorch. 

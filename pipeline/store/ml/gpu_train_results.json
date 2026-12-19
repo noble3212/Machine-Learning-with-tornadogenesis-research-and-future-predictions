@@ -1,0 +1,123 @@
+{
+ "runs": {
+  "dml0_s0": {
+   "device": "dml0",
+   "seed": 0,
+   "tag": "refvelzrhrho",
+   "channels": [
+    "ref",
+    "vel",
+    "zdr",
+    "rho"
+   ],
+   "params": 381937,
+   "loss": "bcedice",
+   "lr": 0.001,
+   "epochs": 30,
+   "best_val": {
+    "dice": 0.8013,
+    "epoch": 6,
+    "note": "recovered from console log (stride-3 val)"
+   },
+   "full_val": {
+    "iou": 0.6839491531222438,
+    "dice": 0.798070435057417,
+    "precision": 0.8526310838143492,
+    "recall": 0.8895042341988671,
+    "tp": 253772,
+    "fp": 43862,
+    "fn": 31524,
+    "n_vol": 261
+   },
+   "elapsed_sec": 2.1,
+   "note": "eval-only on existing checkpoint"
+  },
+  "dml1_s1": {
+   "device": "dml1",
+   "seed": 1,
+   "tag": "refvelzrhrho",
+   "channels": [
+    "ref",
+    "vel",
+    "zdr",
+    "rho"
+   ],
+   "params": 381937,
+   "loss": "bcedice",
+   "lr": 0.001,
+   "epochs": 30,
+   "best_val": {
+    "dice": 0.8501,
+    "epoch": 20,
+    "note": "recovered from console log (stride-3 val)"
+   },
+   "full_val": {
+    "iou": 0.7613831378202081,
+    "dice": 0.8537108005225355,
+    "precision": 0.9286614735522797,
+    "recall": 0.8934089507038304,
+    "tp": 254886,
+    "fp": 19580,
+    "fn": 30410,
+    "n_vol": 261
+   },
+   "elapsed_sec": 2.5,
+   "note": "eval-only on existing checkpoint"
+  },
+  "dml0_s2": {
+   "device": "dml0",
+   "seed": 2,
+   "tag": "refvelzrhrho",
+   "channels": [
+    "ref",
+    "vel",
+    "zdr",
+    "rho"
+   ],
+   "params": 381937,
+   "loss": "bcedice",
+   "lr": 0.001,
+   "epochs": 30,
+   "best_val": {
+    "dice": 0.8253315567979104,
+    "epoch": 10
+   },
+   "full_val": {
+    "iou": 0.7221830870744468,
+    "dice": 0.8229142945780126,
+    "precision": 0.8538107794805162,
+    "recall": 0.9397257585104594,
+    "tp": 268100,
+    "fp": 45904,
+    "fn": 17196,
+    "n_vol": 261
+   },
+   "elapsed_sec": 516.6
+  }
+ },
+ "cpu_baseline": {
+  "tag": "refvelzrhrho",
+  "source": "mc_seed_summary.json",
+  "dice": {
+   "mean": 0.8452,
+   "std": 0.0063,
+   "values": {
+    "0": 0.8405,
+    "1": 0.8427,
+    "2": 0.8523
+   }
+  }
+ },
+ "comparison": {
+  "gpu_n": 3,
+  "gpu_dice_mean": 0.8249,
+  "gpu_dice_std_ddof1": 0.0279,
+  "cpu_n": 3,
+  "cpu_dice_mean": 0.8452,
+  "cpu_dice_std": 0.0063,
+  "mean_diff_gpu_minus_cpu": -0.0203,
+  "welch_t": 1.23,
+  "significant_at_p05": false,
+  "note": "GPU runs use the identical protocol (same seeds/lr/early stopping); DML kernel nondeterminism amplifies optimization divergence across epochs; GPU per-seed variance is ~4.4x the CPU baseline variance at n=3. s0/s2 early-stopped on noisy stride-3 val (epochs 12/16)."
+ }
+}

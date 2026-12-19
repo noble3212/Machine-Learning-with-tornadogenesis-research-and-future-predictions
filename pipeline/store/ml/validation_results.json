@@ -1,0 +1,31 @@
+{
+ "note": "masks are algorithmic (REF>=45dBZ, >=9 cells), not survey truth",
+ "train_per_event": {
+  "KOHX_20110427": {
+   "n_vol": 328,
+   "precision": 0.9591,
+   "recall": 0.8855,
+   "f1": 0.9208
+  },
+  "KOHX_20110428": {
+   "n_vol": 211,
+   "precision": 0.9545,
+   "recall": 0.9519,
+   "f1": 0.9532
+  }
+ },
+ "val_per_event": {
+  "KDMX_20240521": {
+   "n_vol": 258,
+   "precision": 0.962,
+   "recall": 0.9415,
+   "f1": 0.9516
+  }
+ },
+ "temporal_val": {
+  "n_reports": 17,
+  "matched": 17,
+  "rate": 1.0,
+  "n_reports_conus": 45
+ }
+}

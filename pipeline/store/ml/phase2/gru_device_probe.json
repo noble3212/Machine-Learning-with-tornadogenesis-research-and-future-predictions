@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-19",
+ "question": "Is the Phase 2 temporal GRU model big enough for torch-directml to pay off?",
+ "model": "TemporalNet: GRU(11->32) + env head, ~9k params, batch 32, sequence M up to 49",
+ "findings": {
+  "nn_gru_on_dml": "aten::_thnn_fused_gru_cell has NO torch-directml kernel; the CPU fallback then fails in backward (NotImplementedError: 'CPU' backend). nn.GRU is unusable on DML with torch 2.4.1 + torch-directml 0.2.5.dev240914.",
+  "manual_gru_on_dml": "Same math implemented as Linear/sigmoid/tanh recursion (--gru manual). Verified numerically equivalent to nn.GRU on CPU (max abs diff 7.5e-8 on hidden states, copied weights). Runs on DML but SLOWER than CPU.",
+  "timing_ms_per_train_step": {
+   "cpu_manual_gru": 32.9,
+   "dml0_manual_gru_B32_M49": 130.0,
+   "dml0_manual_gru_B32_M32": 86.0,
+   "ratio_dml_over_cpu": "~3-4x SLOWER on DML"
+  },
+  "contrast_with_unet": "SmallUNet conv training is 3.97x FASTER on the same GPU (dense convs amortize dispatch); the tiny recurrent model is dispatch-bound (~10 ops x M timesteps per step).",
+  "decision": "Run the 10-seed temporal robustness experiment on CPU (two concurrent processes, --folds split). GPU remains the training path for convolutional models."
+ },
+ "probes": [
+  "store/tmp/gru_equivalence.py (nn vs manual equivalence, CPU+DML)",
+  "store/tmp/gru_manual_probe.py (train-step timing)",
+  "store/tmp/gru_device_probe.py (nn.GRU timing, pre-manual)"
+ ],
+ "related_artifacts": [
+  "store/ml/gpu_train_bench.json (U-Net conv training speedup)",
+  "store/ml/phase2/temporal_results_cpu10_partA.json",
+  "store/ml/phase2/temporal_results_cpu10_partB.json"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "2021-12-11_ky_outbreak",
+  "name": "Arkansas-Kentucky tornado outbreak, 10-11 December 2021",
+  "window_utc": ["2021-12-11T00:00:00Z", "2021-12-11T14:00:00Z"],
+  "bbox": [-90.0, 35.2, -85.3, 38.1],
+  "radars": ["KOHX"],
+  "spc_years": [2021],
+  "label_types": ["tornado"],
+  "label_dates": ["2021-12-10", "2021-12-11"],
+  "hrrr": true,
+  "notes": "Replication event A (data-expansion cycle). Cool-season outbreak; 40 SPC tornado reports within 230 km of KOHX across 10-11 Dec (11 on Dec 10 local evening = 02:10-05:49Z Dec 11; 29 on Dec 11 = 06:06-13:39Z). Chosen to contrast the 2023 cool-season outlier: tests whether early-window signal behaves like the warm-sector events or like 2023. Window starts 00Z Dec 11 (fetch tool enumerates only the first UTC day; all reports fall on Dec 11 UTC), giving ~2 h pre-event baseline before first report (02:10Z). Label filter: bbox+date (SPC time column ~1h ambiguous per fetch_spc notes)."
+}

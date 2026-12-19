@@ -1,0 +1,159 @@
+{
+ "source_file": "store\\hrrr\\2023-03-31_iowa_outbreak\\hrrr.20230331_t19z_wrfsfcf00.grib2",
+ "source_product": "HRRR wrfsfcf00 (NOMADS)",
+ "init_time": "2023-03-31T19:00:00Z",
+ "forecast_hour": 0.0,
+ "valid_time": "2023-03-31T19:00:00Z",
+ "target_location": {
+  "lat": 41.87,
+  "lon": -91.77
+ },
+ "label": "2023-03-31 Iowa outbreak centroid (41.87N 91.77W) cycle t19z",
+ "grid": {
+  "gridType": "lambert",
+  "Nx": 1799,
+  "Ny": 1059,
+  "Dx_m": 3000.0,
+  "sampled_lat": 41.868671739953655,
+  "sampled_lon": 268.2477167783875,
+  "index": 1186599
+ },
+ "variables": {
+  "gust_surface": {
+   "value": 13.726571209728718,
+   "note": "m/s",
+   "grib": "gust/surface/lvl=0"
+  },
+  "t_500": {
+   "value": 256.0707092285156,
+   "note": "K",
+   "grib": "t/isobaricInhPa/lvl=500"
+  },
+  "u_500": {
+   "value": 19.45528221130371,
+   "note": "m/s",
+   "grib": "u/isobaricInhPa/lvl=500"
+  },
+  "v_500": {
+   "value": 23.08243179321289,
+   "note": "m/s",
+   "grib": "v/isobaricInhPa/lvl=500"
+  },
+  "t_850": {
+   "value": 285.58502197265625,
+   "note": "K",
+   "grib": "t/isobaricInhPa/lvl=850"
+  },
+  "dpt_850": {
+   "value": 281.8944549560547,
+   "note": "K",
+   "grib": "dpt/isobaricInhPa/lvl=850"
+  },
+  "u_850": {
+   "value": 7.422687530517578,
+   "note": "m/s",
+   "grib": "u/isobaricInhPa/lvl=850"
+  },
+  "v_850": {
+   "value": 13.954090118408203,
+   "note": "m/s",
+   "grib": "v/isobaricInhPa/lvl=850"
+  },
+  "mslp_analysis": {
+   "value": 99323.0,
+   "note": "Pa",
+   "grib": "mslma/meanSea/lvl=0"
+  },
+  "max_vo_0_2km": {
+   "value": 0.0,
+   "note": "updraft proxy, max vertical velocity 0-2 km",
+   "grib": "max_vo/heightAboveGroundLayer/lvl=2000"
+  },
+  "max_vo_0_1km": {
+   "value": 0.0,
+   "note": "updraft proxy, max vertical velocity 0-1 km",
+   "grib": "max_vo/heightAboveGroundLayer/lvl=1000"
+  },
+  "lightning": {
+   "value": 0.0,
+   "note": "flashes (product-dependent)",
+   "grib": "ltng/atmosphere/lvl=0"
+  },
+  "surface_pressure": {
+   "value": 96430.0,
+   "note": "Pa",
+   "grib": "sp/surface/lvl=0"
+  },
+  "tmp_2m": {
+   "value": 293.629638671875,
+   "note": "K",
+   "grib": "2t/heightAboveGround/lvl=2"
+  },
+  "dpt_2m": {
+   "value": 288.5894317626953,
+   "note": "K",
+   "grib": "2d/heightAboveGround/lvl=2"
+  },
+  "u_10m": {
+   "value": -2.247103691101074,
+   "note": "m/s",
+   "grib": "10u/heightAboveGround/lvl=10"
+  },
+  "v_10m": {
+   "value": 7.88279914855957,
+   "note": "m/s",
+   "grib": "10v/heightAboveGround/lvl=10"
+  },
+  "cape_surface": {
+   "value": 1670.0,
+   "note": "J/kg, surface-based",
+   "grib": "cape/surface/lvl=0"
+  },
+  "cin_surface": {
+   "value": -5.0,
+   "note": "J/kg",
+   "grib": "cin/surface/lvl=0"
+  },
+  "pwat": {
+   "value": 26.84824925661087,
+   "note": "kg/m2 precipitable water",
+   "grib": "pwat/atmosphereSingleLayer/lvl=0"
+  },
+  "hlcy_0_3km": {
+   "value": 208.0,
+   "note": "m2/s2, 0-3 km AGL helicity",
+   "grib": "hlcy/heightAboveGroundLayer/lvl=3000"
+  },
+  "hlcy_0_1km": {
+   "value": 167.9,
+   "note": "m2/s2, 0-1 km AGL helicity",
+   "grib": "hlcy/heightAboveGroundLayer/lvl=1000"
+  },
+  "cape_pfgl_9k": {
+   "value": 1500.0,
+   "note": "J/kg, 0-9 kft-ish AGL layer",
+   "grib": "cape/pressureFromGroundLayer/lvl=9000"
+  },
+  "cin_pfgl_9k": {
+   "value": -13.0,
+   "note": "J/kg",
+   "grib": "cin/pressureFromGroundLayer/lvl=9000"
+  },
+  "cape_hgl_0": {
+   "value": 24.0,
+   "note": "J/kg, 0-AGL layer",
+   "grib": "cape/heightAboveGroundLayer/lvl=0"
+  },
+  "bulk_shear_850_500hPa": {
+   "value": 15.103309454687697,
+   "note": "m/s, |u850-v850 - (u500-v500)| magnitude (derived)",
+   "grib": "derived"
+  }
+ },
+ "extracted_at_utc": "2026-12-18T17:35:59Z",
+ "caveats": [
+  "Nearest-grid-point sample; no spatial averaging.",
+  "wrfsfcf00 lacks SRH and LCL; fetch additional HRRR products for those.",
+  "HRRR NOMADS archive starts 2014-07-30; 2011/2013 events need ERA5/NARR."
+ ]
+}

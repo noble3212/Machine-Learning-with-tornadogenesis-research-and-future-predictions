@@ -1,0 +1,6382 @@
+{
+ "train": [
+  {
+   "file": "KOHX20110427_000121.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:01:21Z",
+   "elevation": 2,
+   "core_frac": 0.00268
+  },
+  {
+   "file": "KOHX20110427_000649.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:06:49Z",
+   "elevation": 2,
+   "core_frac": 0.00282
+  },
+  {
+   "file": "KOHX20110427_001218.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:12:18Z",
+   "elevation": 2,
+   "core_frac": 0.00315
+  },
+  {
+   "file": "KOHX20110427_001641.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:16:41Z",
+   "elevation": 2,
+   "core_frac": 0.00332
+  },
+  {
+   "file": "KOHX20110427_002104.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:21:04Z",
+   "elevation": 2,
+   "core_frac": 0.00323
+  },
+  {
+   "file": "KOHX20110427_002528.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:25:28Z",
+   "elevation": 2,
+   "core_frac": 0.0036
+  },
+  {
+   "file": "KOHX20110427_002951.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:29:51Z",
+   "elevation": 2,
+   "core_frac": 0.00377
+  },
+  {
+   "file": "KOHX20110427_003414.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:34:14Z",
+   "elevation": 2,
+   "core_frac": 0.00386
+  },
+  {
+   "file": "KOHX20110427_003837.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:38:37Z",
+   "elevation": 2,
+   "core_frac": 0.0046
+  },
+  {
+   "file": "KOHX20110427_004300.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:43:00Z",
+   "elevation": 2,
+   "core_frac": 0.00478
+  },
+  {
+   "file": "KOHX20110427_004723.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:47:23Z",
+   "elevation": 2,
+   "core_frac": 0.00495
+  },
+  {
+   "file": "KOHX20110427_005147.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:51:47Z",
+   "elevation": 2,
+   "core_frac": 0.00511
+  },
+  {
+   "file": "KOHX20110427_005610.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T00:56:10Z",
+   "elevation": 2,
+   "core_frac": 0.00535
+  },
+  {
+   "file": "KOHX20110427_010033.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:00:33Z",
+   "elevation": 2,
+   "core_frac": 0.00541
+  },
+  {
+   "file": "KOHX20110427_010456.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:04:56Z",
+   "elevation": 2,
+   "core_frac": 0.00548
+  },
+  {
+   "file": "KOHX20110427_010918.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:09:18Z",
+   "elevation": 2,
+   "core_frac": 0.00567
+  },
+  {
+   "file": "KOHX20110427_011341.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:13:41Z",
+   "elevation": 2,
+   "core_frac": 0.00567
+  },
+  {
+   "file": "KOHX20110427_011804.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:18:04Z",
+   "elevation": 2,
+   "core_frac": 0.00587
+  },
+  {
+   "file": "KOHX20110427_012227.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:22:27Z",
+   "elevation": 2,
+   "core_frac": 0.00537
+  },
+  {
+   "file": "KOHX20110427_012650.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:26:50Z",
+   "elevation": 2,
+   "core_frac": 0.00648
+  },
+  {
+   "file": "KOHX20110427_013113.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:31:13Z",
+   "elevation": 2,
+   "core_frac": 0.00673
+  },
+  {
+   "file": "KOHX20110427_013536.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:35:36Z",
+   "elevation": 2,
+   "core_frac": 0.00754
+  },
+  {
+   "file": "KOHX20110427_013958.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:39:58Z",
+   "elevation": 2,
+   "core_frac": 0.00855
+  },
+  {
+   "file": "KOHX20110427_014421.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:44:21Z",
+   "elevation": 2,
+   "core_frac": 0.00932
+  },
+  {
+   "file": "KOHX20110427_014844.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:48:44Z",
+   "elevation": 2,
+   "core_frac": 0.00941
+  },
+  {
+   "file": "KOHX20110427_015306.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:53:06Z",
+   "elevation": 2,
+   "core_frac": 0.00911
+  },
+  {
+   "file": "KOHX20110427_015729.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T01:57:29Z",
+   "elevation": 2,
+   "core_frac": 0.01014
+  },
+  {
+   "file": "KOHX20110427_020152.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:01:52Z",
+   "elevation": 2,
+   "core_frac": 0.01077
+  },
+  {
+   "file": "KOHX20110427_020615.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:06:15Z",
+   "elevation": 2,
+   "core_frac": 0.0113
+  },
+  {
+   "file": "KOHX20110427_021038.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:10:38Z",
+   "elevation": 2,
+   "core_frac": 0.01116
+  },
+  {
+   "file": "KOHX20110427_021500.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:15:00Z",
+   "elevation": 2,
+   "core_frac": 0.01054
+  },
+  {
+   "file": "KOHX20110427_021923.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:19:23Z",
+   "elevation": 2,
+   "core_frac": 0.01129
+  },
+  {
+   "file": "KOHX20110427_022345.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:23:45Z",
+   "elevation": 2,
+   "core_frac": 0.01141
+  },
+  {
+   "file": "KOHX20110427_022808.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:28:08Z",
+   "elevation": 2,
+   "core_frac": 0.0119
+  },
+  {
+   "file": "KOHX20110427_023230.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:32:30Z",
+   "elevation": 2,
+   "core_frac": 0.01222
+  },
+  {
+   "file": "KOHX20110427_023653.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:36:53Z",
+   "elevation": 2,
+   "core_frac": 0.01329
+  },
+  {
+   "file": "KOHX20110427_024115.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:41:15Z",
+   "elevation": 2,
+   "core_frac": 0.01528
+  },
+  {
+   "file": "KOHX20110427_024538.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:45:38Z",
+   "elevation": 2,
+   "core_frac": 0.01521
+  },
+  {
+   "file": "KOHX20110427_025000.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:50:00Z",
+   "elevation": 2,
+   "core_frac": 0.01595
+  },
+  {
+   "file": "KOHX20110427_025423.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:54:23Z",
+   "elevation": 2,
+   "core_frac": 0.01444
+  },
+  {
+   "file": "KOHX20110427_025845.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T02:58:45Z",
+   "elevation": 2,
+   "core_frac": 0.01669
+  },
+  {
+   "file": "KOHX20110427_030308.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:03:08Z",
+   "elevation": 2,
+   "core_frac": 0.01732
+  },
+  {
+   "file": "KOHX20110427_030730.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:07:30Z",
+   "elevation": 2,
+   "core_frac": 0.01715
+  },
+  {
+   "file": "KOHX20110427_031152.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:11:52Z",
+   "elevation": 2,
+   "core_frac": 0.01778
+  },
+  {
+   "file": "KOHX20110427_031615.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:16:15Z",
+   "elevation": 2,
+   "core_frac": 0.01739
+  },
+  {
+   "file": "KOHX20110427_032037.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:20:37Z",
+   "elevation": 2,
+   "core_frac": 0.01721
+  },
+  {
+   "file": "KOHX20110427_032500.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:25:00Z",
+   "elevation": 2,
+   "core_frac": 0.01685
+  },
+  {
+   "file": "KOHX20110427_032923.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:29:23Z",
+   "elevation": 2,
+   "core_frac": 0.01897
+  },
+  {
+   "file": "KOHX20110427_033345.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:33:45Z",
+   "elevation": 2,
+   "core_frac": 0.02019
+  },
+  {
+   "file": "KOHX20110427_033908.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:39:08Z",
+   "elevation": 2,
+   "core_frac": 0.02138
+  },
+  {
+   "file": "KOHX20110427_034331.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:43:31Z",
+   "elevation": 2,
+   "core_frac": 0.02168
+  },
+  {
+   "file": "KOHX20110427_034753.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:47:53Z",
+   "elevation": 2,
+   "core_frac": 0.02268
+  },
+  {
+   "file": "KOHX20110427_035216.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:52:16Z",
+   "elevation": 2,
+   "core_frac": 0.02132
+  },
+  {
+   "file": "KOHX20110427_035638.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T03:56:38Z",
+   "elevation": 2,
+   "core_frac": 0.02224
+  },
+  {
+   "file": "KOHX20110427_040101.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:01:01Z",
+   "elevation": 2,
+   "core_frac": 0.02012
+  },
+  {
+   "file": "KOHX20110427_040523.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:05:23Z",
+   "elevation": 2,
+   "core_frac": 0.02227
+  },
+  {
+   "file": "KOHX20110427_040946.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:09:46Z",
+   "elevation": 2,
+   "core_frac": 0.02227
+  },
+  {
+   "file": "KOHX20110427_041409.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:14:09Z",
+   "elevation": 2,
+   "core_frac": 0.02164
+  },
+  {
+   "file": "KOHX20110427_041831.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:18:31Z",
+   "elevation": 2,
+   "core_frac": 0.02246
+  },
+  {
+   "file": "KOHX20110427_042254.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:22:54Z",
+   "elevation": 2,
+   "core_frac": 0.02099
+  },
+  {
+   "file": "KOHX20110427_042716.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:27:16Z",
+   "elevation": 2,
+   "core_frac": 0.02083
+  },
+  {
+   "file": "KOHX20110427_043138.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:31:38Z",
+   "elevation": 2,
+   "core_frac": 0.01969
+  },
+  {
+   "file": "KOHX20110427_043601.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:36:01Z",
+   "elevation": 2,
+   "core_frac": 0.01968
+  },
+  {
+   "file": "KOHX20110427_044023.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:40:23Z",
+   "elevation": 2,
+   "core_frac": 0.01885
+  },
+  {
+   "file": "KOHX20110427_044446.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:44:46Z",
+   "elevation": 2,
+   "core_frac": 0.01917
+  },
+  {
+   "file": "KOHX20110427_044908.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:49:08Z",
+   "elevation": 2,
+   "core_frac": 0.02094
+  },
+  {
+   "file": "KOHX20110427_045330.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:53:30Z",
+   "elevation": 2,
+   "core_frac": 0.01938
+  },
+  {
+   "file": "KOHX20110427_045753.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T04:57:53Z",
+   "elevation": 2,
+   "core_frac": 0.01989
+  },
+  {
+   "file": "KOHX20110427_050215.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:02:15Z",
+   "elevation": 2,
+   "core_frac": 0.01946
+  },
+  {
+   "file": "KOHX20110427_050637.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:06:37Z",
+   "elevation": 2,
+   "core_frac": 0.0218
+  },
+  {
+   "file": "KOHX20110427_051100.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:11:00Z",
+   "elevation": 2,
+   "core_frac": 0.02288
+  },
+  {
+   "file": "KOHX20110427_051522.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:15:22Z",
+   "elevation": 2,
+   "core_frac": 0.02292
+  },
+  {
+   "file": "KOHX20110427_051944.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:19:44Z",
+   "elevation": 2,
+   "core_frac": 0.02311
+  },
+  {
+   "file": "KOHX20110427_052407.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:24:07Z",
+   "elevation": 2,
+   "core_frac": 0.0222
+  },
+  {
+   "file": "KOHX20110427_052829.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:28:29Z",
+   "elevation": 2,
+   "core_frac": 0.02108
+  },
+  {
+   "file": "KOHX20110427_053252.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:32:52Z",
+   "elevation": 2,
+   "core_frac": 0.0195
+  },
+  {
+   "file": "KOHX20110427_053714.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:37:14Z",
+   "elevation": 2,
+   "core_frac": 0.02076
+  },
+  {
+   "file": "KOHX20110427_054136.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:41:36Z",
+   "elevation": 2,
+   "core_frac": 0.02188
+  },
+  {
+   "file": "KOHX20110427_054559.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:45:59Z",
+   "elevation": 2,
+   "core_frac": 0.02404
+  },
+  {
+   "file": "KOHX20110427_055021.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:50:21Z",
+   "elevation": 2,
+   "core_frac": 0.02683
+  },
+  {
+   "file": "KOHX20110427_055443.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:54:43Z",
+   "elevation": 2,
+   "core_frac": 0.02814
+  },
+  {
+   "file": "KOHX20110427_055906.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T05:59:06Z",
+   "elevation": 2,
+   "core_frac": 0.02972
+  },
+  {
+   "file": "KOHX20110427_060328.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:03:28Z",
+   "elevation": 2,
+   "core_frac": 0.02905
+  },
+  {
+   "file": "KOHX20110427_060751.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:07:51Z",
+   "elevation": 2,
+   "core_frac": 0.03014
+  },
+  {
+   "file": "KOHX20110427_061213.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:12:13Z",
+   "elevation": 2,
+   "core_frac": 0.03051
+  },
+  {
+   "file": "KOHX20110427_061636.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:16:36Z",
+   "elevation": 2,
+   "core_frac": 0.03391
+  },
+  {
+   "file": "KOHX20110427_062058.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:20:58Z",
+   "elevation": 2,
+   "core_frac": 0.036
+  },
+  {
+   "file": "KOHX20110427_062521.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:25:21Z",
+   "elevation": 2,
+   "core_frac": 0.03554
+  },
+  {
+   "file": "KOHX20110427_062943.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:29:43Z",
+   "elevation": 2,
+   "core_frac": 0.03045
+  },
+  {
+   "file": "KOHX20110427_063405.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:34:05Z",
+   "elevation": 2,
+   "core_frac": 0.03012
+  },
+  {
+   "file": "KOHX20110427_063828.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:38:28Z",
+   "elevation": 2,
+   "core_frac": 0.03373
+  },
+  {
+   "file": "KOHX20110427_064250.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:42:50Z",
+   "elevation": 2,
+   "core_frac": 0.03363
+  },
+  {
+   "file": "KOHX20110427_064713.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:47:13Z",
+   "elevation": 2,
+   "core_frac": 0.0327
+  },
+  {
+   "file": "KOHX20110427_065135.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:51:35Z",
+   "elevation": 2,
+   "core_frac": 0.03338
+  },
+  {
+   "file": "KOHX20110427_065558.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T06:55:58Z",
+   "elevation": 2,
+   "core_frac": 0.0323
+  },
+  {
+   "file": "KOHX20110427_070021.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:00:21Z",
+   "elevation": 2,
+   "core_frac": 0.03368
+  },
+  {
+   "file": "KOHX20110427_070443.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:04:43Z",
+   "elevation": 2,
+   "core_frac": 0.03104
+  },
+  {
+   "file": "KOHX20110427_070906.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:09:06Z",
+   "elevation": 2,
+   "core_frac": 0.03073
+  },
+  {
+   "file": "KOHX20110427_071328.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:13:28Z",
+   "elevation": 2,
+   "core_frac": 0.03162
+  },
+  {
+   "file": "KOHX20110427_071751.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:17:51Z",
+   "elevation": 2,
+   "core_frac": 0.03283
+  },
+  {
+   "file": "KOHX20110427_072213.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:22:13Z",
+   "elevation": 2,
+   "core_frac": 0.03415
+  },
+  {
+   "file": "KOHX20110427_072636.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:26:36Z",
+   "elevation": 2,
+   "core_frac": 0.03264
+  },
+  {
+   "file": "KOHX20110427_073058.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:30:58Z",
+   "elevation": 2,
+   "core_frac": 0.03227
+  },
+  {
+   "file": "KOHX20110427_073521.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:35:21Z",
+   "elevation": 2,
+   "core_frac": 0.03089
+  },
+  {
+   "file": "KOHX20110427_073943.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:39:43Z",
+   "elevation": 2,
+   "core_frac": 0.03022
+  },
+  {
+   "file": "KOHX20110427_074406.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:44:06Z",
+   "elevation": 2,
+   "core_frac": 0.02924
+  },
+  {
+   "file": "KOHX20110427_074828.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:48:28Z",
+   "elevation": 2,
+   "core_frac": 0.02822
+  },
+  {
+   "file": "KOHX20110427_075250.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:52:50Z",
+   "elevation": 2,
+   "core_frac": 0.0293
+  },
+  {
+   "file": "KOHX20110427_075712.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T07:57:12Z",
+   "elevation": 2,
+   "core_frac": 0.02846
+  },
+  {
+   "file": "KOHX20110427_080135.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:01:35Z",
+   "elevation": 2,
+   "core_frac": 0.02723
+  },
+  {
+   "file": "KOHX20110427_080557.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:05:57Z",
+   "elevation": 2,
+   "core_frac": 0.02645
+  },
+  {
+   "file": "KOHX20110427_081020.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:10:20Z",
+   "elevation": 2,
+   "core_frac": 0.0288
+  },
+  {
+   "file": "KOHX20110427_081442.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:14:42Z",
+   "elevation": 2,
+   "core_frac": 0.02775
+  },
+  {
+   "file": "KOHX20110427_081905.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:19:05Z",
+   "elevation": 2,
+   "core_frac": 0.02705
+  },
+  {
+   "file": "KOHX20110427_082327.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:23:27Z",
+   "elevation": 2,
+   "core_frac": 0.02843
+  },
+  {
+   "file": "KOHX20110427_082750.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:27:50Z",
+   "elevation": 2,
+   "core_frac": 0.02949
+  },
+  {
+   "file": "KOHX20110427_083212.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:32:12Z",
+   "elevation": 2,
+   "core_frac": 0.02764
+  },
+  {
+   "file": "KOHX20110427_083635.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:36:35Z",
+   "elevation": 2,
+   "core_frac": 0.02479
+  },
+  {
+   "file": "KOHX20110427_084058.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:40:58Z",
+   "elevation": 2,
+   "core_frac": 0.02802
+  },
+  {
+   "file": "KOHX20110427_084520.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:45:20Z",
+   "elevation": 2,
+   "core_frac": 0.02633
+  },
+  {
+   "file": "KOHX20110427_084942.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:49:42Z",
+   "elevation": 2,
+   "core_frac": 0.02621
+  },
+  {
+   "file": "KOHX20110427_085405.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:54:05Z",
+   "elevation": 2,
+   "core_frac": 0.02761
+  },
+  {
+   "file": "KOHX20110427_085827.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T08:58:27Z",
+   "elevation": 2,
+   "core_frac": 0.02754
+  },
+  {
+   "file": "KOHX20110427_090250.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:02:50Z",
+   "elevation": 2,
+   "core_frac": 0.02962
+  },
+  {
+   "file": "KOHX20110427_090712.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:07:12Z",
+   "elevation": 2,
+   "core_frac": 0.0301
+  },
+  {
+   "file": "KOHX20110427_091135.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:11:35Z",
+   "elevation": 2,
+   "core_frac": 0.03566
+  },
+  {
+   "file": "KOHX20110427_091557.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:15:57Z",
+   "elevation": 2,
+   "core_frac": 0.03831
+  },
+  {
+   "file": "KOHX20110427_092020.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:20:20Z",
+   "elevation": 2,
+   "core_frac": 0.04048
+  },
+  {
+   "file": "KOHX20110427_092442.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:24:42Z",
+   "elevation": 2,
+   "core_frac": 0.04118
+  },
+  {
+   "file": "KOHX20110427_092905.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:29:05Z",
+   "elevation": 2,
+   "core_frac": 0.03803
+  },
+  {
+   "file": "KOHX20110427_093327.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:33:27Z",
+   "elevation": 2,
+   "core_frac": 0.03514
+  },
+  {
+   "file": "KOHX20110427_093750.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:37:50Z",
+   "elevation": 2,
+   "core_frac": 0.02965
+  },
+  {
+   "file": "KOHX20110427_094212.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:42:12Z",
+   "elevation": 2,
+   "core_frac": 0.03171
+  },
+  {
+   "file": "KOHX20110427_094635.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:46:35Z",
+   "elevation": 2,
+   "core_frac": 0.03109
+  },
+  {
+   "file": "KOHX20110427_095057.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:50:57Z",
+   "elevation": 2,
+   "core_frac": 0.03082
+  },
+  {
+   "file": "KOHX20110427_095520.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:55:20Z",
+   "elevation": 2,
+   "core_frac": 0.0307
+  },
+  {
+   "file": "KOHX20110427_095942.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T09:59:42Z",
+   "elevation": 2,
+   "core_frac": 0.02873
+  },
+  {
+   "file": "KOHX20110427_100404.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:04:04Z",
+   "elevation": 2,
+   "core_frac": 0.02814
+  },
+  {
+   "file": "KOHX20110427_100827.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:08:27Z",
+   "elevation": 2,
+   "core_frac": 0.02508
+  },
+  {
+   "file": "KOHX20110427_101250.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:12:50Z",
+   "elevation": 2,
+   "core_frac": 0.02617
+  },
+  {
+   "file": "KOHX20110427_101712.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:17:12Z",
+   "elevation": 2,
+   "core_frac": 0.02325
+  },
+  {
+   "file": "KOHX20110427_102135.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:21:35Z",
+   "elevation": 2,
+   "core_frac": 0.01839
+  },
+  {
+   "file": "KOHX20110427_102557.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:25:57Z",
+   "elevation": 2,
+   "core_frac": 0.01526
+  },
+  {
+   "file": "KOHX20110427_103019.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:30:19Z",
+   "elevation": 2,
+   "core_frac": 0.01455
+  },
+  {
+   "file": "KOHX20110427_103442.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:34:42Z",
+   "elevation": 2,
+   "core_frac": 0.01595
+  },
+  {
+   "file": "KOHX20110427_103904.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:39:04Z",
+   "elevation": 2,
+   "core_frac": 0.02054
+  },
+  {
+   "file": "KOHX20110427_104327.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:43:27Z",
+   "elevation": 2,
+   "core_frac": 0.02371
+  },
+  {
+   "file": "KOHX20110427_104750.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:47:50Z",
+   "elevation": 2,
+   "core_frac": 0.02521
+  },
+  {
+   "file": "KOHX20110427_105213.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:52:13Z",
+   "elevation": 2,
+   "core_frac": 0.02371
+  },
+  {
+   "file": "KOHX20110427_105635.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T10:56:35Z",
+   "elevation": 2,
+   "core_frac": 0.0254
+  },
+  {
+   "file": "KOHX20110427_110057.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:00:57Z",
+   "elevation": 2,
+   "core_frac": 0.02243
+  },
+  {
+   "file": "KOHX20110427_110520.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:05:20Z",
+   "elevation": 2,
+   "core_frac": 0.02111
+  },
+  {
+   "file": "KOHX20110427_110943.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:09:43Z",
+   "elevation": 2,
+   "core_frac": 0.02032
+  },
+  {
+   "file": "KOHX20110427_111405.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:14:05Z",
+   "elevation": 2,
+   "core_frac": 0.01915
+  },
+  {
+   "file": "KOHX20110427_111828.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:18:28Z",
+   "elevation": 2,
+   "core_frac": 0.02064
+  },
+  {
+   "file": "KOHX20110427_112250.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:22:50Z",
+   "elevation": 2,
+   "core_frac": 0.02052
+  },
+  {
+   "file": "KOHX20110427_112713.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:27:13Z",
+   "elevation": 2,
+   "core_frac": 0.02212
+  },
+  {
+   "file": "KOHX20110427_113135.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:31:35Z",
+   "elevation": 2,
+   "core_frac": 0.0187
+  },
+  {
+   "file": "KOHX20110427_113558.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:35:58Z",
+   "elevation": 2,
+   "core_frac": 0.01804
+  },
+  {
+   "file": "KOHX20110427_114120.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:41:20Z",
+   "elevation": 2,
+   "core_frac": 0.01727
+  },
+  {
+   "file": "KOHX20110427_114543.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:45:43Z",
+   "elevation": 2,
+   "core_frac": 0.01724
+  },
+  {
+   "file": "KOHX20110427_115005.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:50:05Z",
+   "elevation": 2,
+   "core_frac": 0.01997
+  },
+  {
+   "file": "KOHX20110427_115428.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:54:28Z",
+   "elevation": 2,
+   "core_frac": 0.02046
+  },
+  {
+   "file": "KOHX20110427_115851.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T11:58:51Z",
+   "elevation": 2,
+   "core_frac": 0.02046
+  },
+  {
+   "file": "KOHX20110427_120313.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:03:13Z",
+   "elevation": 2,
+   "core_frac": 0.02133
+  },
+  {
+   "file": "KOHX20110427_120736.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:07:36Z",
+   "elevation": 2,
+   "core_frac": 0.02098
+  },
+  {
+   "file": "KOHX20110427_121159.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:11:59Z",
+   "elevation": 2,
+   "core_frac": 0.02013
+  },
+  {
+   "file": "KOHX20110427_121621.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:16:21Z",
+   "elevation": 2,
+   "core_frac": 0.01747
+  },
+  {
+   "file": "KOHX20110427_122044.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:20:44Z",
+   "elevation": 2,
+   "core_frac": 0.01772
+  },
+  {
+   "file": "KOHX20110427_122506.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:25:06Z",
+   "elevation": 2,
+   "core_frac": 0.0181
+  },
+  {
+   "file": "KOHX20110427_122929.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:29:29Z",
+   "elevation": 2,
+   "core_frac": 0.01677
+  },
+  {
+   "file": "KOHX20110427_123352.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:33:52Z",
+   "elevation": 2,
+   "core_frac": 0.01641
+  },
+  {
+   "file": "KOHX20110427_123815.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:38:15Z",
+   "elevation": 2,
+   "core_frac": 0.01763
+  },
+  {
+   "file": "KOHX20110427_124237.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:42:37Z",
+   "elevation": 2,
+   "core_frac": 0.01822
+  },
+  {
+   "file": "KOHX20110427_124700.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:47:00Z",
+   "elevation": 2,
+   "core_frac": 0.01545
+  },
+  {
+   "file": "KOHX20110427_125123.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:51:23Z",
+   "elevation": 2,
+   "core_frac": 0.0155
+  },
+  {
+   "file": "KOHX20110427_125546.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T12:55:46Z",
+   "elevation": 2,
+   "core_frac": 0.01431
+  },
+  {
+   "file": "KOHX20110427_130008.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:00:08Z",
+   "elevation": 2,
+   "core_frac": 0.01277
+  },
+  {
+   "file": "KOHX20110427_130431.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:04:31Z",
+   "elevation": 2,
+   "core_frac": 0.01266
+  },
+  {
+   "file": "KOHX20110427_130854.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:08:54Z",
+   "elevation": 2,
+   "core_frac": 0.011
+  },
+  {
+   "file": "KOHX20110427_131316.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:13:16Z",
+   "elevation": 2,
+   "core_frac": 0.00995
+  },
+  {
+   "file": "KOHX20110427_131739.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:17:39Z",
+   "elevation": 2,
+   "core_frac": 0.00845
+  },
+  {
+   "file": "KOHX20110427_132201.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:22:01Z",
+   "elevation": 2,
+   "core_frac": 0.00938
+  },
+  {
+   "file": "KOHX20110427_132624.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:26:24Z",
+   "elevation": 2,
+   "core_frac": 0.01039
+  },
+  {
+   "file": "KOHX20110427_133047.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:30:47Z",
+   "elevation": 2,
+   "core_frac": 0.01262
+  },
+  {
+   "file": "KOHX20110427_133510.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:35:10Z",
+   "elevation": 2,
+   "core_frac": 0.01425
+  },
+  {
+   "file": "KOHX20110427_133932.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:39:32Z",
+   "elevation": 2,
+   "core_frac": 0.01303
+  },
+  {
+   "file": "KOHX20110427_134355.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:43:55Z",
+   "elevation": 2,
+   "core_frac": 0.01225
+  },
+  {
+   "file": "KOHX20110427_134818.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:48:18Z",
+   "elevation": 2,
+   "core_frac": 0.00969
+  },
+  {
+   "file": "KOHX20110427_135241.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:52:41Z",
+   "elevation": 2,
+   "core_frac": 0.01059
+  },
+  {
+   "file": "KOHX20110427_135703.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T13:57:03Z",
+   "elevation": 2,
+   "core_frac": 0.01018
+  },
+  {
+   "file": "KOHX20110427_140126.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:01:26Z",
+   "elevation": 2,
+   "core_frac": 0.00996
+  },
+  {
+   "file": "KOHX20110427_140548.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:05:48Z",
+   "elevation": 2,
+   "core_frac": 0.00904
+  },
+  {
+   "file": "KOHX20110427_141011.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:10:11Z",
+   "elevation": 2,
+   "core_frac": 0.00866
+  },
+  {
+   "file": "KOHX20110427_141434.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:14:34Z",
+   "elevation": 2,
+   "core_frac": 0.00999
+  },
+  {
+   "file": "KOHX20110427_141857.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:18:57Z",
+   "elevation": 2,
+   "core_frac": 0.0103
+  },
+  {
+   "file": "KOHX20110427_142320.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:23:20Z",
+   "elevation": 2,
+   "core_frac": 0.0113
+  },
+  {
+   "file": "KOHX20110427_142742.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:27:42Z",
+   "elevation": 2,
+   "core_frac": 0.01292
+  },
+  {
+   "file": "KOHX20110427_143205.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:32:05Z",
+   "elevation": 2,
+   "core_frac": 0.01347
+  },
+  {
+   "file": "KOHX20110427_143628.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:36:28Z",
+   "elevation": 2,
+   "core_frac": 0.01577
+  },
+  {
+   "file": "KOHX20110427_144050.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:40:50Z",
+   "elevation": 2,
+   "core_frac": 0.01662
+  },
+  {
+   "file": "KOHX20110427_144513.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:45:13Z",
+   "elevation": 2,
+   "core_frac": 0.0174
+  },
+  {
+   "file": "KOHX20110427_144936.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:49:36Z",
+   "elevation": 2,
+   "core_frac": 0.0154
+  },
+  {
+   "file": "KOHX20110427_145358.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:53:58Z",
+   "elevation": 2,
+   "core_frac": 0.01749
+  },
+  {
+   "file": "KOHX20110427_145821.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T14:58:21Z",
+   "elevation": 2,
+   "core_frac": 0.01921
+  },
+  {
+   "file": "KOHX20110427_150244.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:02:44Z",
+   "elevation": 2,
+   "core_frac": 0.01982
+  },
+  {
+   "file": "KOHX20110427_150707.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:07:07Z",
+   "elevation": 2,
+   "core_frac": 0.02316
+  },
+  {
+   "file": "KOHX20110427_151130.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:11:30Z",
+   "elevation": 2,
+   "core_frac": 0.0219
+  },
+  {
+   "file": "KOHX20110427_151553.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:15:53Z",
+   "elevation": 2,
+   "core_frac": 0.02278
+  },
+  {
+   "file": "KOHX20110427_152016.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:20:16Z",
+   "elevation": 2,
+   "core_frac": 0.02121
+  },
+  {
+   "file": "KOHX20110427_152439.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:24:39Z",
+   "elevation": 2,
+   "core_frac": 0.02086
+  },
+  {
+   "file": "KOHX20110427_152902.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:29:02Z",
+   "elevation": 2,
+   "core_frac": 0.01872
+  },
+  {
+   "file": "KOHX20110427_153325.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:33:25Z",
+   "elevation": 2,
+   "core_frac": 0.0179
+  },
+  {
+   "file": "KOHX20110427_153748.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:37:48Z",
+   "elevation": 2,
+   "core_frac": 0.02077
+  },
+  {
+   "file": "KOHX20110427_154210.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:42:10Z",
+   "elevation": 2,
+   "core_frac": 0.01863
+  },
+  {
+   "file": "KOHX20110427_154633.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:46:33Z",
+   "elevation": 2,
+   "core_frac": 0.01735
+  },
+  {
+   "file": "KOHX20110427_155056.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:50:56Z",
+   "elevation": 2,
+   "core_frac": 0.01689
+  },
+  {
+   "file": "KOHX20110427_155519.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:55:19Z",
+   "elevation": 2,
+   "core_frac": 0.01588
+  },
+  {
+   "file": "KOHX20110427_155942.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T15:59:42Z",
+   "elevation": 2,
+   "core_frac": 0.01724
+  },
+  {
+   "file": "KOHX20110427_160404.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:04:04Z",
+   "elevation": 2,
+   "core_frac": 0.01833
+  },
+  {
+   "file": "KOHX20110427_160828.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:08:28Z",
+   "elevation": 2,
+   "core_frac": 0.01959
+  },
+  {
+   "file": "KOHX20110427_161251.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:12:51Z",
+   "elevation": 2,
+   "core_frac": 0.01808
+  },
+  {
+   "file": "KOHX20110427_161713.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:17:13Z",
+   "elevation": 2,
+   "core_frac": 0.01605
+  },
+  {
+   "file": "KOHX20110427_162136.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:21:36Z",
+   "elevation": 2,
+   "core_frac": 0.01511
+  },
+  {
+   "file": "KOHX20110427_162559.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:25:59Z",
+   "elevation": 2,
+   "core_frac": 0.01706
+  },
+  {
+   "file": "KOHX20110427_163022.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:30:22Z",
+   "elevation": 2,
+   "core_frac": 0.0159
+  },
+  {
+   "file": "KOHX20110427_163445.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:34:45Z",
+   "elevation": 2,
+   "core_frac": 0.01604
+  },
+  {
+   "file": "KOHX20110427_163908.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:39:08Z",
+   "elevation": 2,
+   "core_frac": 0.01636
+  },
+  {
+   "file": "KOHX20110427_164331.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:43:31Z",
+   "elevation": 2,
+   "core_frac": 0.01824
+  },
+  {
+   "file": "KOHX20110427_164754.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:47:54Z",
+   "elevation": 2,
+   "core_frac": 0.01708
+  },
+  {
+   "file": "KOHX20110427_165216.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:52:16Z",
+   "elevation": 2,
+   "core_frac": 0.01699
+  },
+  {
+   "file": "KOHX20110427_165639.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T16:56:39Z",
+   "elevation": 2,
+   "core_frac": 0.01972
+  },
+  {
+   "file": "KOHX20110427_170102.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:01:02Z",
+   "elevation": 2,
+   "core_frac": 0.0207
+  },
+  {
+   "file": "KOHX20110427_170525.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:05:25Z",
+   "elevation": 2,
+   "core_frac": 0.02038
+  },
+  {
+   "file": "KOHX20110427_170947.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:09:47Z",
+   "elevation": 2,
+   "core_frac": 0.02131
+  },
+  {
+   "file": "KOHX20110427_171410.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:14:10Z",
+   "elevation": 2,
+   "core_frac": 0.02205
+  },
+  {
+   "file": "KOHX20110427_171832.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:18:32Z",
+   "elevation": 2,
+   "core_frac": 0.02235
+  },
+  {
+   "file": "KOHX20110427_172255.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:22:55Z",
+   "elevation": 2,
+   "core_frac": 0.0186
+  },
+  {
+   "file": "KOHX20110427_172718.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:27:18Z",
+   "elevation": 2,
+   "core_frac": 0.02284
+  },
+  {
+   "file": "KOHX20110427_173141.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:31:41Z",
+   "elevation": 2,
+   "core_frac": 0.02429
+  },
+  {
+   "file": "KOHX20110427_173604.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:36:04Z",
+   "elevation": 2,
+   "core_frac": 0.02494
+  },
+  {
+   "file": "KOHX20110427_174027.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:40:27Z",
+   "elevation": 2,
+   "core_frac": 0.03167
+  },
+  {
+   "file": "KOHX20110427_174449.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:44:49Z",
+   "elevation": 2,
+   "core_frac": 0.0305
+  },
+  {
+   "file": "KOHX20110427_174912.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:49:12Z",
+   "elevation": 2,
+   "core_frac": 0.0353
+  },
+  {
+   "file": "KOHX20110427_175335.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:53:35Z",
+   "elevation": 2,
+   "core_frac": 0.03436
+  },
+  {
+   "file": "KOHX20110427_175758.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T17:57:58Z",
+   "elevation": 2,
+   "core_frac": 0.04279
+  },
+  {
+   "file": "KOHX20110427_180220.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:02:20Z",
+   "elevation": 2,
+   "core_frac": 0.0464
+  },
+  {
+   "file": "KOHX20110427_180643.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:06:43Z",
+   "elevation": 2,
+   "core_frac": 0.04771
+  },
+  {
+   "file": "KOHX20110427_181106.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:11:06Z",
+   "elevation": 2,
+   "core_frac": 0.05382
+  },
+  {
+   "file": "KOHX20110427_181529.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:15:29Z",
+   "elevation": 2,
+   "core_frac": 0.05093
+  },
+  {
+   "file": "KOHX20110427_181951.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:19:51Z",
+   "elevation": 2,
+   "core_frac": 0.04894
+  },
+  {
+   "file": "KOHX20110427_182414.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:24:14Z",
+   "elevation": 2,
+   "core_frac": 0.04635
+  },
+  {
+   "file": "KOHX20110427_182836.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:28:36Z",
+   "elevation": 2,
+   "core_frac": 0.04794
+  },
+  {
+   "file": "KOHX20110427_183259.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:32:59Z",
+   "elevation": 2,
+   "core_frac": 0.04539
+  },
+  {
+   "file": "KOHX20110427_183722.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:37:22Z",
+   "elevation": 2,
+   "core_frac": 0.03963
+  },
+  {
+   "file": "KOHX20110427_184145.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:41:45Z",
+   "elevation": 2,
+   "core_frac": 0.03574
+  },
+  {
+   "file": "KOHX20110427_184608.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:46:08Z",
+   "elevation": 2,
+   "core_frac": 0.03252
+  },
+  {
+   "file": "KOHX20110427_185031.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:50:31Z",
+   "elevation": 2,
+   "core_frac": 0.03234
+  },
+  {
+   "file": "KOHX20110427_185454.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:54:54Z",
+   "elevation": 2,
+   "core_frac": 0.02265
+  },
+  {
+   "file": "KOHX20110427_185917.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T18:59:17Z",
+   "elevation": 2,
+   "core_frac": 0.02466
+  },
+  {
+   "file": "KOHX20110427_190340.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:03:40Z",
+   "elevation": 2,
+   "core_frac": 0.02598
+  },
+  {
+   "file": "KOHX20110427_190802.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:08:02Z",
+   "elevation": 2,
+   "core_frac": 0.03093
+  },
+  {
+   "file": "KOHX20110427_191225.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:12:25Z",
+   "elevation": 2,
+   "core_frac": 0.03199
+  },
+  {
+   "file": "KOHX20110427_191648.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:16:48Z",
+   "elevation": 2,
+   "core_frac": 0.03018
+  },
+  {
+   "file": "KOHX20110427_192111.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:21:11Z",
+   "elevation": 2,
+   "core_frac": 0.02966
+  },
+  {
+   "file": "KOHX20110427_192535.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:25:35Z",
+   "elevation": 2,
+   "core_frac": 0.02891
+  },
+  {
+   "file": "KOHX20110427_192957.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:29:57Z",
+   "elevation": 2,
+   "core_frac": 0.03022
+  },
+  {
+   "file": "KOHX20110427_193420.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:34:20Z",
+   "elevation": 2,
+   "core_frac": 0.03011
+  },
+  {
+   "file": "KOHX20110427_193843.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:38:43Z",
+   "elevation": 2,
+   "core_frac": 0.03051
+  },
+  {
+   "file": "KOHX20110427_194404.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:44:04Z",
+   "elevation": 2,
+   "core_frac": 0.03125
+  },
+  {
+   "file": "KOHX20110427_194827.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:48:27Z",
+   "elevation": 2,
+   "core_frac": 0.03184
+  },
+  {
+   "file": "KOHX20110427_195250.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:52:50Z",
+   "elevation": 2,
+   "core_frac": 0.02834
+  },
+  {
+   "file": "KOHX20110427_195713.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T19:57:13Z",
+   "elevation": 2,
+   "core_frac": 0.02737
+  },
+  {
+   "file": "KOHX20110427_200136.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:01:36Z",
+   "elevation": 2,
+   "core_frac": 0.02581
+  },
+  {
+   "file": "KOHX20110427_200559.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:05:59Z",
+   "elevation": 2,
+   "core_frac": 0.02658
+  },
+  {
+   "file": "KOHX20110427_201021.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:10:21Z",
+   "elevation": 2,
+   "core_frac": 0.0247
+  },
+  {
+   "file": "KOHX20110427_201444.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:14:44Z",
+   "elevation": 2,
+   "core_frac": 0.02445
+  },
+  {
+   "file": "KOHX20110427_201907.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:19:07Z",
+   "elevation": 2,
+   "core_frac": 0.02525
+  },
+  {
+   "file": "KOHX20110427_202330.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:23:30Z",
+   "elevation": 2,
+   "core_frac": 0.02641
+  },
+  {
+   "file": "KOHX20110427_202753.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:27:53Z",
+   "elevation": 2,
+   "core_frac": 0.02795
+  },
+  {
+   "file": "KOHX20110427_203216.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:32:16Z",
+   "elevation": 2,
+   "core_frac": 0.02792
+  },
+  {
+   "file": "KOHX20110427_203639.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:36:39Z",
+   "elevation": 2,
+   "core_frac": 0.0305
+  },
+  {
+   "file": "KOHX20110427_204102.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:41:02Z",
+   "elevation": 2,
+   "core_frac": 0.02943
+  },
+  {
+   "file": "KOHX20110427_204525.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:45:25Z",
+   "elevation": 2,
+   "core_frac": 0.02927
+  },
+  {
+   "file": "KOHX20110427_204948.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:49:48Z",
+   "elevation": 2,
+   "core_frac": 0.02967
+  },
+  {
+   "file": "KOHX20110427_205411.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:54:11Z",
+   "elevation": 2,
+   "core_frac": 0.02886
+  },
+  {
+   "file": "KOHX20110427_205834.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T20:58:34Z",
+   "elevation": 2,
+   "core_frac": 0.02987
+  },
+  {
+   "file": "KOHX20110427_210257.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:02:57Z",
+   "elevation": 2,
+   "core_frac": 0.0307
+  },
+  {
+   "file": "KOHX20110427_210720.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:07:20Z",
+   "elevation": 2,
+   "core_frac": 0.03205
+  },
+  {
+   "file": "KOHX20110427_211143.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:11:43Z",
+   "elevation": 2,
+   "core_frac": 0.03295
+  },
+  {
+   "file": "KOHX20110427_211606.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:16:06Z",
+   "elevation": 2,
+   "core_frac": 0.03304
+  },
+  {
+   "file": "KOHX20110427_212030.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:20:30Z",
+   "elevation": 2,
+   "core_frac": 0.03429
+  },
+  {
+   "file": "KOHX20110427_212453.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:24:53Z",
+   "elevation": 2,
+   "core_frac": 0.03498
+  },
+  {
+   "file": "KOHX20110427_212916.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:29:16Z",
+   "elevation": 2,
+   "core_frac": 0.03449
+  },
+  {
+   "file": "KOHX20110427_213339.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:33:39Z",
+   "elevation": 2,
+   "core_frac": 0.03183
+  },
+  {
+   "file": "KOHX20110427_213802.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:38:02Z",
+   "elevation": 2,
+   "core_frac": 0.0276
+  },
+  {
+   "file": "KOHX20110427_214225.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:42:25Z",
+   "elevation": 2,
+   "core_frac": 0.0239
+  },
+  {
+   "file": "KOHX20110427_214648.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:46:48Z",
+   "elevation": 2,
+   "core_frac": 0.02716
+  },
+  {
+   "file": "KOHX20110427_215110.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:51:10Z",
+   "elevation": 2,
+   "core_frac": 0.02054
+  },
+  {
+   "file": "KOHX20110427_215533.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:55:33Z",
+   "elevation": 2,
+   "core_frac": 0.0265
+  },
+  {
+   "file": "KOHX20110427_215956.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T21:59:56Z",
+   "elevation": 2,
+   "core_frac": 0.03107
+  },
+  {
+   "file": "KOHX20110427_220419.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:04:19Z",
+   "elevation": 2,
+   "core_frac": 0.0311
+  },
+  {
+   "file": "KOHX20110427_220841.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:08:41Z",
+   "elevation": 2,
+   "core_frac": 0.03254
+  },
+  {
+   "file": "KOHX20110427_221304.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:13:04Z",
+   "elevation": 2,
+   "core_frac": 0.03265
+  },
+  {
+   "file": "KOHX20110427_221727.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:17:27Z",
+   "elevation": 2,
+   "core_frac": 0.03395
+  },
+  {
+   "file": "KOHX20110427_222151.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:21:51Z",
+   "elevation": 2,
+   "core_frac": 0.03629
+  },
+  {
+   "file": "KOHX20110427_222613.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:26:13Z",
+   "elevation": 2,
+   "core_frac": 0.0351
+  },
+  {
+   "file": "KOHX20110427_223036.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:30:36Z",
+   "elevation": 2,
+   "core_frac": 0.03348
+  },
+  {
+   "file": "KOHX20110427_223459.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:34:59Z",
+   "elevation": 2,
+   "core_frac": 0.0314
+  },
+  {
+   "file": "KOHX20110427_223922.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:39:22Z",
+   "elevation": 2,
+   "core_frac": 0.03343
+  },
+  {
+   "file": "KOHX20110427_224345.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:43:45Z",
+   "elevation": 2,
+   "core_frac": 0.03404
+  },
+  {
+   "file": "KOHX20110427_224809.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:48:09Z",
+   "elevation": 2,
+   "core_frac": 0.03594
+  },
+  {
+   "file": "KOHX20110427_225232.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:52:32Z",
+   "elevation": 2,
+   "core_frac": 0.03706
+  },
+  {
+   "file": "KOHX20110427_225655.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:56:55Z",
+   "elevation": 2,
+   "core_frac": 0.03557
+  },
+  {
+   "file": "KOHX20110427_225951.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T22:59:51Z",
+   "elevation": 2,
+   "core_frac": 0.0345
+  },
+  {
+   "file": "KOHX20110427_230414.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:04:14Z",
+   "elevation": 2,
+   "core_frac": 0.03378
+  },
+  {
+   "file": "KOHX20110427_230837.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:08:37Z",
+   "elevation": 2,
+   "core_frac": 0.03224
+  },
+  {
+   "file": "KOHX20110427_231301.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:13:01Z",
+   "elevation": 2,
+   "core_frac": 0.03232
+  },
+  {
+   "file": "KOHX20110427_231724.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:17:24Z",
+   "elevation": 2,
+   "core_frac": 0.03345
+  },
+  {
+   "file": "KOHX20110427_232147.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:21:47Z",
+   "elevation": 2,
+   "core_frac": 0.03235
+  },
+  {
+   "file": "KOHX20110427_232611.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:26:11Z",
+   "elevation": 2,
+   "core_frac": 0.03227
+  },
+  {
+   "file": "KOHX20110427_233035.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:30:35Z",
+   "elevation": 2,
+   "core_frac": 0.02819
+  },
+  {
+   "file": "KOHX20110427_233458.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:34:58Z",
+   "elevation": 2,
+   "core_frac": 0.02971
+  },
+  {
+   "file": "KOHX20110427_233921.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:39:21Z",
+   "elevation": 2,
+   "core_frac": 0.02977
+  },
+  {
+   "file": "KOHX20110427_234344.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:43:44Z",
+   "elevation": 2,
+   "core_frac": 0.02869
+  },
+  {
+   "file": "KOHX20110427_234807.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:48:07Z",
+   "elevation": 2,
+   "core_frac": 0.02981
+  },
+  {
+   "file": "KOHX20110427_235230.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:52:30Z",
+   "elevation": 2,
+   "core_frac": 0.02816
+  },
+  {
+   "file": "KOHX20110427_235653.npz",
+   "radar": "KOHX",
+   "date": "20110427",
+   "utc": "2011-04-27T23:56:53Z",
+   "elevation": 2,
+   "core_frac": 0.02752
+  },
+  {
+   "file": "KOHX20110428_000116.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:01:16Z",
+   "elevation": 2,
+   "core_frac": 0.02579
+  },
+  {
+   "file": "KOHX20110428_000539.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:05:39Z",
+   "elevation": 2,
+   "core_frac": 0.02778
+  },
+  {
+   "file": "KOHX20110428_001003.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:10:03Z",
+   "elevation": 2,
+   "core_frac": 0.02615
+  },
+  {
+   "file": "KOHX20110428_001426.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:14:26Z",
+   "elevation": 2,
+   "core_frac": 0.0253
+  },
+  {
+   "file": "KOHX20110428_001849.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:18:49Z",
+   "elevation": 2,
+   "core_frac": 0.02641
+  },
+  {
+   "file": "KOHX20110428_002312.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:23:12Z",
+   "elevation": 2,
+   "core_frac": 0.0257
+  },
+  {
+   "file": "KOHX20110428_002735.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:27:35Z",
+   "elevation": 2,
+   "core_frac": 0.02503
+  },
+  {
+   "file": "KOHX20110428_003158.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:31:58Z",
+   "elevation": 2,
+   "core_frac": 0.02318
+  },
+  {
+   "file": "KOHX20110428_003621.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:36:21Z",
+   "elevation": 2,
+   "core_frac": 0.02447
+  },
+  {
+   "file": "KOHX20110428_004044.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:40:44Z",
+   "elevation": 2,
+   "core_frac": 0.02385
+  },
+  {
+   "file": "KOHX20110428_004507.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:45:07Z",
+   "elevation": 2,
+   "core_frac": 0.02445
+  },
+  {
+   "file": "KOHX20110428_004930.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:49:30Z",
+   "elevation": 2,
+   "core_frac": 0.02371
+  },
+  {
+   "file": "KOHX20110428_005353.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:53:53Z",
+   "elevation": 2,
+   "core_frac": 0.0238
+  },
+  {
+   "file": "KOHX20110428_005816.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T00:58:16Z",
+   "elevation": 2,
+   "core_frac": 0.02438
+  },
+  {
+   "file": "KOHX20110428_010239.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:02:39Z",
+   "elevation": 2,
+   "core_frac": 0.02365
+  },
+  {
+   "file": "KOHX20110428_010702.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:07:02Z",
+   "elevation": 2,
+   "core_frac": 0.02422
+  },
+  {
+   "file": "KOHX20110428_011125.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:11:25Z",
+   "elevation": 2,
+   "core_frac": 0.02204
+  },
+  {
+   "file": "KOHX20110428_011548.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:15:48Z",
+   "elevation": 2,
+   "core_frac": 0.02033
+  },
+  {
+   "file": "KOHX20110428_012011.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:20:11Z",
+   "elevation": 2,
+   "core_frac": 0.01933
+  },
+  {
+   "file": "KOHX20110428_012434.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:24:34Z",
+   "elevation": 2,
+   "core_frac": 0.01726
+  },
+  {
+   "file": "KOHX20110428_012857.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:28:57Z",
+   "elevation": 2,
+   "core_frac": 0.016
+  },
+  {
+   "file": "KOHX20110428_013320.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:33:20Z",
+   "elevation": 2,
+   "core_frac": 0.01445
+  },
+  {
+   "file": "KOHX20110428_013743.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:37:43Z",
+   "elevation": 2,
+   "core_frac": 0.01393
+  },
+  {
+   "file": "KOHX20110428_014206.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:42:06Z",
+   "elevation": 2,
+   "core_frac": 0.01367
+  },
+  {
+   "file": "KOHX20110428_014629.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:46:29Z",
+   "elevation": 2,
+   "core_frac": 0.01339
+  },
+  {
+   "file": "KOHX20110428_015052.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:50:52Z",
+   "elevation": 2,
+   "core_frac": 0.01312
+  },
+  {
+   "file": "KOHX20110428_015515.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:55:15Z",
+   "elevation": 2,
+   "core_frac": 0.01182
+  },
+  {
+   "file": "KOHX20110428_015938.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T01:59:38Z",
+   "elevation": 2,
+   "core_frac": 0.01143
+  },
+  {
+   "file": "KOHX20110428_020401.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:04:01Z",
+   "elevation": 2,
+   "core_frac": 0.01015
+  },
+  {
+   "file": "KOHX20110428_020824.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:08:24Z",
+   "elevation": 2,
+   "core_frac": 0.01043
+  },
+  {
+   "file": "KOHX20110428_021248.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:12:48Z",
+   "elevation": 2,
+   "core_frac": 0.00871
+  },
+  {
+   "file": "KOHX20110428_021711.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:17:11Z",
+   "elevation": 2,
+   "core_frac": 0.00836
+  },
+  {
+   "file": "KOHX20110428_022134.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:21:34Z",
+   "elevation": 2,
+   "core_frac": 0.00802
+  },
+  {
+   "file": "KOHX20110428_022557.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:25:57Z",
+   "elevation": 2,
+   "core_frac": 0.00669
+  },
+  {
+   "file": "KOHX20110428_023020.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:30:20Z",
+   "elevation": 2,
+   "core_frac": 0.00586
+  },
+  {
+   "file": "KOHX20110428_023443.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:34:43Z",
+   "elevation": 2,
+   "core_frac": 0.00533
+  },
+  {
+   "file": "KOHX20110428_023905.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:39:05Z",
+   "elevation": 2,
+   "core_frac": 0.00496
+  },
+  {
+   "file": "KOHX20110428_024328.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:43:28Z",
+   "elevation": 2,
+   "core_frac": 0.00559
+  },
+  {
+   "file": "KOHX20110428_024751.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:47:51Z",
+   "elevation": 2,
+   "core_frac": 0.00471
+  },
+  {
+   "file": "KOHX20110428_025213.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:52:13Z",
+   "elevation": 2,
+   "core_frac": 0.00415
+  },
+  {
+   "file": "KOHX20110428_025636.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T02:56:36Z",
+   "elevation": 2,
+   "core_frac": 0.0037
+  },
+  {
+   "file": "KOHX20110428_030059.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:00:59Z",
+   "elevation": 2,
+   "core_frac": 0.0036
+  },
+  {
+   "file": "KOHX20110428_030523.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:05:23Z",
+   "elevation": 2,
+   "core_frac": 0.00319
+  },
+  {
+   "file": "KOHX20110428_030946.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:09:46Z",
+   "elevation": 2,
+   "core_frac": 0.00252
+  },
+  {
+   "file": "KOHX20110428_031408.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:14:08Z",
+   "elevation": 2,
+   "core_frac": 0.00217
+  },
+  {
+   "file": "KOHX20110428_031831.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:18:31Z",
+   "elevation": 2,
+   "core_frac": 0.00152
+  },
+  {
+   "file": "KOHX20110428_032254.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:22:54Z",
+   "elevation": 2,
+   "core_frac": 0.00096
+  },
+  {
+   "file": "KOHX20110428_032717.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:27:17Z",
+   "elevation": 2,
+   "core_frac": 0.00074
+  },
+  {
+   "file": "KOHX20110428_033140.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:31:40Z",
+   "elevation": 2,
+   "core_frac": 0.00041
+  },
+  {
+   "file": "KOHX20110428_033603.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:36:03Z",
+   "elevation": 2,
+   "core_frac": 0.00022
+  },
+  {
+   "file": "KOHX20110428_034026.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:40:26Z",
+   "elevation": 2,
+   "core_frac": 4e-05
+  },
+  {
+   "file": "KOHX20110428_034547.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:45:47Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_035011.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:50:11Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_035434.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:54:34Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_035857.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T03:58:57Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_040320.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:03:20Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_040743.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:07:43Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_041206.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:12:06Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_041629.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:16:29Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_042052.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:20:52Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_042515.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:25:15Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_042938.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:29:38Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_043401.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:34:01Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_043824.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:38:24Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_044248.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:42:48Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_044711.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:47:11Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_045134.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:51:34Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_045557.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T04:55:57Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_050020.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:00:20Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_050443.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:04:43Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_050906.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:09:06Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_051329.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:13:29Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_051752.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:17:52Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_052215.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:22:15Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_052639.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:26:39Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_053102.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:31:02Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_053525.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:35:25Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_053949.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:39:49Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_054900.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:49:00Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_055428.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:54:28Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_055956.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T05:59:56Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_060524.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T06:05:24Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_061052.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T06:10:52Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_061620.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T06:16:20Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_062149.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T06:21:49Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_062717.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T06:27:17Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_063246.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T06:32:46Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_063814.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T06:38:14Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_064343.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T06:43:43Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_064912.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T06:49:12Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_065440.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T06:54:40Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_070009.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T07:00:09Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_070538.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T07:05:38Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_071107.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T07:11:07Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_072020.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T07:20:20Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_072932.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T07:29:32Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_073845.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T07:38:45Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_074758.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T07:47:58Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_075711.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T07:57:11Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_080624.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T08:06:24Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_081537.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T08:15:37Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_082450.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T08:24:50Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_083404.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T08:34:04Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_084317.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T08:43:17Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_085231.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T08:52:31Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_090145.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T09:01:45Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_091059.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T09:10:59Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_092013.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T09:20:13Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_092926.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T09:29:26Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_093840.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T09:38:40Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_094754.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T09:47:54Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_095708.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T09:57:08Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_100622.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T10:06:22Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_101536.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T10:15:36Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_102450.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T10:24:50Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_103404.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T10:34:04Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_104318.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T10:43:18Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_105232.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T10:52:32Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_110146.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T11:01:46Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_111100.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T11:11:00Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_112014.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T11:20:14Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_112929.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T11:29:29Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_113843.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T11:38:43Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_114856.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T11:48:56Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_115810.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T11:58:10Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_120725.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T12:07:25Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_121639.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T12:16:39Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_122553.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T12:25:53Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_123508.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T12:35:08Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_124422.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T12:44:22Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_125337.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T12:53:37Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_130826.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T13:08:26Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_131742.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T13:17:42Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_132656.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T13:26:56Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_133611.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T13:36:11Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_134525.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T13:45:25Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_135440.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T13:54:40Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_140354.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T14:03:54Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_141309.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T14:13:09Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_142223.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T14:22:23Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_143137.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T14:31:37Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_144052.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T14:40:52Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_145007.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T14:50:07Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_145920.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T14:59:20Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_150835.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T15:08:35Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_151749.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T15:17:49Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_152703.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T15:27:03Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_153617.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T15:36:17Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_154531.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T15:45:31Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_155446.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T15:54:46Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_160400.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T16:04:00Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_161314.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T16:13:14Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_162228.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T16:22:28Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_163142.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T16:31:42Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_164056.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T16:40:56Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_165010.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T16:50:10Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_165924.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T16:59:24Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_170838.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T17:08:38Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_171752.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T17:17:52Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_172706.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T17:27:06Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_173620.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T17:36:20Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_174533.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T17:45:33Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_175447.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T17:54:47Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_180401.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T18:04:01Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_181315.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T18:13:15Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_182229.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T18:22:29Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_183142.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T18:31:42Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_184056.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T18:40:56Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_185009.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T18:50:09Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_185923.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T18:59:23Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_190837.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T19:08:37Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_191750.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T19:17:50Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_192703.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T19:27:03Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_193617.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T19:36:17Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_194531.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T19:45:31Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_195444.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T19:54:44Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_200358.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T20:03:58Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_201311.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T20:13:11Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_202225.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T20:22:25Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_203138.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T20:31:38Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_204051.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T20:40:51Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_205005.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T20:50:05Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_205535.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T20:55:35Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_210203.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T21:02:03Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_210732.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T21:07:32Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_211302.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T21:13:02Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_211831.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T21:18:31Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_212400.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T21:24:00Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_212929.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T21:29:29Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_213458.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T21:34:58Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_214026.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T21:40:26Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_214555.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T21:45:55Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_215124.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T21:51:24Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_215652.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T21:56:52Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_220221.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T22:02:21Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_221134.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T22:11:34Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_222046.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T22:20:46Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_222959.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T22:29:59Z",
+   "elevation": 2,
+   "core_frac": 0.0
+  },
+  {
+   "file": "KOHX20110428_223527.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T22:35:27Z",
+   "elevation": 2,
+   "core_frac": 4e-05
+  },
+  {
+   "file": "KOHX20110428_224056.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T22:40:56Z",
+   "elevation": 2,
+   "core_frac": 5e-05
+  },
+  {
+   "file": "KOHX20110428_224624.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T22:46:24Z",
+   "elevation": 2,
+   "core_frac": 5e-05
+  },
+  {
+   "file": "KOHX20110428_225153.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T22:51:53Z",
+   "elevation": 2,
+   "core_frac": 0.00014
+  },
+  {
+   "file": "KOHX20110428_225722.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T22:57:22Z",
+   "elevation": 2,
+   "core_frac": 0.00038
+  },
+  {
+   "file": "KOHX20110428_230250.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T23:02:50Z",
+   "elevation": 2,
+   "core_frac": 0.00044
+  },
+  {
+   "file": "KOHX20110428_230818.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T23:08:18Z",
+   "elevation": 2,
+   "core_frac": 0.00042
+  },
+  {
+   "file": "KOHX20110428_231347.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T23:13:47Z",
+   "elevation": 2,
+   "core_frac": 0.00034
+  },
+  {
+   "file": "KOHX20110428_231915.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T23:19:15Z",
+   "elevation": 2,
+   "core_frac": 0.00032
+  },
+  {
+   "file": "KOHX20110428_232444.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T23:24:44Z",
+   "elevation": 2,
+   "core_frac": 0.00036
+  },
+  {
+   "file": "KOHX20110428_233013.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T23:30:13Z",
+   "elevation": 2,
+   "core_frac": 0.00038
+  },
+  {
+   "file": "KOHX20110428_233541.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T23:35:41Z",
+   "elevation": 2,
+   "core_frac": 0.00027
+  },
+  {
+   "file": "KOHX20110428_234109.npz",
+   "radar": "KOHX",
+   "date": "20110428",
+   "utc": "2011-04-28T23:41:09Z",
+   "elevation": 2,
+   "core_frac": 0.00043
+  }
+ ],
+ "val": [
+  {
+   "file": "KDMX20240521_001318.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:13:18Z",
+   "elevation": 2,
+   "core_frac": 0.00102
+  },
+  {
+   "file": "KDMX20240521_001642.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:16:42Z",
+   "elevation": 2,
+   "core_frac": 0.00094
+  },
+  {
+   "file": "KDMX20240521_002013.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:20:13Z",
+   "elevation": 2,
+   "core_frac": 0.00085
+  },
+  {
+   "file": "KDMX20240521_002338.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:23:38Z",
+   "elevation": 2,
+   "core_frac": 0.00073
+  },
+  {
+   "file": "KDMX20240521_002703.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:27:03Z",
+   "elevation": 2,
+   "core_frac": 0.00073
+  },
+  {
+   "file": "KDMX20240521_003033.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:30:33Z",
+   "elevation": 2,
+   "core_frac": 0.00098
+  },
+  {
+   "file": "KDMX20240521_003358.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:33:58Z",
+   "elevation": 2,
+   "core_frac": 0.00101
+  },
+  {
+   "file": "KDMX20240521_003723.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:37:23Z",
+   "elevation": 2,
+   "core_frac": 0.00104
+  },
+  {
+   "file": "KDMX20240521_004052.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:40:52Z",
+   "elevation": 2,
+   "core_frac": 0.00112
+  },
+  {
+   "file": "KDMX20240521_004429.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:44:29Z",
+   "elevation": 2,
+   "core_frac": 0.00098
+  },
+  {
+   "file": "KDMX20240521_004759.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:47:59Z",
+   "elevation": 2,
+   "core_frac": 0.00096
+  },
+  {
+   "file": "KDMX20240521_005129.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:51:29Z",
+   "elevation": 2,
+   "core_frac": 0.00106
+  },
+  {
+   "file": "KDMX20240521_005500.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:55:00Z",
+   "elevation": 2,
+   "core_frac": 0.00142
+  },
+  {
+   "file": "KDMX20240521_005825.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T00:58:25Z",
+   "elevation": 2,
+   "core_frac": 0.00175
+  },
+  {
+   "file": "KDMX20240521_010150.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:01:50Z",
+   "elevation": 2,
+   "core_frac": 0.00203
+  },
+  {
+   "file": "KDMX20240521_010520.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:05:20Z",
+   "elevation": 2,
+   "core_frac": 0.00201
+  },
+  {
+   "file": "KDMX20240521_010849.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:08:49Z",
+   "elevation": 2,
+   "core_frac": 0.00233
+  },
+  {
+   "file": "KDMX20240521_011219.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:12:19Z",
+   "elevation": 2,
+   "core_frac": 0.00257
+  },
+  {
+   "file": "KDMX20240521_011534.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:15:34Z",
+   "elevation": 2,
+   "core_frac": 0.00264
+  },
+  {
+   "file": "KDMX20240521_011859.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:18:59Z",
+   "elevation": 2,
+   "core_frac": 0.00244
+  },
+  {
+   "file": "KDMX20240521_012224.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:22:24Z",
+   "elevation": 2,
+   "core_frac": 0.00225
+  },
+  {
+   "file": "KDMX20240521_012549.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:25:49Z",
+   "elevation": 2,
+   "core_frac": 0.00234
+  },
+  {
+   "file": "KDMX20240521_012914.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:29:14Z",
+   "elevation": 2,
+   "core_frac": 0.00263
+  },
+  {
+   "file": "KDMX20240521_013242.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:32:42Z",
+   "elevation": 2,
+   "core_frac": 0.00291
+  },
+  {
+   "file": "KDMX20240521_013556.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:35:56Z",
+   "elevation": 2,
+   "core_frac": 0.00307
+  },
+  {
+   "file": "KDMX20240521_013924.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:39:24Z",
+   "elevation": 2,
+   "core_frac": 0.00327
+  },
+  {
+   "file": "KDMX20240521_014252.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:42:52Z",
+   "elevation": 2,
+   "core_frac": 0.00366
+  },
+  {
+   "file": "KDMX20240521_014633.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:46:33Z",
+   "elevation": 2,
+   "core_frac": 0.00391
+  },
+  {
+   "file": "KDMX20240521_015002.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:50:02Z",
+   "elevation": 2,
+   "core_frac": 0.00414
+  },
+  {
+   "file": "KDMX20240521_015343.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:53:43Z",
+   "elevation": 2,
+   "core_frac": 0.00452
+  },
+  {
+   "file": "KDMX20240521_015724.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T01:57:24Z",
+   "elevation": 2,
+   "core_frac": 0.00487
+  },
+  {
+   "file": "KDMX20240521_020117.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:01:17Z",
+   "elevation": 2,
+   "core_frac": 0.00519
+  },
+  {
+   "file": "KDMX20240521_020459.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:04:59Z",
+   "elevation": 2,
+   "core_frac": 0.00511
+  },
+  {
+   "file": "KDMX20240521_020907.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:09:07Z",
+   "elevation": 2,
+   "core_frac": 0.0051
+  },
+  {
+   "file": "KDMX20240521_021301.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:13:01Z",
+   "elevation": 2,
+   "core_frac": 0.00505
+  },
+  {
+   "file": "KDMX20240521_021710.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:17:10Z",
+   "elevation": 2,
+   "core_frac": 0.00487
+  },
+  {
+   "file": "KDMX20240521_022118.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:21:18Z",
+   "elevation": 2,
+   "core_frac": 0.00551
+  },
+  {
+   "file": "KDMX20240521_022539.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:25:39Z",
+   "elevation": 2,
+   "core_frac": 0.00594
+  },
+  {
+   "file": "KDMX20240521_023008.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:30:08Z",
+   "elevation": 2,
+   "core_frac": 0.0061
+  },
+  {
+   "file": "KDMX20240521_023430.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:34:30Z",
+   "elevation": 2,
+   "core_frac": 0.00598
+  },
+  {
+   "file": "KDMX20240521_023851.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:38:51Z",
+   "elevation": 2,
+   "core_frac": 0.00568
+  },
+  {
+   "file": "KDMX20240521_024335.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:43:35Z",
+   "elevation": 2,
+   "core_frac": 0.00559
+  },
+  {
+   "file": "KDMX20240521_024812.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:48:12Z",
+   "elevation": 2,
+   "core_frac": 0.00551
+  },
+  {
+   "file": "KDMX20240521_025256.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:52:56Z",
+   "elevation": 2,
+   "core_frac": 0.00596
+  },
+  {
+   "file": "KDMX20240521_025732.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T02:57:32Z",
+   "elevation": 2,
+   "core_frac": 0.00598
+  },
+  {
+   "file": "KDMX20240521_030153.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:01:53Z",
+   "elevation": 2,
+   "core_frac": 0.00645
+  },
+  {
+   "file": "KDMX20240521_030630.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:06:30Z",
+   "elevation": 2,
+   "core_frac": 0.00686
+  },
+  {
+   "file": "KDMX20240521_031115.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:11:15Z",
+   "elevation": 2,
+   "core_frac": 0.0073
+  },
+  {
+   "file": "KDMX20240521_031551.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:15:51Z",
+   "elevation": 2,
+   "core_frac": 0.00767
+  },
+  {
+   "file": "KDMX20240521_032028.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:20:28Z",
+   "elevation": 2,
+   "core_frac": 0.0084
+  },
+  {
+   "file": "KDMX20240521_032504.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:25:04Z",
+   "elevation": 2,
+   "core_frac": 0.00886
+  },
+  {
+   "file": "KDMX20240521_032948.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:29:48Z",
+   "elevation": 2,
+   "core_frac": 0.00968
+  },
+  {
+   "file": "KDMX20240521_033424.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:34:24Z",
+   "elevation": 2,
+   "core_frac": 0.01052
+  },
+  {
+   "file": "KDMX20240521_033900.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:39:00Z",
+   "elevation": 2,
+   "core_frac": 0.0107
+  },
+  {
+   "file": "KDMX20240521_034337.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:43:37Z",
+   "elevation": 2,
+   "core_frac": 0.01161
+  },
+  {
+   "file": "KDMX20240521_034813.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:48:13Z",
+   "elevation": 2,
+   "core_frac": 0.01142
+  },
+  {
+   "file": "KDMX20240521_035249.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:52:49Z",
+   "elevation": 2,
+   "core_frac": 0.01181
+  },
+  {
+   "file": "KDMX20240521_035726.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T03:57:26Z",
+   "elevation": 2,
+   "core_frac": 0.0122
+  },
+  {
+   "file": "KDMX20240521_040203.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:02:03Z",
+   "elevation": 2,
+   "core_frac": 0.01254
+  },
+  {
+   "file": "KDMX20240521_040646.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:06:46Z",
+   "elevation": 2,
+   "core_frac": 0.01332
+  },
+  {
+   "file": "KDMX20240521_041123.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:11:23Z",
+   "elevation": 2,
+   "core_frac": 0.01352
+  },
+  {
+   "file": "KDMX20240521_041606.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:16:06Z",
+   "elevation": 2,
+   "core_frac": 0.01486
+  },
+  {
+   "file": "KDMX20240521_042032.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:20:32Z",
+   "elevation": 2,
+   "core_frac": 0.01377
+  },
+  {
+   "file": "KDMX20240521_042516.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:25:16Z",
+   "elevation": 2,
+   "core_frac": 0.01517
+  },
+  {
+   "file": "KDMX20240521_042954.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:29:54Z",
+   "elevation": 2,
+   "core_frac": 0.0164
+  },
+  {
+   "file": "KDMX20240521_043425.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:34:25Z",
+   "elevation": 2,
+   "core_frac": 0.01695
+  },
+  {
+   "file": "KDMX20240521_043857.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:38:57Z",
+   "elevation": 2,
+   "core_frac": 0.01692
+  },
+  {
+   "file": "KDMX20240521_044352.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:43:52Z",
+   "elevation": 2,
+   "core_frac": 0.01725
+  },
+  {
+   "file": "KDMX20240521_044848.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:48:48Z",
+   "elevation": 2,
+   "core_frac": 0.01638
+  },
+  {
+   "file": "KDMX20240521_045345.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:53:45Z",
+   "elevation": 2,
+   "core_frac": 0.01515
+  },
+  {
+   "file": "KDMX20240521_045841.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T04:58:41Z",
+   "elevation": 2,
+   "core_frac": 0.01501
+  },
+  {
+   "file": "KDMX20240521_050337.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T05:03:37Z",
+   "elevation": 2,
+   "core_frac": 0.01491
+  },
+  {
+   "file": "KDMX20240521_050832.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T05:08:32Z",
+   "elevation": 2,
+   "core_frac": 0.0151
+  },
+  {
+   "file": "KDMX20240521_051328.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T05:13:28Z",
+   "elevation": 2,
+   "core_frac": 0.01478
+  },
+  {
+   "file": "KDMX20240521_051824.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T05:18:24Z",
+   "elevation": 2,
+   "core_frac": 0.01509
+  },
+  {
+   "file": "KDMX20240521_052320.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T05:23:20Z",
+   "elevation": 2,
+   "core_frac": 0.01681
+  },
+  {
+   "file": "KDMX20240521_052803.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T05:28:03Z",
+   "elevation": 2,
+   "core_frac": 0.01629
+  },
+  {
+   "file": "KDMX20240521_053245.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T05:32:45Z",
+   "elevation": 2,
+   "core_frac": 0.01708
+  },
+  {
+   "file": "KDMX20240521_053729.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T05:37:29Z",
+   "elevation": 2,
+   "core_frac": 0.01873
+  },
+  {
+   "file": "KDMX20240521_054200.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T05:42:00Z",
+   "elevation": 2,
+   "core_frac": 0.0191
+  },
+  {
+   "file": "KDMX20240521_054643.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T05:46:43Z",
+   "elevation": 2,
+   "core_frac": 0.02095
+  },
+  {
+   "file": "KDMX20240521_055120.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T05:51:20Z",
+   "elevation": 2,
+   "core_frac": 0.02101
+  },
+  {
+   "file": "KDMX20240521_055604.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T05:56:04Z",
+   "elevation": 2,
+   "core_frac": 0.02232
+  },
+  {
+   "file": "KDMX20240521_060130.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T06:01:30Z",
+   "elevation": 2,
+   "core_frac": 0.0223
+  },
+  {
+   "file": "KDMX20240521_060657.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T06:06:57Z",
+   "elevation": 2,
+   "core_frac": 0.02241
+  },
+  {
+   "file": "KDMX20240521_061215.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T06:12:15Z",
+   "elevation": 2,
+   "core_frac": 0.0247
+  },
+  {
+   "file": "KDMX20240521_061743.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T06:17:43Z",
+   "elevation": 2,
+   "core_frac": 0.02623
+  },
+  {
+   "file": "KDMX20240521_062309.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T06:23:09Z",
+   "elevation": 2,
+   "core_frac": 0.02723
+  },
+  {
+   "file": "KDMX20240521_062820.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T06:28:20Z",
+   "elevation": 2,
+   "core_frac": 0.02529
+  },
+  {
+   "file": "KDMX20240521_063347.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T06:33:47Z",
+   "elevation": 2,
+   "core_frac": 0.02524
+  },
+  {
+   "file": "KDMX20240521_063914.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T06:39:14Z",
+   "elevation": 2,
+   "core_frac": 0.02432
+  },
+  {
+   "file": "KDMX20240521_064442.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T06:44:42Z",
+   "elevation": 2,
+   "core_frac": 0.02433
+  },
+  {
+   "file": "KDMX20240521_065008.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T06:50:08Z",
+   "elevation": 2,
+   "core_frac": 0.02591
+  },
+  {
+   "file": "KDMX20240521_065535.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T06:55:35Z",
+   "elevation": 2,
+   "core_frac": 0.02707
+  },
+  {
+   "file": "KDMX20240521_070054.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T07:00:54Z",
+   "elevation": 2,
+   "core_frac": 0.02962
+  },
+  {
+   "file": "KDMX20240521_070621.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T07:06:21Z",
+   "elevation": 2,
+   "core_frac": 0.03016
+  },
+  {
+   "file": "KDMX20240521_071254.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T07:12:54Z",
+   "elevation": 2,
+   "core_frac": 0.03203
+  },
+  {
+   "file": "KDMX20240521_071812.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T07:18:12Z",
+   "elevation": 2,
+   "core_frac": 0.03108
+  },
+  {
+   "file": "KDMX20240521_072331.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T07:23:31Z",
+   "elevation": 2,
+   "core_frac": 0.03123
+  },
+  {
+   "file": "KDMX20240521_072835.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T07:28:35Z",
+   "elevation": 2,
+   "core_frac": 0.03039
+  },
+  {
+   "file": "KDMX20240521_073340.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T07:33:40Z",
+   "elevation": 2,
+   "core_frac": 0.03119
+  },
+  {
+   "file": "KDMX20240521_073850.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T07:38:50Z",
+   "elevation": 2,
+   "core_frac": 0.02954
+  },
+  {
+   "file": "KDMX20240521_074417.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T07:44:17Z",
+   "elevation": 2,
+   "core_frac": 0.02859
+  },
+  {
+   "file": "KDMX20240521_074945.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T07:49:45Z",
+   "elevation": 2,
+   "core_frac": 0.02792
+  },
+  {
+   "file": "KDMX20240521_075535.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T07:55:35Z",
+   "elevation": 2,
+   "core_frac": 0.02685
+  },
+  {
+   "file": "KDMX20240521_080146.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T08:01:46Z",
+   "elevation": 2,
+   "core_frac": 0.02312
+  },
+  {
+   "file": "KDMX20240521_080745.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T08:07:45Z",
+   "elevation": 2,
+   "core_frac": 0.02201
+  },
+  {
+   "file": "KDMX20240521_081345.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T08:13:45Z",
+   "elevation": 2,
+   "core_frac": 0.0242
+  },
+  {
+   "file": "KDMX20240521_081956.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T08:19:56Z",
+   "elevation": 2,
+   "core_frac": 0.02515
+  },
+  {
+   "file": "KDMX20240521_082607.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T08:26:07Z",
+   "elevation": 2,
+   "core_frac": 0.02341
+  },
+  {
+   "file": "KDMX20240521_083148.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T08:31:48Z",
+   "elevation": 2,
+   "core_frac": 0.02614
+  },
+  {
+   "file": "KDMX20240521_083731.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T08:37:31Z",
+   "elevation": 2,
+   "core_frac": 0.02578
+  },
+  {
+   "file": "KDMX20240521_084313.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T08:43:13Z",
+   "elevation": 2,
+   "core_frac": 0.02595
+  },
+  {
+   "file": "KDMX20240521_084847.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T08:48:47Z",
+   "elevation": 2,
+   "core_frac": 0.02513
+  },
+  {
+   "file": "KDMX20240521_085436.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T08:54:36Z",
+   "elevation": 2,
+   "core_frac": 0.02261
+  },
+  {
+   "file": "KDMX20240521_090026.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T09:00:26Z",
+   "elevation": 2,
+   "core_frac": 0.0174
+  },
+  {
+   "file": "KDMX20240521_090626.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T09:06:26Z",
+   "elevation": 2,
+   "core_frac": 0.01749
+  },
+  {
+   "file": "KDMX20240521_091226.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T09:12:26Z",
+   "elevation": 2,
+   "core_frac": 0.01808
+  },
+  {
+   "file": "KDMX20240521_091825.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T09:18:25Z",
+   "elevation": 2,
+   "core_frac": 0.0163
+  },
+  {
+   "file": "KDMX20240521_092406.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T09:24:06Z",
+   "elevation": 2,
+   "core_frac": 0.02175
+  },
+  {
+   "file": "KDMX20240521_093005.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T09:30:05Z",
+   "elevation": 2,
+   "core_frac": 0.0239
+  },
+  {
+   "file": "KDMX20240521_093556.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T09:35:56Z",
+   "elevation": 2,
+   "core_frac": 0.02271
+  },
+  {
+   "file": "KDMX20240521_094207.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T09:42:07Z",
+   "elevation": 2,
+   "core_frac": 0.02488
+  },
+  {
+   "file": "KDMX20240521_094818.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T09:48:18Z",
+   "elevation": 2,
+   "core_frac": 0.02556
+  },
+  {
+   "file": "KDMX20240521_095416.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T09:54:16Z",
+   "elevation": 2,
+   "core_frac": 0.02302
+  },
+  {
+   "file": "KDMX20240521_100017.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T10:00:17Z",
+   "elevation": 2,
+   "core_frac": 0.01984
+  },
+  {
+   "file": "KDMX20240521_100616.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T10:06:16Z",
+   "elevation": 2,
+   "core_frac": 0.02249
+  },
+  {
+   "file": "KDMX20240521_101215.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T10:12:15Z",
+   "elevation": 2,
+   "core_frac": 0.02459
+  },
+  {
+   "file": "KDMX20240521_101815.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T10:18:15Z",
+   "elevation": 2,
+   "core_frac": 0.02162
+  },
+  {
+   "file": "KDMX20240521_102415.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T10:24:15Z",
+   "elevation": 2,
+   "core_frac": 0.02019
+  },
+  {
+   "file": "KDMX20240521_103005.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T10:30:05Z",
+   "elevation": 2,
+   "core_frac": 0.02161
+  },
+  {
+   "file": "KDMX20240521_103605.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T10:36:05Z",
+   "elevation": 2,
+   "core_frac": 0.02213
+  },
+  {
+   "file": "KDMX20240521_104203.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T10:42:03Z",
+   "elevation": 2,
+   "core_frac": 0.02422
+  },
+  {
+   "file": "KDMX20240521_104738.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T10:47:38Z",
+   "elevation": 2,
+   "core_frac": 0.02439
+  },
+  {
+   "file": "KDMX20240521_105408.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T10:54:08Z",
+   "elevation": 2,
+   "core_frac": 0.02714
+  },
+  {
+   "file": "KDMX20240521_110038.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T11:00:38Z",
+   "elevation": 2,
+   "core_frac": 0.02821
+  },
+  {
+   "file": "KDMX20240521_110708.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T11:07:08Z",
+   "elevation": 2,
+   "core_frac": 0.03252
+  },
+  {
+   "file": "KDMX20240521_111338.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T11:13:38Z",
+   "elevation": 2,
+   "core_frac": 0.03597
+  },
+  {
+   "file": "KDMX20240521_111949.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T11:19:49Z",
+   "elevation": 2,
+   "core_frac": 0.03499
+  },
+  {
+   "file": "KDMX20240521_112619.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T11:26:19Z",
+   "elevation": 2,
+   "core_frac": 0.03465
+  },
+  {
+   "file": "KDMX20240521_113239.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T11:32:39Z",
+   "elevation": 2,
+   "core_frac": 0.03547
+  },
+  {
+   "file": "KDMX20240521_113850.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T11:38:50Z",
+   "elevation": 2,
+   "core_frac": 0.03468
+  },
+  {
+   "file": "KDMX20240521_114510.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T11:45:10Z",
+   "elevation": 2,
+   "core_frac": 0.03727
+  },
+  {
+   "file": "KDMX20240521_115121.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T11:51:21Z",
+   "elevation": 2,
+   "core_frac": 0.03501
+  },
+  {
+   "file": "KDMX20240521_115801.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T11:58:01Z",
+   "elevation": 2,
+   "core_frac": 0.03642
+  },
+  {
+   "file": "KDMX20240521_120431.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T12:04:31Z",
+   "elevation": 2,
+   "core_frac": 0.03155
+  },
+  {
+   "file": "KDMX20240521_121126.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T12:11:26Z",
+   "elevation": 2,
+   "core_frac": 0.02811
+  },
+  {
+   "file": "KDMX20240521_121821.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T12:18:21Z",
+   "elevation": 2,
+   "core_frac": 0.02719
+  },
+  {
+   "file": "KDMX20240521_122501.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T12:25:01Z",
+   "elevation": 2,
+   "core_frac": 0.02468
+  },
+  {
+   "file": "KDMX20240521_123155.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T12:31:55Z",
+   "elevation": 2,
+   "core_frac": 0.02494
+  },
+  {
+   "file": "KDMX20240521_123850.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T12:38:50Z",
+   "elevation": 2,
+   "core_frac": 0.02416
+  },
+  {
+   "file": "KDMX20240521_124545.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T12:45:45Z",
+   "elevation": 2,
+   "core_frac": 0.02249
+  },
+  {
+   "file": "KDMX20240521_125239.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T12:52:39Z",
+   "elevation": 2,
+   "core_frac": 0.02443
+  },
+  {
+   "file": "KDMX20240521_125851.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T12:58:51Z",
+   "elevation": 2,
+   "core_frac": 0.02311
+  },
+  {
+   "file": "KDMX20240521_130532.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T13:05:32Z",
+   "elevation": 2,
+   "core_frac": 0.02298
+  },
+  {
+   "file": "KDMX20240521_131213.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T13:12:13Z",
+   "elevation": 2,
+   "core_frac": 0.02425
+  },
+  {
+   "file": "KDMX20240521_131907.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T13:19:07Z",
+   "elevation": 2,
+   "core_frac": 0.02364
+  },
+  {
+   "file": "KDMX20240521_132602.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T13:26:02Z",
+   "elevation": 2,
+   "core_frac": 0.02165
+  },
+  {
+   "file": "KDMX20240521_133257.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T13:32:57Z",
+   "elevation": 2,
+   "core_frac": 0.02162
+  },
+  {
+   "file": "KDMX20240521_133927.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T13:39:27Z",
+   "elevation": 2,
+   "core_frac": 0.02208
+  },
+  {
+   "file": "KDMX20240521_134556.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T13:45:56Z",
+   "elevation": 2,
+   "core_frac": 0.01883
+  },
+  {
+   "file": "KDMX20240521_135237.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T13:52:37Z",
+   "elevation": 2,
+   "core_frac": 0.01959
+  },
+  {
+   "file": "KDMX20240521_135848.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T13:58:48Z",
+   "elevation": 2,
+   "core_frac": 0.01667
+  },
+  {
+   "file": "KDMX20240521_140519.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T14:05:19Z",
+   "elevation": 2,
+   "core_frac": 0.01542
+  },
+  {
+   "file": "KDMX20240521_141213.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T14:12:13Z",
+   "elevation": 2,
+   "core_frac": 0.01362
+  },
+  {
+   "file": "KDMX20240521_141843.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T14:18:43Z",
+   "elevation": 2,
+   "core_frac": 0.01054
+  },
+  {
+   "file": "KDMX20240521_142454.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T14:24:54Z",
+   "elevation": 2,
+   "core_frac": 0.01241
+  },
+  {
+   "file": "KDMX20240521_143114.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T14:31:14Z",
+   "elevation": 2,
+   "core_frac": 0.01314
+  },
+  {
+   "file": "KDMX20240521_143744.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T14:37:44Z",
+   "elevation": 2,
+   "core_frac": 0.01223
+  },
+  {
+   "file": "KDMX20240521_144439.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T14:44:39Z",
+   "elevation": 2,
+   "core_frac": 0.01259
+  },
+  {
+   "file": "KDMX20240521_145050.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T14:50:50Z",
+   "elevation": 2,
+   "core_frac": 0.01343
+  },
+  {
+   "file": "KDMX20240521_145701.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T14:57:01Z",
+   "elevation": 2,
+   "core_frac": 0.01405
+  },
+  {
+   "file": "KDMX20240521_150311.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T15:03:11Z",
+   "elevation": 2,
+   "core_frac": 0.01417
+  },
+  {
+   "file": "KDMX20240521_150932.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T15:09:32Z",
+   "elevation": 2,
+   "core_frac": 0.01563
+  },
+  {
+   "file": "KDMX20240521_151655.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T15:16:55Z",
+   "elevation": 2,
+   "core_frac": 0.01482
+  },
+  {
+   "file": "KDMX20240521_152305.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T15:23:05Z",
+   "elevation": 2,
+   "core_frac": 0.01304
+  },
+  {
+   "file": "KDMX20240521_152902.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T15:29:02Z",
+   "elevation": 2,
+   "core_frac": 0.01078
+  },
+  {
+   "file": "KDMX20240521_153542.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T15:35:42Z",
+   "elevation": 2,
+   "core_frac": 0.00881
+  },
+  {
+   "file": "KDMX20240521_154209.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T15:42:09Z",
+   "elevation": 2,
+   "core_frac": 0.00803
+  },
+  {
+   "file": "KDMX20240521_154806.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T15:48:06Z",
+   "elevation": 2,
+   "core_frac": 0.00718
+  },
+  {
+   "file": "KDMX20240521_155432.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T15:54:32Z",
+   "elevation": 2,
+   "core_frac": 0.00699
+  },
+  {
+   "file": "KDMX20240521_160049.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T16:00:49Z",
+   "elevation": 2,
+   "core_frac": 0.00549
+  },
+  {
+   "file": "KDMX20240521_160656.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T16:06:56Z",
+   "elevation": 2,
+   "core_frac": 0.00434
+  },
+  {
+   "file": "KDMX20240521_161313.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T16:13:13Z",
+   "elevation": 2,
+   "core_frac": 0.00313
+  },
+  {
+   "file": "KDMX20240521_161939.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T16:19:39Z",
+   "elevation": 2,
+   "core_frac": 0.00237
+  },
+  {
+   "file": "KDMX20240521_162553.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T16:25:53Z",
+   "elevation": 2,
+   "core_frac": 0.00206
+  },
+  {
+   "file": "KDMX20240521_163146.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T16:31:46Z",
+   "elevation": 2,
+   "core_frac": 0.00194
+  },
+  {
+   "file": "KDMX20240521_163758.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T16:37:58Z",
+   "elevation": 2,
+   "core_frac": 0.00161
+  },
+  {
+   "file": "KDMX20240521_164358.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T16:43:58Z",
+   "elevation": 2,
+   "core_frac": 0.00137
+  },
+  {
+   "file": "KDMX20240521_164957.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T16:49:57Z",
+   "elevation": 2,
+   "core_frac": 0.00125
+  },
+  {
+   "file": "KDMX20240521_165537.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T16:55:37Z",
+   "elevation": 2,
+   "core_frac": 0.00133
+  },
+  {
+   "file": "KDMX20240521_170137.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T17:01:37Z",
+   "elevation": 2,
+   "core_frac": 0.00134
+  },
+  {
+   "file": "KDMX20240521_170737.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T17:07:37Z",
+   "elevation": 2,
+   "core_frac": 0.00117
+  },
+  {
+   "file": "KDMX20240521_171337.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T17:13:37Z",
+   "elevation": 2,
+   "core_frac": 0.00131
+  },
+  {
+   "file": "KDMX20240521_171911.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T17:19:11Z",
+   "elevation": 2,
+   "core_frac": 0.00124
+  },
+  {
+   "file": "KDMX20240521_172457.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T17:24:57Z",
+   "elevation": 2,
+   "core_frac": 0.00127
+  },
+  {
+   "file": "KDMX20240521_173044.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T17:30:44Z",
+   "elevation": 2,
+   "core_frac": 0.00141
+  },
+  {
+   "file": "KDMX20240521_173631.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T17:36:31Z",
+   "elevation": 2,
+   "core_frac": 0.0016
+  },
+  {
+   "file": "KDMX20240521_174218.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T17:42:18Z",
+   "elevation": 2,
+   "core_frac": 0.00198
+  },
+  {
+   "file": "KDMX20240521_174722.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T17:47:22Z",
+   "elevation": 2,
+   "core_frac": 0.00256
+  },
+  {
+   "file": "KDMX20240521_175234.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T17:52:34Z",
+   "elevation": 2,
+   "core_frac": 0.00315
+  },
+  {
+   "file": "KDMX20240521_175821.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T17:58:21Z",
+   "elevation": 2,
+   "core_frac": 0.00342
+  },
+  {
+   "file": "KDMX20240521_180354.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T18:03:54Z",
+   "elevation": 2,
+   "core_frac": 0.00384
+  },
+  {
+   "file": "KDMX20240521_180907.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T18:09:07Z",
+   "elevation": 2,
+   "core_frac": 0.00488
+  },
+  {
+   "file": "KDMX20240521_181441.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T18:14:41Z",
+   "elevation": 2,
+   "core_frac": 0.00487
+  },
+  {
+   "file": "KDMX20240521_182004.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T18:20:04Z",
+   "elevation": 2,
+   "core_frac": 0.0053
+  },
+  {
+   "file": "KDMX20240521_182633.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T18:26:33Z",
+   "elevation": 2,
+   "core_frac": 0.0067
+  },
+  {
+   "file": "KDMX20240521_183146.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T18:31:46Z",
+   "elevation": 2,
+   "core_frac": 0.00769
+  },
+  {
+   "file": "KDMX20240521_183659.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T18:36:59Z",
+   "elevation": 2,
+   "core_frac": 0.00838
+  },
+  {
+   "file": "KDMX20240521_184222.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T18:42:22Z",
+   "elevation": 2,
+   "core_frac": 0.00913
+  },
+  {
+   "file": "KDMX20240521_184736.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T18:47:36Z",
+   "elevation": 2,
+   "core_frac": 0.00945
+  },
+  {
+   "file": "KDMX20240521_185240.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T18:52:40Z",
+   "elevation": 2,
+   "core_frac": 0.0095
+  },
+  {
+   "file": "KDMX20240521_185756.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T18:57:56Z",
+   "elevation": 2,
+   "core_frac": 0.01017
+  },
+  {
+   "file": "KDMX20240521_190313.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T19:03:13Z",
+   "elevation": 2,
+   "core_frac": 0.01041
+  },
+  {
+   "file": "KDMX20240521_190830.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T19:08:30Z",
+   "elevation": 2,
+   "core_frac": 0.01189
+  },
+  {
+   "file": "KDMX20240521_191346.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T19:13:46Z",
+   "elevation": 2,
+   "core_frac": 0.01278
+  },
+  {
+   "file": "KDMX20240521_191903.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T19:19:03Z",
+   "elevation": 2,
+   "core_frac": 0.01431
+  },
+  {
+   "file": "KDMX20240521_192420.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T19:24:20Z",
+   "elevation": 2,
+   "core_frac": 0.01541
+  },
+  {
+   "file": "KDMX20240521_192950.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T19:29:50Z",
+   "elevation": 2,
+   "core_frac": 0.01574
+  },
+  {
+   "file": "KDMX20240521_193616.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T19:36:16Z",
+   "elevation": 2,
+   "core_frac": 0.01553
+  },
+  {
+   "file": "KDMX20240521_194255.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T19:42:55Z",
+   "elevation": 2,
+   "core_frac": 0.01685
+  },
+  {
+   "file": "KDMX20240521_194948.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T19:49:48Z",
+   "elevation": 2,
+   "core_frac": 0.01863
+  },
+  {
+   "file": "KDMX20240521_195643.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T19:56:43Z",
+   "elevation": 2,
+   "core_frac": 0.0189
+  },
+  {
+   "file": "KDMX20240521_200338.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T20:03:38Z",
+   "elevation": 2,
+   "core_frac": 0.01839
+  },
+  {
+   "file": "KDMX20240521_201032.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T20:10:32Z",
+   "elevation": 2,
+   "core_frac": 0.01931
+  },
+  {
+   "file": "KDMX20240521_201727.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T20:17:27Z",
+   "elevation": 2,
+   "core_frac": 0.02161
+  },
+  {
+   "file": "KDMX20240521_202422.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T20:24:22Z",
+   "elevation": 2,
+   "core_frac": 0.02234
+  },
+  {
+   "file": "KDMX20240521_203103.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T20:31:03Z",
+   "elevation": 2,
+   "core_frac": 0.02252
+  },
+  {
+   "file": "KDMX20240521_203757.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T20:37:57Z",
+   "elevation": 2,
+   "core_frac": 0.02497
+  },
+  {
+   "file": "KDMX20240521_204438.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T20:44:38Z",
+   "elevation": 2,
+   "core_frac": 0.02644
+  },
+  {
+   "file": "KDMX20240521_205133.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T20:51:33Z",
+   "elevation": 2,
+   "core_frac": 0.02545
+  },
+  {
+   "file": "KDMX20240521_205827.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T20:58:27Z",
+   "elevation": 2,
+   "core_frac": 0.02556
+  },
+  {
+   "file": "KDMX20240521_210508.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T21:05:08Z",
+   "elevation": 2,
+   "core_frac": 0.02375
+  },
+  {
+   "file": "KDMX20240521_211201.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T21:12:01Z",
+   "elevation": 2,
+   "core_frac": 0.02267
+  },
+  {
+   "file": "KDMX20240521_211854.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T21:18:54Z",
+   "elevation": 2,
+   "core_frac": 0.02217
+  },
+  {
+   "file": "KDMX20240521_212546.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T21:25:46Z",
+   "elevation": 2,
+   "core_frac": 0.02059
+  },
+  {
+   "file": "KDMX20240521_213224.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T21:32:24Z",
+   "elevation": 2,
+   "core_frac": 0.01862
+  },
+  {
+   "file": "KDMX20240521_213851.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T21:38:51Z",
+   "elevation": 2,
+   "core_frac": 0.01938
+  },
+  {
+   "file": "KDMX20240521_214544.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T21:45:44Z",
+   "elevation": 2,
+   "core_frac": 0.01937
+  },
+  {
+   "file": "KDMX20240521_215236.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T21:52:36Z",
+   "elevation": 2,
+   "core_frac": 0.02068
+  },
+  {
+   "file": "KDMX20240521_215929.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T21:59:29Z",
+   "elevation": 2,
+   "core_frac": 0.02093
+  },
+  {
+   "file": "KDMX20240521_220622.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T22:06:22Z",
+   "elevation": 2,
+   "core_frac": 0.02013
+  },
+  {
+   "file": "KDMX20240521_221314.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T22:13:14Z",
+   "elevation": 2,
+   "core_frac": 0.02132
+  },
+  {
+   "file": "KDMX20240521_222007.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T22:20:07Z",
+   "elevation": 2,
+   "core_frac": 0.02364
+  },
+  {
+   "file": "KDMX20240521_222659.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T22:26:59Z",
+   "elevation": 2,
+   "core_frac": 0.02224
+  },
+  {
+   "file": "KDMX20240521_223352.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T22:33:52Z",
+   "elevation": 2,
+   "core_frac": 0.02392
+  },
+  {
+   "file": "KDMX20240521_224010.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T22:40:10Z",
+   "elevation": 2,
+   "core_frac": 0.02528
+  },
+  {
+   "file": "KDMX20240521_224629.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T22:46:29Z",
+   "elevation": 2,
+   "core_frac": 0.02362
+  },
+  {
+   "file": "KDMX20240521_225323.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T22:53:23Z",
+   "elevation": 2,
+   "core_frac": 0.02439
+  },
+  {
+   "file": "KDMX20240521_230016.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T23:00:16Z",
+   "elevation": 2,
+   "core_frac": 0.02404
+  },
+  {
+   "file": "KDMX20240521_230723.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T23:07:23Z",
+   "elevation": 2,
+   "core_frac": 0.02216
+  },
+  {
+   "file": "KDMX20240521_231431.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T23:14:31Z",
+   "elevation": 2,
+   "core_frac": 0.01693
+  },
+  {
+   "file": "KDMX20240521_232138.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T23:21:38Z",
+   "elevation": 2,
+   "core_frac": 0.01381
+  },
+  {
+   "file": "KDMX20240521_232846.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T23:28:46Z",
+   "elevation": 2,
+   "core_frac": 0.01252
+  },
+  {
+   "file": "KDMX20240521_233553.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T23:35:53Z",
+   "elevation": 2,
+   "core_frac": 0.01204
+  },
+  {
+   "file": "KDMX20240521_234300.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T23:43:00Z",
+   "elevation": 2,
+   "core_frac": 0.01027
+  },
+  {
+   "file": "KDMX20240521_235008.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T23:50:08Z",
+   "elevation": 2,
+   "core_frac": 0.0089
+  },
+  {
+   "file": "KDMX20240521_235702.npz",
+   "radar": "KDMX",
+   "date": "20240521",
+   "utc": "2024-05-21T23:57:02Z",
+   "elevation": 2,
+   "core_frac": 0.00749
+  }
+ ]
+}

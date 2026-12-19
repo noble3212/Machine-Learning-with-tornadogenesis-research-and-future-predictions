@@ -1,0 +1,75 @@
+{
+ "device": "dml0",
+ "batch": 8,
+ "n_vol": 258,
+ "total_s": 5.8,
+ "throughput_vol_per_s": 44.65,
+ "batch_ms": {
+  "mean": 12.6,
+  "p50": 10.3,
+  "p95": 14.9,
+  "max": 75.9
+ },
+ "per_vol_ms": {
+  "mean": 1.6,
+  "p95": 1.9
+ },
+ "gpu_mem_mb": {
+  "luid_0x00000000_0x000163f2_phys_0": {
+   "baseline": 10319.0,
+   "peak": 10337.0,
+   "delta": 18.0
+  },
+  "luid_0x00000000_0x00018c2a_phys_0": {
+   "baseline": 621.0,
+   "peak": 621.0,
+   "delta": 0.0
+  }
+ },
+ "detections": {
+  "cores_total": 8301,
+  "volumes_with_core": 258,
+  "cores_per_vol_mean": 32.17,
+  "cores_per_vol_max": 96
+ },
+ "tracking": {
+  "n_tracks": 2662,
+  "n_fragmentations": 2623,
+  "track_length_hist": {
+   "51": 1,
+   "43": 2,
+   "27": 3,
+   "25": 3,
+   "24": 1,
+   "23": 4,
+   "22": 2,
+   "21": 1,
+   "20": 2,
+   "19": 2,
+   "18": 4,
+   "17": 5,
+   "16": 6,
+   "15": 12,
+   "14": 5,
+   "13": 9,
+   "12": 14,
+   "11": 17,
+   "10": 25,
+   "9": 35,
+   "8": 61,
+   "7": 65,
+   "6": 96,
+   "5": 151,
+   "4": 211,
+   "3": 327,
+   "2": 507,
+   "1": 1091
+  },
+  "longest_track_scans": 51,
+  "mean_link_displacement_km": 6.656,
+  "max_link_displacement_km": 14.994,
+  "median_track_duration_min": 6.2,
+  "tracks_ge_5_scans": 526,
+  "tracks_ge_10_scans": 118
+ }
+}

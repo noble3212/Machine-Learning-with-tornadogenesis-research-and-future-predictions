@@ -1,0 +1,16 @@
+[KTLX20130520] pre/post medians: {"rot": {"n_tracks": 8, "median_pre": 25.625, "median_post": 42.75}, "ref": {"n_tracks": 8, "median_pre": 58.25, "median_post": 56.875}, "area": {"n_tracks": 8, "median_pre": 80.0, "median_post": 87.0}}
+[KDMX20240521] pre/post medians: {"rot": {"n_tracks": 41, "median_pre": 24.25, "median_post": 47.25}, "ref": {"n_tracks": 41, "median_pre": 55.5, "median_post": 55.0}, "area": {"n_tracks": 41, "median_pre": 12.0, "median_post": 11.0}}
+[KDMX20230331] pre/post medians: {"rot": {"n_tracks": 32, "median_pre": 36.125, "median_post": 34.0}, "ref": {"n_tracks": 32, "median_pre": 57.25, "median_post": 57.5}, "area": {"n_tracks": 32, "median_pre": 18.25, "median_post": 12.5}}
+[KTLX20130520] early-feature univariate: {"area_slope": 0.695, "ref_slope": 0.625, "rot_slope": 0.58, "rot_max_jump": 0.569, "n_early": 0.471, "early_span_min": 0.51}
+[KDMX20240521] early-feature univariate: {"rot_max_jump": 0.659, "rot_slope": 0.605, "ref_slope": 0.402, "early_span_min": 0.551, "n_early": 0.542, "area_slope": 0.52}
+[KDMX20230331] early-feature univariate: {"early_span_min": 0.654, "area_slope": 0.381, "n_early": 0.597, "rot_max_jump": 0.573, "rot_slope": 0.443, "ref_slope": 0.482}
+[train_KDMX20240521+KDMX20230331_test_KTLX20130520_feat11] AUC 0.591  CSI 0.116  FAR 0.867  ECE 0.2789
+[train_KDMX20240521+KDMX20230331_test_KTLX20130520_early] AUC 0.576  CSI 0.038  FAR 0.955  ECE 0.2764
+[train_KDMX20240521+KDMX20230331_test_KTLX20130520_feat11+early] AUC 0.553  CSI 0.102  FAR 0.891  ECE 0.3127
+[train_KTLX20130520+KDMX20230331_test_KDMX20240521_feat11] AUC 0.344  CSI 0.101  FAR 0.884  ECE 0.553
+[train_KTLX20130520+KDMX20230331_test_KDMX20240521_early] AUC 0.482  CSI 0.104  FAR 0.869  ECE 0.3374
+[train_KTLX20130520+KDMX20230331_test_KDMX20240521_feat11+early] AUC 0.293  CSI 0.061  FAR 0.921  ECE 0.4657
+[train_KTLX20130520+KDMX20240521_test_KDMX20230331_feat11] AUC 0.523  CSI 0.377  FAR 0.275  ECE 0.2425
+[train_KTLX20130520+KDMX20240521_test_KDMX20230331_early] AUC 0.655  CSI 0.433  FAR 0.316  ECE 0.2178
+[train_KTLX20130520+KDMX20240521_test_KDMX20230331_feat11+early] AUC 0.637  CSI 0.433  FAR 0.316  ECE 0.1769
+wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\..\store\ml\phase2\precursor_results.json

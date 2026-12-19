@@ -1,0 +1,18 @@
+C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\phase2_dataset.py:458: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "built_utc": datetime.utcnow().isoformat() + "Z",
+[KTLX20130520] [mc] loading volumes
+[KTLX20130520] 323 volumes, radar (35.3331, -97.2775)
+    segmented 323 volumes in 5.8s
+[KTLX20130520] tracking
+[KTLX20130520] tracks=361 tornadic=38 non=278 ambiguous=45  reports=2
+[KDMX20240521] [mc] loading volumes
+[KDMX20240521] 261 volumes, radar (41.7312, -93.7229)
+    segmented 261 volumes in 5.1s
+[KDMX20240521] tracking
+[KDMX20240521] tracks=984 tornadic=81 non=431 ambiguous=472  reports=13
+[KDMX20230331] [mc] loading volumes
+[KDMX20230331] 60 volumes, radar (41.7312, -93.7229)
+    segmented 60 volumes in 1.2s
+[KDMX20230331] tracking
+[KDMX20230331] tracks=190 tornadic=93 non=46 ambiguous=51  reports=21
+wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\phase2\summary_mc.json

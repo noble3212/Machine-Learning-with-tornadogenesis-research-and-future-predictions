@@ -1,0 +1,216 @@
+=== fold A: train ['KTLX20130520', 'KDMX20230331'] -> test KDMX20240521 ===
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+REF stats (train-only): mean=13.88 std=13.07 n=1451278
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+  KTLX20130520: 323 vols -> 322 pairs
+  KDMX20230331: 60 vols -> 59 pairs
+    preloaded 100/261
+    preloaded 200/261
+  test KDMX20240521: 261 vols -> 260 pairs
+params=381,505 loss=mse seed=0
+  epoch 1: loss=0.52668 val_rmse=7.264 val_r=0.8334 val_dice=0.3829 (35.7s)
+  epoch 2: loss=0.27244 val_rmse=6.432 val_r=0.882 val_dice=0.4934 (69.7s)
+  epoch 3: loss=0.22444 val_rmse=5.858 val_r=0.8837 val_dice=0.5007 (100.0s)
+  epoch 4: loss=0.2372 val_rmse=5.817 val_r=0.8892 val_dice=0.5219 (129.7s)
+  epoch 5: loss=0.19563 val_rmse=5.72 val_r=0.8889 val_dice=0.4984 (159.3s)
+  epoch 6: loss=0.20453 val_rmse=5.983 val_r=0.89 val_dice=0.2032 (188.2s)
+  epoch 7: loss=0.17068 val_rmse=5.91 val_r=0.888 val_dice=0.518 (219.4s)
+  epoch 8: loss=0.16476 val_rmse=5.706 val_r=0.8899 val_dice=0.4965 (249.9s)
+  epoch 9: loss=0.14236 val_rmse=5.779 val_r=0.8939 val_dice=0.5286 (279.3s)
+  epoch 10: loss=0.13953 val_rmse=5.676 val_r=0.8941 val_dice=0.5198 (308.0s)
+  epoch 11: loss=0.14443 val_rmse=5.653 val_r=0.8957 val_dice=0.4412 (336.3s)
+  epoch 12: loss=0.13491 val_rmse=6.097 val_r=0.8905 val_dice=0.1959 (366.4s)
+=== fold A: train ['KTLX20130520', 'KDMX20230331'] -> test KDMX20240521 ===
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+REF stats (train-only): mean=13.88 std=13.07 n=1451278
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+  KTLX20130520: 323 vols -> 322 pairs
+  KDMX20230331: 60 vols -> 59 pairs
+    preloaded 100/261
+    preloaded 200/261
+  test KDMX20240521: 261 vols -> 260 pairs
+params=381,505 loss=mse seed=1
+  epoch 1: loss=0.45239 val_rmse=7.042 val_r=0.8459 val_dice=0.3623 (31.1s)
+  epoch 2: loss=0.22921 val_rmse=6.036 val_r=0.8781 val_dice=0.4144 (60.6s)
+  epoch 3: loss=0.19576 val_rmse=6.066 val_r=0.8788 val_dice=0.432 (89.2s)
+  epoch 4: loss=0.17738 val_rmse=5.81 val_r=0.8886 val_dice=0.497 (118.1s)
+  epoch 5: loss=0.15885 val_rmse=5.824 val_r=0.8903 val_dice=0.3358 (147.1s)
+  epoch 6: loss=0.16153 val_rmse=5.71 val_r=0.8918 val_dice=0.5285 (176.4s)
+  epoch 7: loss=0.1385 val_rmse=5.917 val_r=0.8908 val_dice=0.3947 (205.3s)
+  epoch 8: loss=0.14002 val_rmse=5.627 val_r=0.8948 val_dice=0.5395 (233.9s)
+  epoch 9: loss=0.1436 val_rmse=5.636 val_r=0.8937 val_dice=0.5318 (261.4s)
+  epoch 10: loss=0.13923 val_rmse=5.848 val_r=0.8941 val_dice=0.2676 (291.8s)
+  epoch 11: loss=0.12805 val_rmse=5.548 val_r=0.8959 val_dice=0.5328 (320.6s)
+  epoch 12: loss=0.12834 val_rmse=5.484 val_r=0.8991 val_dice=0.5339 (350.0s)
+=== fold B: train ['KDMX20240521', 'KDMX20230331'] -> test KTLX20130520 ===
+    preloaded 100/261
+    preloaded 200/261
+REF stats (train-only): mean=20.49 std=12.56 n=2324962
+    preloaded 100/261
+    preloaded 200/261
+  KDMX20240521: 261 vols -> 260 pairs
+  KDMX20230331: 60 vols -> 59 pairs
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+  test KTLX20130520: 323 vols -> 322 pairs
+params=381,505 loss=mse seed=0
+  epoch 1: loss=0.75058 val_rmse=7.804 val_r=0.8663 val_dice=0.1635 (24.1s)
+  epoch 2: loss=0.36333 val_rmse=5.71 val_r=0.9026 val_dice=0.5215 (49.8s)
+  epoch 3: loss=0.29487 val_rmse=5.289 val_r=0.9165 val_dice=0.497 (75.9s)
+  epoch 4: loss=0.26505 val_rmse=5.283 val_r=0.9156 val_dice=0.4721 (101.9s)
+  epoch 5: loss=0.2462 val_rmse=5.581 val_r=0.906 val_dice=0.3728 (129.5s)
+  epoch 6: loss=0.23931 val_rmse=5.3 val_r=0.92 val_dice=0.3896 (155.4s)
+  epoch 7: loss=0.22513 val_rmse=5.63 val_r=0.9121 val_dice=0.2061 (181.7s)
+  epoch 8: loss=0.2282 val_rmse=5.515 val_r=0.9115 val_dice=0.4754 (207.8s)
+  epoch 9: loss=0.21624 val_rmse=5.297 val_r=0.9162 val_dice=0.4284 (234.1s)
+  epoch 10: loss=0.21203 val_rmse=5.621 val_r=0.9051 val_dice=0.339 (260.7s)
+  epoch 11: loss=0.21427 val_rmse=5.768 val_r=0.9 val_dice=0.232 (287.0s)
+  epoch 12: loss=0.19289 val_rmse=5.38 val_r=0.9121 val_dice=0.4868 (313.4s)
+=== fold B: train ['KDMX20240521', 'KDMX20230331'] -> test KTLX20130520 ===
+    preloaded 100/261
+    preloaded 200/261
+REF stats (train-only): mean=20.49 std=12.56 n=2324962
+    preloaded 100/261
+    preloaded 200/261
+  KDMX20240521: 261 vols -> 260 pairs
+  KDMX20230331: 60 vols -> 59 pairs
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+  test KTLX20130520: 323 vols -> 322 pairs
+params=381,505 loss=mse seed=1
+  epoch 1: loss=0.62883 val_rmse=6.757 val_r=0.8788 val_dice=0.0587 (27.5s)
+  epoch 2: loss=0.31309 val_rmse=5.278 val_r=0.9172 val_dice=0.5403 (54.5s)
+  epoch 3: loss=0.27857 val_rmse=5.354 val_r=0.913 val_dice=0.461 (80.9s)
+  epoch 4: loss=0.26207 val_rmse=5.797 val_r=0.9094 val_dice=0.5202 (107.4s)
+  epoch 5: loss=0.25255 val_rmse=5.298 val_r=0.9154 val_dice=0.4219 (133.4s)
+  epoch 6: loss=0.21525 val_rmse=5.764 val_r=0.8985 val_dice=0.3503 (160.1s)
+  epoch 7: loss=0.22247 val_rmse=5.732 val_r=0.9054 val_dice=0.4008 (186.6s)
+  epoch 8: loss=0.2155 val_rmse=5.545 val_r=0.9101 val_dice=0.2967 (213.2s)
+  epoch 9: loss=0.21868 val_rmse=5.961 val_r=0.8906 val_dice=0.3601 (240.2s)
+  epoch 10: loss=0.20685 val_rmse=5.289 val_r=0.9168 val_dice=0.4927 (268.6s)
+  epoch 11: loss=0.20402 val_rmse=5.763 val_r=0.8983 val_dice=0.4431 (294.5s)
+  epoch 12: loss=0.20783 val_rmse=5.38 val_r=0.914 val_dice=0.4008 (322.5s)
+
+wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\phase3\nowcast_results_mse.json
+fold A: model rmse=5.796 r=0.8932 dice=0.5263 | persistence rmse=8.185 r=0.7731 dice=0.4207
+fold A: model rmse=5.632 r=0.8945 dice=0.5395 | persistence rmse=8.185 r=0.7731 dice=0.4207
+fold B: model rmse=5.693 r=0.9028 dice=0.5247 | persistence rmse=8.739 r=0.7741 dice=0.5848
+fold B: model rmse=5.262 r=0.9174 dice=0.5444 | persistence rmse=8.739 r=0.7741 dice=0.5848
+=== fold A: train ['KTLX20130520', 'KDMX20230331'] -> test KDMX20240521 ===
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+REF stats (train-only): mean=13.88 std=13.07 n=1451278
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+  KTLX20130520: 323 vols -> 322 pairs
+  KDMX20230331: 60 vols -> 59 pairs
+    preloaded 100/261
+    preloaded 200/261
+  test KDMX20240521: 261 vols -> 260 pairs
+params=381,505 loss=core seed=0
+  epoch 1: loss=0.73954 val_rmse=7.511 val_r=0.8243 val_dice=0.4029 (32.5s)
+  epoch 2: loss=0.35865 val_rmse=7.169 val_r=0.8747 val_dice=0.4456 (60.5s)
+  epoch 3: loss=0.28713 val_rmse=6.103 val_r=0.8767 val_dice=0.3704 (89.7s)
+  epoch 4: loss=0.28912 val_rmse=5.98 val_r=0.8818 val_dice=0.4476 (120.6s)
+  epoch 5: loss=0.21916 val_rmse=5.885 val_r=0.884 val_dice=0.4879 (149.9s)
+  epoch 6: loss=0.20574 val_rmse=6.0 val_r=0.8876 val_dice=0.3384 (178.3s)
+  epoch 7: loss=0.1901 val_rmse=5.86 val_r=0.888 val_dice=0.478 (209.0s)
+  epoch 8: loss=0.18363 val_rmse=5.735 val_r=0.8881 val_dice=0.4817 (237.9s)
+  epoch 9: loss=0.17066 val_rmse=5.722 val_r=0.8919 val_dice=0.5055 (266.6s)
+  epoch 10: loss=0.16736 val_rmse=5.96 val_r=0.8909 val_dice=0.5227 (295.7s)
+  epoch 11: loss=0.17629 val_rmse=5.727 val_r=0.8935 val_dice=0.4557 (324.3s)
+  epoch 12: loss=0.15501 val_rmse=5.691 val_r=0.8912 val_dice=0.4993 (354.0s)
+=== fold A: train ['KTLX20130520', 'KDMX20230331'] -> test KDMX20240521 ===
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+REF stats (train-only): mean=13.88 std=13.07 n=1451278
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+  KTLX20130520: 323 vols -> 322 pairs
+  KDMX20230331: 60 vols -> 59 pairs
+    preloaded 100/261
+    preloaded 200/261
+  test KDMX20240521: 261 vols -> 260 pairs
+params=381,505 loss=core seed=1
+  epoch 1: loss=0.67342 val_rmse=7.165 val_r=0.8396 val_dice=0.3937 (29.1s)
+  epoch 2: loss=0.32627 val_rmse=6.376 val_r=0.8667 val_dice=0.476 (58.9s)
+  epoch 3: loss=0.28534 val_rmse=6.202 val_r=0.8742 val_dice=0.4743 (87.6s)
+  epoch 4: loss=0.25884 val_rmse=6.427 val_r=0.8846 val_dice=0.4807 (116.4s)
+  epoch 5: loss=0.21641 val_rmse=5.862 val_r=0.8851 val_dice=0.5011 (144.8s)
+  epoch 6: loss=0.24615 val_rmse=6.071 val_r=0.8835 val_dice=0.516 (173.4s)
+  epoch 7: loss=0.1792 val_rmse=5.819 val_r=0.8884 val_dice=0.5327 (202.0s)
+  epoch 8: loss=0.18632 val_rmse=6.824 val_r=0.8829 val_dice=0.4632 (230.7s)
+  epoch 9: loss=0.19084 val_rmse=5.783 val_r=0.8898 val_dice=0.5376 (258.3s)
+  epoch 10: loss=0.1804 val_rmse=5.802 val_r=0.8881 val_dice=0.4535 (287.1s)
+  epoch 11: loss=0.16815 val_rmse=5.955 val_r=0.8872 val_dice=0.5269 (315.9s)
+  epoch 12: loss=0.16969 val_rmse=5.721 val_r=0.8911 val_dice=0.5346 (344.0s)
+=== fold B: train ['KDMX20240521', 'KDMX20230331'] -> test KTLX20130520 ===
+    preloaded 100/261
+    preloaded 200/261
+REF stats (train-only): mean=20.49 std=12.56 n=2324962
+    preloaded 100/261
+    preloaded 200/261
+  KDMX20240521: 261 vols -> 260 pairs
+  KDMX20230331: 60 vols -> 59 pairs
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+  test KTLX20130520: 323 vols -> 322 pairs
+params=381,505 loss=core seed=0
+  epoch 1: loss=1.00942 val_rmse=7.765 val_r=0.8666 val_dice=0.0545 (27.3s)
+  epoch 2: loss=0.46564 val_rmse=5.79 val_r=0.9044 val_dice=0.5116 (52.4s)
+  epoch 3: loss=0.37754 val_rmse=5.624 val_r=0.9196 val_dice=0.5285 (79.0s)
+  epoch 4: loss=0.32162 val_rmse=5.326 val_r=0.9145 val_dice=0.525 (104.5s)
+  epoch 5: loss=0.2907 val_rmse=5.781 val_r=0.8994 val_dice=0.4551 (130.8s)
+  epoch 6: loss=0.27861 val_rmse=5.53 val_r=0.9073 val_dice=0.4506 (158.6s)
+  epoch 7: loss=0.26564 val_rmse=5.302 val_r=0.9165 val_dice=0.5048 (187.3s)
+  epoch 8: loss=0.26963 val_rmse=5.446 val_r=0.9097 val_dice=0.4688 (214.6s)
+  epoch 9: loss=0.25864 val_rmse=5.578 val_r=0.9085 val_dice=0.5012 (240.6s)
+  epoch 10: loss=0.24561 val_rmse=5.902 val_r=0.8997 val_dice=0.4731 (267.4s)
+  epoch 11: loss=0.25438 val_rmse=5.902 val_r=0.8944 val_dice=0.4109 (293.7s)
+  epoch 12: loss=0.2246 val_rmse=5.514 val_r=0.9109 val_dice=0.4981 (321.2s)
+=== fold B: train ['KDMX20240521', 'KDMX20230331'] -> test KTLX20130520 ===
+    preloaded 100/261
+    preloaded 200/261
+REF stats (train-only): mean=20.49 std=12.56 n=2324962
+    preloaded 100/261
+    preloaded 200/261
+  KDMX20240521: 261 vols -> 260 pairs
+  KDMX20230331: 60 vols -> 59 pairs
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+  test KTLX20130520: 323 vols -> 322 pairs
+params=381,505 loss=core seed=1
+  epoch 1: loss=0.90139 val_rmse=6.897 val_r=0.8745 val_dice=0.0625 (27.3s)
+  epoch 2: loss=0.40479 val_rmse=5.557 val_r=0.9094 val_dice=0.5504 (53.1s)
+  epoch 3: loss=0.3693 val_rmse=5.442 val_r=0.9115 val_dice=0.542 (79.9s)
+  epoch 4: loss=0.33513 val_rmse=6.014 val_r=0.8992 val_dice=0.533 (106.2s)
+  epoch 5: loss=0.31808 val_rmse=5.716 val_r=0.9021 val_dice=0.4933 (131.6s)
+  epoch 6: loss=0.27593 val_rmse=5.836 val_r=0.8959 val_dice=0.4466 (158.1s)
+  epoch 7: loss=0.27995 val_rmse=5.616 val_r=0.9047 val_dice=0.4769 (183.4s)
+  epoch 8: loss=0.28034 val_rmse=5.469 val_r=0.9129 val_dice=0.5149 (209.1s)
+  epoch 9: loss=0.26742 val_rmse=6.074 val_r=0.8963 val_dice=0.4792 (236.7s)
+  epoch 10: loss=0.24765 val_rmse=5.287 val_r=0.9161 val_dice=0.5191 (263.5s)
+  epoch 11: loss=0.24963 val_rmse=6.138 val_r=0.8907 val_dice=0.4582 (290.3s)
+  epoch 12: loss=0.24605 val_rmse=5.33 val_r=0.9142 val_dice=0.4996 (315.4s)
+
+wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\phase3\nowcast_results_core.json
+fold A: model rmse=5.969 r=0.8905 dice=0.5223 | persistence rmse=8.185 r=0.7731 dice=0.4207
+fold A: model rmse=5.785 r=0.8896 dice=0.5379 | persistence rmse=8.185 r=0.7731 dice=0.4207
+fold B: model rmse=5.616 r=0.9196 dice=0.5298 | persistence rmse=8.739 r=0.7741 dice=0.5848
+fold B: model rmse=5.546 r=0.9093 dice=0.5533 | persistence rmse=8.739 r=0.7741 dice=0.5848

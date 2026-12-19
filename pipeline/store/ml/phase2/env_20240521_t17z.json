@@ -1,0 +1,159 @@
+{
+ "source_file": "store\\hrrr\\2024-05-21_greenfield_ia\\hrrr.20240521_t17z_wrfsfcf00.grib2",
+ "source_product": "HRRR wrfsfcf00 (NOMADS)",
+ "init_time": "2024-05-21T17:00:00Z",
+ "forecast_hour": 0.0,
+ "valid_time": "2024-05-21T17:00:00Z",
+ "target_location": {
+  "lat": 41.04,
+  "lon": -94.47
+ },
+ "label": "Greenfield IA EF4 pre-event cycle t17z (41.04N 94.47W)",
+ "grid": {
+  "gridType": "lambert",
+  "Nx": 1799,
+  "Ny": 1059,
+  "Dx_m": 3000.0,
+  "sampled_lat": 41.048652713038685,
+  "sampled_lon": 265.5320569592537,
+  "index": 1125359
+ },
+ "variables": {
+  "gust_surface": {
+   "value": 10.124144963920116,
+   "note": "m/s",
+   "grib": "gust/surface/lvl=0"
+  },
+  "t_500": {
+   "value": 260.8715057373047,
+   "note": "K",
+   "grib": "t/isobaricInhPa/lvl=500"
+  },
+  "u_500": {
+   "value": 24.105626106262207,
+   "note": "m/s",
+   "grib": "u/isobaricInhPa/lvl=500"
+  },
+  "v_500": {
+   "value": 29.128318786621094,
+   "note": "m/s",
+   "grib": "v/isobaricInhPa/lvl=500"
+  },
+  "t_850": {
+   "value": 287.1406555175781,
+   "note": "K",
+   "grib": "t/isobaricInhPa/lvl=850"
+  },
+  "dpt_850": {
+   "value": 287.0377960205078,
+   "note": "K",
+   "grib": "dpt/isobaricInhPa/lvl=850"
+  },
+  "u_850": {
+   "value": 0.9297714233398438,
+   "note": "m/s",
+   "grib": "u/isobaricInhPa/lvl=850"
+  },
+  "v_850": {
+   "value": 15.039825439453125,
+   "note": "m/s",
+   "grib": "v/isobaricInhPa/lvl=850"
+  },
+  "mslp_analysis": {
+   "value": 99734.0,
+   "note": "Pa",
+   "grib": "mslma/meanSea/lvl=0"
+  },
+  "max_vo_0_2km": {
+   "value": 0.0,
+   "note": "updraft proxy, max vertical velocity 0-2 km",
+   "grib": "max_vo/heightAboveGroundLayer/lvl=2000"
+  },
+  "max_vo_0_1km": {
+   "value": 0.0,
+   "note": "updraft proxy, max vertical velocity 0-1 km",
+   "grib": "max_vo/heightAboveGroundLayer/lvl=1000"
+  },
+  "lightning": {
+   "value": 0.0,
+   "note": "flashes (product-dependent)",
+   "grib": "ltng/atmosphere/lvl=0"
+  },
+  "surface_pressure": {
+   "value": 95450.0,
+   "note": "Pa",
+   "grib": "sp/surface/lvl=0"
+  },
+  "tmp_2m": {
+   "value": 293.6696472167969,
+   "note": "K",
+   "grib": "2t/heightAboveGround/lvl=2"
+  },
+  "dpt_2m": {
+   "value": 292.8871612548828,
+   "note": "K",
+   "grib": "2d/heightAboveGround/lvl=2"
+  },
+  "u_10m": {
+   "value": -4.242961883544922,
+   "note": "m/s",
+   "grib": "10u/heightAboveGround/lvl=10"
+  },
+  "v_10m": {
+   "value": 5.092831611633301,
+   "note": "m/s",
+   "grib": "10v/heightAboveGround/lvl=10"
+  },
+  "cape_surface": {
+   "value": 1450.0,
+   "note": "J/kg, surface-based",
+   "grib": "cape/surface/lvl=0"
+  },
+  "cin_surface": {
+   "value": -46.0,
+   "note": "J/kg",
+   "grib": "cin/surface/lvl=0"
+  },
+  "pwat": {
+   "value": 36.45755088329315,
+   "note": "kg/m2 precipitable water",
+   "grib": "pwat/atmosphereSingleLayer/lvl=0"
+  },
+  "hlcy_0_3km": {
+   "value": 244.0,
+   "note": "m2/s2, 0-3 km AGL helicity",
+   "grib": "hlcy/heightAboveGroundLayer/lvl=3000"
+  },
+  "hlcy_0_1km": {
+   "value": 160.4,
+   "note": "m2/s2, 0-1 km AGL helicity",
+   "grib": "hlcy/heightAboveGroundLayer/lvl=1000"
+  },
+  "cape_pfgl_9k": {
+   "value": 1060.0,
+   "note": "J/kg, 0-9 kft-ish AGL layer",
+   "grib": "cape/pressureFromGroundLayer/lvl=9000"
+  },
+  "cin_pfgl_9k": {
+   "value": -88.0,
+   "note": "J/kg",
+   "grib": "cin/pressureFromGroundLayer/lvl=9000"
+  },
+  "cape_hgl_0": {
+   "value": 43.7,
+   "note": "J/kg, 0-AGL layer",
+   "grib": "cape/heightAboveGroundLayer/lvl=0"
+  },
+  "bulk_shear_850_500hPa": {
+   "value": 27.122055325456635,
+   "note": "m/s, |u850-v850 - (u500-v500)| magnitude (derived)",
+   "grib": "derived"
+  }
+ },
+ "extracted_at_utc": "2026-12-17T21:17:36Z",
+ "caveats": [
+  "Nearest-grid-point sample; no spatial averaging.",
+  "wrfsfcf00 lacks SRH and LCL; fetch additional HRRR products for those.",
+  "HRRR NOMADS archive starts 2014-07-30; 2011/2013 events need ERA5/NARR."
+ ]
+}

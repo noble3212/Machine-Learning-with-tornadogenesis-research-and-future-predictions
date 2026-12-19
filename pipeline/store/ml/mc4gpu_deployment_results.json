@@ -1,0 +1,63 @@
+{
+ "model": "model_mc_refvelzrhrho_gpu_s1.pt",
+ "channels": [
+  "ref",
+  "vel",
+  "zdr",
+  "rho"
+ ],
+ "preprocessing_parity": {
+  "channels_bitwise_equal": true,
+  "masks_equal": true
+ },
+ "onnx": {
+  "ir_version": 13,
+  "opset": [
+   [
+    "ai.onnx",
+    17
+   ]
+  ],
+  "export_sec": 8.8,
+  "operators": [
+   "Concat",
+   "Conv",
+   "ConvTranspose",
+   "MaxPool",
+   "Relu"
+  ]
+ },
+ "consistency": {
+  "n": 32,
+  "torch_vs_ortcpu_maxabs": 0.0003070831298828125,
+  "torch_vs_ortdml_maxabs": 0.0004367828369140625,
+  "ortcpu_vs_ortdml_maxabs": 0.00035858154296875
+ },
+ "full_event": {
+  "n_vol": 261,
+  "dml_chunk": 32,
+  "dml_total_sec": 1.0,
+  "dml_ms_per_vol": 3.9,
+  "dml_vol_per_min": 15375.4,
+  "cpu_ms_per_vol_bench": 65.8,
+  "process_rss_mb": 7756.12416,
+  "rss_before_mb": 7034.4704,
+  "large_batch_note": "single batch >~115 volumes corrupts tail outputs on ORT-DML; chunk at 32",
+  "dml_vs_torch_logit_maxabs_all": 0.0004367828369140625,
+  "dml_vs_torch_prob_maxabs_all": 1.0371208190917969e-05,
+  "metrics_dml": {
+   "dice": 0.8537,
+   "iou": 0.7614,
+   "precision": 0.9287,
+   "recall": 0.8934,
+   "n_vol": 261
+  },
+  "metrics_torch": {
+   "dice": 0.8537,
+   "iou": 0.7614,
+   "precision": 0.9287,
+   "recall": 0.8934,
+   "n_vol": 261
+  }
+ }
+}

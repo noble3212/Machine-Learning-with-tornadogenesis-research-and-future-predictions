@@ -1,0 +1,99 @@
+train: 323 KTLX 20130520_mc | val: 261 KDMX 20240521_mc
+loaded existing C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\norm_stats_mc.json
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+    preloaded 100/261
+    preloaded 200/261
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+    preloaded 100/261
+    preloaded 200/261
+    preloaded 100/323
+    preloaded 200/323
+    preloaded 300/323
+    preloaded 100/261
+    preloaded 200/261
+[refvel] channels=['ref', 'vel'] params=381,649
+C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\mc_experiment.py:197: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  tot += float(loss)
+[refvel] {"epoch": 1, "train_loss": 1.2707, "iou": 0.3765, "dice": 0.5354, "precision": 0.5099, "recall": 0.7763, "tp": 74047, "fp": 71159, "fn": 21340, "n_vol": 87, "val_stride": 3, "epoch_sec": 71.2, "elapsed_sec": 71.2}
+[refvel] {"epoch": 2, "train_loss": 0.9045, "iou": 0.2104, "dice": 0.3292, "precision": 0.8881, "recall": 0.1479, "tp": 14110, "fp": 1778, "fn": 81277, "n_vol": 87, "val_stride": 3, "epoch_sec": 71.0, "elapsed_sec": 142.1}
+[refvel] {"epoch": 3, "train_loss": 0.7352, "iou": 0.5606, "dice": 0.6982, "precision": 0.752, "recall": 0.8525, "tp": 81317, "fp": 26820, "fn": 14070, "n_vol": 87, "val_stride": 3, "epoch_sec": 71.1, "elapsed_sec": 213.2}
+[refvel] {"epoch": 4, "train_loss": 0.6078, "iou": 0.5123, "dice": 0.6447, "precision": 0.7796, "recall": 0.7966, "tp": 75989, "fp": 21488, "fn": 19398, "n_vol": 87, "val_stride": 3, "epoch_sec": 70.7, "elapsed_sec": 283.9}
+[refvel] {"epoch": 5, "train_loss": 0.1429, "iou": 0.6286, "dice": 0.7556, "precision": 0.9082, "recall": 0.7754, "tp": 73964, "fp": 7479, "fn": 21423, "n_vol": 87, "val_stride": 3, "epoch_sec": 71.0, "elapsed_sec": 355.0}
+[refvel] {"epoch": 6, "train_loss": 0.1292, "iou": 0.6388, "dice": 0.7591, "precision": 0.8937, "recall": 0.8192, "tp": 78138, "fp": 9295, "fn": 17249, "n_vol": 87, "val_stride": 3, "epoch_sec": 70.9, "elapsed_sec": 425.9}
+[refvel] {"epoch": 7, "train_loss": 0.1075, "iou": 0.68, "dice": 0.7931, "precision": 0.8792, "recall": 0.8542, "tp": 81481, "fp": 11194, "fn": 13906, "n_vol": 87, "val_stride": 3, "epoch_sec": 69.3, "elapsed_sec": 495.2}
+[refvel] {"epoch": 8, "train_loss": 0.1023, "iou": 0.6391, "dice": 0.7611, "precision": 0.9322, "recall": 0.772, "tp": 73634, "fp": 5353, "fn": 21753, "n_vol": 87, "val_stride": 3, "epoch_sec": 70.4, "elapsed_sec": 565.6}
+[refvel] {"epoch": 9, "train_loss": 0.0969, "iou": 0.6442, "dice": 0.7597, "precision": 0.9044, "recall": 0.8132, "tp": 77570, "fp": 8203, "fn": 17817, "n_vol": 87, "val_stride": 3, "epoch_sec": 70.5, "elapsed_sec": 636.1}
+[refvel] {"epoch": 10, "train_loss": 0.1053, "iou": 0.6141, "dice": 0.7284, "precision": 0.9125, "recall": 0.8029, "tp": 76583, "fp": 7347, "fn": 18804, "n_vol": 87, "val_stride": 3, "epoch_sec": 69.8, "elapsed_sec": 705.9}
+[refvel] {"epoch": 11, "train_loss": 0.0932, "iou": 0.4844, "dice": 0.6309, "precision": 0.9874, "recall": 0.5163, "tp": 49247, "fp": 626, "fn": 46140, "n_vol": 87, "val_stride": 3, "epoch_sec": 66.8, "elapsed_sec": 772.8}
+[refvel] {"epoch": 12, "train_loss": 0.1013, "iou": 0.6476, "dice": 0.7712, "precision": 0.9509, "recall": 0.7326, "tp": 69879, "fp": 3609, "fn": 25508, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.3, "elapsed_sec": 840.0}
+[refvel] {"epoch": 13, "train_loss": 0.0913, "iou": 0.5799, "dice": 0.7125, "precision": 0.9405, "recall": 0.6787, "tp": 64737, "fp": 4099, "fn": 30650, "n_vol": 87, "val_stride": 3, "epoch_sec": 66.7, "elapsed_sec": 906.8}
+[refvel] early stop at epoch 13 (best dice 0.7931 @ 7)
+[refvel] FULL val (all 261 volumes): {"iou": 0.6804927719585782, "dice": 0.7946735357540148, "precision": 0.8784373304395008, "recall": 0.8512001570298917, "tp": 242844, "fp": 33606, "fn": 42452, "n_vol": 261}
+[refvel] done: {"tag": "refvel", "channels": ["ref", "vel"], "params": 381649, "best_val": {"dice": 0.7931387906813017, "epoch": 7}, "full_val": {"iou": 0.6804927719585782, "dice": 0.7946735357540148, "precision": 0.8784373304395008, "recall": 0.8512001570298917, "tp": 242844, "fp": 33606, "fn": 42452, "n_vol": 261}}
+[refvelsw] channels=['ref', 'vel', 'sw'] params=381,793
+[refvelsw] {"epoch": 1, "train_loss": 1.0838, "iou": 0.3499, "dice": 0.5064, "precision": 0.3168, "recall": 0.9809, "tp": 93562, "fp": 201787, "fn": 1825, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.2, "elapsed_sec": 67.2}
+[refvelsw] {"epoch": 2, "train_loss": 0.8331, "iou": 0.3604, "dice": 0.5041, "precision": 0.9366, "recall": 0.424, "tp": 40442, "fp": 2739, "fn": 54945, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.3, "elapsed_sec": 134.5}
+[refvelsw] {"epoch": 3, "train_loss": 0.5961, "iou": 0.554, "dice": 0.6889, "precision": 0.7153, "recall": 0.8961, "tp": 85479, "fp": 34014, "fn": 9908, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.4, "elapsed_sec": 201.9}
+[refvelsw] {"epoch": 4, "train_loss": 0.1376, "iou": 0.5766, "dice": 0.7068, "precision": 0.7684, "recall": 0.8753, "tp": 83495, "fp": 25170, "fn": 11892, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.3, "elapsed_sec": 269.2}
+[refvelsw] {"epoch": 5, "train_loss": 0.117, "iou": 0.5745, "dice": 0.7014, "precision": 0.9274, "recall": 0.7506, "tp": 71597, "fp": 5607, "fn": 23790, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.1, "elapsed_sec": 337.3}
+[refvelsw] {"epoch": 6, "train_loss": 0.1181, "iou": 0.5944, "dice": 0.7311, "precision": 0.6972, "recall": 0.9263, "tp": 88355, "fp": 38374, "fn": 7032, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.1, "elapsed_sec": 405.4}
+[refvelsw] {"epoch": 7, "train_loss": 0.1077, "iou": 0.5812, "dice": 0.7195, "precision": 0.9345, "recall": 0.695, "tp": 66292, "fp": 4647, "fn": 29095, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.8, "elapsed_sec": 474.2}
+[refvelsw] {"epoch": 8, "train_loss": 0.1013, "iou": 0.6077, "dice": 0.7239, "precision": 0.8801, "recall": 0.8433, "tp": 80441, "fp": 10961, "fn": 14946, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.8, "elapsed_sec": 543.0}
+[refvelsw] {"epoch": 9, "train_loss": 0.0964, "iou": 0.6283, "dice": 0.7478, "precision": 0.8127, "recall": 0.9011, "tp": 85955, "fp": 19810, "fn": 9432, "n_vol": 87, "val_stride": 3, "epoch_sec": 69.0, "elapsed_sec": 612.0}
+[refvelsw] {"epoch": 10, "train_loss": 0.1009, "iou": 0.5632, "dice": 0.682, "precision": 0.9578, "recall": 0.7451, "tp": 71069, "fp": 3131, "fn": 24318, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.7, "elapsed_sec": 680.7}
+[refvelsw] {"epoch": 11, "train_loss": 0.0928, "iou": 0.6009, "dice": 0.7179, "precision": 0.8844, "recall": 0.8385, "tp": 79982, "fp": 10459, "fn": 15405, "n_vol": 87, "val_stride": 3, "epoch_sec": 69.3, "elapsed_sec": 749.9}
+[refvelsw] {"epoch": 12, "train_loss": 0.1013, "iou": 0.6392, "dice": 0.754, "precision": 0.8342, "recall": 0.9018, "tp": 86019, "fp": 17094, "fn": 9368, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.9, "elapsed_sec": 818.8}
+[refvelsw] {"epoch": 13, "train_loss": 0.0918, "iou": 0.638, "dice": 0.7553, "precision": 0.8625, "recall": 0.8696, "tp": 82950, "fp": 13227, "fn": 12437, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.1, "elapsed_sec": 886.9}
+[refvelsw] {"epoch": 14, "train_loss": 0.0889, "iou": 0.5436, "dice": 0.6722, "precision": 0.9621, "recall": 0.694, "tp": 66201, "fp": 2608, "fn": 29186, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.0, "elapsed_sec": 955.0}
+[refvelsw] {"epoch": 15, "train_loss": 0.0894, "iou": 0.6302, "dice": 0.7444, "precision": 0.8274, "recall": 0.9073, "tp": 86541, "fp": 18054, "fn": 8846, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.4, "elapsed_sec": 1023.4}
+[refvelsw] {"epoch": 16, "train_loss": 0.0898, "iou": 0.6121, "dice": 0.7253, "precision": 0.935, "recall": 0.8109, "tp": 77354, "fp": 5380, "fn": 18033, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.5, "elapsed_sec": 1091.8}
+[refvelsw] {"epoch": 17, "train_loss": 0.0847, "iou": 0.5381, "dice": 0.6707, "precision": 0.9679, "recall": 0.6675, "tp": 63674, "fp": 2113, "fn": 31713, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.8, "elapsed_sec": 1160.6}
+[refvelsw] {"epoch": 18, "train_loss": 0.09, "iou": 0.5203, "dice": 0.6487, "precision": 0.973, "recall": 0.6774, "tp": 64612, "fp": 1791, "fn": 30775, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.7, "elapsed_sec": 1229.4}
+[refvelsw] {"epoch": 19, "train_loss": 0.0832, "iou": 0.5993, "dice": 0.7181, "precision": 0.9186, "recall": 0.7881, "tp": 75178, "fp": 6658, "fn": 20209, "n_vol": 87, "val_stride": 3, "epoch_sec": 69.0, "elapsed_sec": 1298.4}
+[refvelsw] early stop at epoch 19 (best dice 0.7553 @ 13)
+[refvelsw] FULL val (all 261 volumes): {"iou": 0.6361230926941995, "dice": 0.7533912446543182, "precision": 0.8590391207205207, "recall": 0.8678915932925804, "tp": 247606, "fp": 40630, "fn": 37690, "n_vol": 261}
+[refvelsw] done: {"tag": "refvelsw", "channels": ["ref", "vel", "sw"], "params": 381793, "best_val": {"dice": 0.7552577875391911, "epoch": 13}, "full_val": {"iou": 0.6361230926941995, "dice": 0.7533912446543182, "precision": 0.8590391207205207, "recall": 0.8678915932925804, "tp": 247606, "fp": 40630, "fn": 37690, "n_vol": 261}}
+[full] channels=['ref', 'vel', 'sw', 'zdr', 'rho'] params=382,081
+[full] {"epoch": 1, "train_loss": 1.2431, "iou": 0.4025, "dice": 0.5382, "precision": 0.8068, "recall": 0.6309, "tp": 60175, "fp": 14410, "fn": 35212, "n_vol": 87, "val_stride": 3, "epoch_sec": 69.6, "elapsed_sec": 69.6}
+[full] {"epoch": 2, "train_loss": 0.8867, "iou": 0.5585, "dice": 0.6905, "precision": 0.8233, "recall": 0.7972, "tp": 76041, "fp": 16319, "fn": 19346, "n_vol": 87, "val_stride": 3, "epoch_sec": 69.3, "elapsed_sec": 138.9}
+[full] {"epoch": 3, "train_loss": 0.7156, "iou": 0.5611, "dice": 0.6937, "precision": 0.9184, "recall": 0.7304, "tp": 69670, "fp": 6189, "fn": 25717, "n_vol": 87, "val_stride": 3, "epoch_sec": 69.3, "elapsed_sec": 208.2}
+[full] {"epoch": 4, "train_loss": 0.4975, "iou": 0.5791, "dice": 0.7141, "precision": 0.6574, "recall": 0.9582, "tp": 91397, "fp": 47627, "fn": 3990, "n_vol": 87, "val_stride": 3, "epoch_sec": 70.7, "elapsed_sec": 278.9}
+[full] {"epoch": 5, "train_loss": 0.1138, "iou": 0.6338, "dice": 0.7502, "precision": 0.8791, "recall": 0.8487, "tp": 80953, "fp": 11136, "fn": 14434, "n_vol": 87, "val_stride": 3, "epoch_sec": 71.0, "elapsed_sec": 349.9}
+[full] {"epoch": 6, "train_loss": 0.1093, "iou": 0.6551, "dice": 0.7726, "precision": 0.8104, "recall": 0.9163, "tp": 87406, "fp": 20455, "fn": 7981, "n_vol": 87, "val_stride": 3, "epoch_sec": 70.8, "elapsed_sec": 420.7}
+[full] {"epoch": 7, "train_loss": 0.0906, "iou": 0.6717, "dice": 0.7863, "precision": 0.8706, "recall": 0.8705, "tp": 83033, "fp": 12336, "fn": 12354, "n_vol": 87, "val_stride": 3, "epoch_sec": 70.9, "elapsed_sec": 491.6}
+[full] {"epoch": 8, "train_loss": 0.0841, "iou": 0.6598, "dice": 0.7704, "precision": 0.8971, "recall": 0.8554, "tp": 81590, "fp": 9359, "fn": 13797, "n_vol": 87, "val_stride": 3, "epoch_sec": 71.0, "elapsed_sec": 562.6}
+[full] {"epoch": 9, "train_loss": 0.0795, "iou": 0.6267, "dice": 0.7326, "precision": 0.9123, "recall": 0.8506, "tp": 81139, "fp": 7803, "fn": 14248, "n_vol": 87, "val_stride": 3, "epoch_sec": 70.4, "elapsed_sec": 633.1}
+[full] {"epoch": 10, "train_loss": 0.0866, "iou": 0.664, "dice": 0.7702, "precision": 0.8393, "recall": 0.9298, "tp": 88691, "fp": 16981, "fn": 6696, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.7, "elapsed_sec": 701.8}
+[full] {"epoch": 11, "train_loss": 0.0725, "iou": 0.7058, "dice": 0.8111, "precision": 0.9069, "recall": 0.8604, "tp": 82072, "fp": 8424, "fn": 13315, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.5, "elapsed_sec": 769.3}
+[full] {"epoch": 12, "train_loss": 0.0759, "iou": 0.7063, "dice": 0.8068, "precision": 0.8993, "recall": 0.9027, "tp": 86108, "fp": 9643, "fn": 9279, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.8, "elapsed_sec": 838.1}
+[full] {"epoch": 13, "train_loss": 0.0748, "iou": 0.7033, "dice": 0.8068, "precision": 0.8497, "recall": 0.9278, "tp": 88497, "fp": 15650, "fn": 6890, "n_vol": 87, "val_stride": 3, "epoch_sec": 70.4, "elapsed_sec": 908.5}
+[full] {"epoch": 14, "train_loss": 0.0734, "iou": 0.6845, "dice": 0.7858, "precision": 0.8527, "recall": 0.9331, "tp": 89009, "fp": 15376, "fn": 6378, "n_vol": 87, "val_stride": 3, "epoch_sec": 70.8, "elapsed_sec": 979.4}
+[full] {"epoch": 15, "train_loss": 0.0699, "iou": 0.7218, "dice": 0.823, "precision": 0.849, "recall": 0.9308, "tp": 88790, "fp": 15792, "fn": 6597, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.1, "elapsed_sec": 1046.5}
+[full] {"epoch": 16, "train_loss": 0.0696, "iou": 0.7255, "dice": 0.8192, "precision": 0.8977, "recall": 0.9254, "tp": 88269, "fp": 10057, "fn": 7118, "n_vol": 87, "val_stride": 3, "epoch_sec": 66.4, "elapsed_sec": 1112.8}
+[full] {"epoch": 17, "train_loss": 0.0701, "iou": 0.7281, "dice": 0.8228, "precision": 0.9102, "recall": 0.9076, "tp": 86570, "fp": 8538, "fn": 8817, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.7, "elapsed_sec": 1180.5}
+[full] {"epoch": 18, "train_loss": 0.0744, "iou": 0.6946, "dice": 0.8038, "precision": 0.7779, "recall": 0.97, "tp": 92523, "fp": 26417, "fn": 2864, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.8, "elapsed_sec": 1248.4}
+[full] {"epoch": 19, "train_loss": 0.0651, "iou": 0.7182, "dice": 0.823, "precision": 0.8061, "recall": 0.9725, "tp": 92761, "fp": 22307, "fn": 2626, "n_vol": 87, "val_stride": 3, "epoch_sec": 66.9, "elapsed_sec": 1315.2}
+[full] {"epoch": 20, "train_loss": 0.0646, "iou": 0.7028, "dice": 0.8092, "precision": 0.9207, "recall": 0.8539, "tp": 81455, "fp": 7012, "fn": 13932, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.1, "elapsed_sec": 1382.4}
+[full] {"epoch": 21, "train_loss": 0.0648, "iou": 0.6609, "dice": 0.7798, "precision": 0.9368, "recall": 0.7732, "tp": 73749, "fp": 4975, "fn": 21638, "n_vol": 87, "val_stride": 3, "epoch_sec": 66.9, "elapsed_sec": 1449.3}
+[full] {"epoch": 22, "train_loss": 0.0679, "iou": 0.6648, "dice": 0.7567, "precision": 0.9051, "recall": 0.9054, "tp": 86368, "fp": 9057, "fn": 9019, "n_vol": 87, "val_stride": 3, "epoch_sec": 66.9, "elapsed_sec": 1516.1}
+[full] {"epoch": 23, "train_loss": 0.0703, "iou": 0.7461, "dice": 0.8365, "precision": 0.8961, "recall": 0.9291, "tp": 88626, "fp": 10279, "fn": 6761, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.3, "elapsed_sec": 1583.5}
+[full] {"epoch": 24, "train_loss": 0.0743, "iou": 0.6572, "dice": 0.7719, "precision": 0.9028, "recall": 0.8395, "tp": 80080, "fp": 8619, "fn": 15307, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.9, "elapsed_sec": 1651.4}
+[full] {"epoch": 25, "train_loss": 0.0657, "iou": 0.7486, "dice": 0.8374, "precision": 0.8965, "recall": 0.9404, "tp": 89700, "fp": 10353, "fn": 5687, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.0, "elapsed_sec": 1719.4}
+[full] {"epoch": 26, "train_loss": 0.0542, "iou": 0.7556, "dice": 0.8449, "precision": 0.8972, "recall": 0.9439, "tp": 90037, "fp": 10315, "fn": 5350, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.7, "elapsed_sec": 1787.1}
+[full] {"epoch": 27, "train_loss": 0.064, "iou": 0.7392, "dice": 0.8302, "precision": 0.9112, "recall": 0.9282, "tp": 88542, "fp": 8633, "fn": 6845, "n_vol": 87, "val_stride": 3, "epoch_sec": 68.4, "elapsed_sec": 1855.5}
+[full] {"epoch": 28, "train_loss": 0.0608, "iou": 0.7452, "dice": 0.8363, "precision": 0.8812, "recall": 0.9484, "tp": 90464, "fp": 12200, "fn": 4923, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.6, "elapsed_sec": 1923.1}
+[full] {"epoch": 29, "train_loss": 0.0688, "iou": 0.7454, "dice": 0.8414, "precision": 0.8991, "recall": 0.9044, "tp": 86270, "fp": 9680, "fn": 9117, "n_vol": 87, "val_stride": 3, "epoch_sec": 66.7, "elapsed_sec": 1989.8}
+[full] {"epoch": 30, "train_loss": 0.0596, "iou": 0.7545, "dice": 0.8448, "precision": 0.9006, "recall": 0.934, "tp": 89093, "fp": 9830, "fn": 6294, "n_vol": 87, "val_stride": 3, "epoch_sec": 67.7, "elapsed_sec": 2057.5}
+[full] FULL val (all 261 volumes): {"iou": 0.7517663865277383, "dice": 0.8416340599636787, "precision": 0.8953558765026377, "recall": 0.9435042902809714, "tp": 269178, "fp": 31460, "fn": 16118, "n_vol": 261}
+[full] done: {"tag": "full", "channels": ["ref", "vel", "sw", "zdr", "rho"], "params": 382081, "best_val": {"dice": 0.8448965677928785, "epoch": 26}, "full_val": {"iou": 0.7517663865277383, "dice": 0.8416340599636787, "precision": 0.8953558765026377, "recall": 0.9435042902809714, "tp": 269178, "fp": 31460, "fn": 16118, "n_vol": 261}}
+
+=== comparison (held-out KDMX 2024-05-21) ===
+  refvel     dice 0.7947  iou 0.6805  P 0.8784  R 0.8512
+  refvelsw   dice 0.7534  iou 0.6361  P 0.8590  R 0.8679
+  full       dice 0.8416  iou 0.7518  P 0.8954  R 0.9435
+DONE 

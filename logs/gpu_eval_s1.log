@@ -1,0 +1,13 @@
+[gpu-train] device=dml1 seed=1 epochs=30 lr=0.001
+[gpu-train] channels=['ref', 'vel', 'zdr', 'rho'] train=323 val=261
+[gpu-train] preloading...
+  train 100/323
+  train 200/323
+  train 300/323
+  val 100/261
+  val 200/261
+[gpu-train] preload done
+[gpu-train] resolved loss = bcedice
+[gpu-train] params=381,937
+[gpu-train] FULL val (all 261 volumes): {"iou": 0.7613831378202081, "dice": 0.8537108005225355, "precision": 0.9286614735522797, "recall": 0.8934089507038304, "tp": 254886, "fp": 19580, "fn": 30410, "n_vol": 261}
+[gpu-train] wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\store\ml\gpu_train_results.json

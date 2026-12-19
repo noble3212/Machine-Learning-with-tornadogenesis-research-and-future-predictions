@@ -1,0 +1,19 @@
+# --- Large raw / processed data (reproducible via fetch/ + preprocess/) ---
+pipeline/store/radar/
+pipeline/store/hrrr/
+pipeline/store/derived/
+pipeline/store/ml/volumes/
+
+# --- Environments ---
+pipeline/store/venv311/
+__pycache__/
+*.pyc
+
+# --- OS / editor junk ---
+NUL
+Thumbs.db
+.DS_Store
+
+# --- Transient ---
+pipeline/store/tmp/
+*.webm

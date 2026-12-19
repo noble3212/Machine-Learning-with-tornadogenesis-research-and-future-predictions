@@ -1,0 +1,11 @@
+{
+  "id": "2019-04-18_se_outbreak",
+  "name": "Southeast (Mississippi) tornado outbreak, 18 April 2019",
+  "window_utc": ["2019-04-18T16:00:00Z", "2019-04-18T23:00:00Z"],
+  "bbox": [-91.5, 31.2, -88.3, 33.5],
+  "radars": ["KDGX"],
+  "spc_years": [2019],
+  "label_types": ["tornado"],
+  "hrrr": true,
+  "notes": "Replication event B (data-expansion cycle). Warm-sector southeast outbreak; 43 SPC tornado reports within 230 km of KDGX on 2019-04-18 (12:13-16:42 CDT = 17:13-21:42Z). New radar (KDGX) not used by any existing event; warm-sector regime contrasts the March-2023 cool-season outlier. Window 16Z-23Z gives ~1 h pre-event baseline before first report (17:13Z)."
+}

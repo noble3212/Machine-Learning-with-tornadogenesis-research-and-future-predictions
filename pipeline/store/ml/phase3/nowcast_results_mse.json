@@ -1,0 +1,126 @@
+[
+ {
+  "fold": "A",
+  "train": [
+   "KTLX20130520",
+   "KDMX20230331"
+  ],
+  "test": "KDMX20240521",
+  "loss": "mse",
+  "seed": 0,
+  "n_train_pairs": 381,
+  "n_test_pairs": 260,
+  "ref_stats": {
+   "mean": 13.882058143615723,
+   "std": 13.070754051208496
+  },
+  "best_epoch": 9,
+  "final": {
+   "model": {
+    "rmse_dbz": 5.796,
+    "pearson_r": 0.8932,
+    "core_dice_45dbz": 0.5263
+   },
+   "pers": {
+    "rmse_dbz": 8.185,
+    "pearson_r": 0.7731,
+    "core_dice_45dbz": 0.4207
+   },
+   "n_pairs_scored": 260
+  },
+  "train_secs": 383.8
+ },
+ {
+  "fold": "A",
+  "train": [
+   "KTLX20130520",
+   "KDMX20230331"
+  ],
+  "test": "KDMX20240521",
+  "loss": "mse",
+  "seed": 1,
+  "n_train_pairs": 381,
+  "n_test_pairs": 260,
+  "ref_stats": {
+   "mean": 13.882058143615723,
+   "std": 13.070754051208496
+  },
+  "best_epoch": 8,
+  "final": {
+   "model": {
+    "rmse_dbz": 5.632,
+    "pearson_r": 0.8945,
+    "core_dice_45dbz": 0.5395
+   },
+   "pers": {
+    "rmse_dbz": 8.185,
+    "pearson_r": 0.7731,
+    "core_dice_45dbz": 0.4207
+   },
+   "n_pairs_scored": 260
+  },
+  "train_secs": 366.8
+ },
+ {
+  "fold": "B",
+  "train": [
+   "KDMX20240521",
+   "KDMX20230331"
+  ],
+  "test": "KTLX20130520",
+  "loss": "mse",
+  "seed": 0,
+  "n_train_pairs": 319,
+  "n_test_pairs": 322,
+  "ref_stats": {
+   "mean": 20.485389709472656,
+   "std": 12.557129859924316
+  },
+  "best_epoch": 2,
+  "final": {
+   "model": {
+    "rmse_dbz": 5.693,
+    "pearson_r": 0.9028,
+    "core_dice_45dbz": 0.5247
+   },
+   "pers": {
+    "rmse_dbz": 8.739,
+    "pearson_r": 0.7741,
+    "core_dice_45dbz": 0.5848
+   },
+   "n_pairs_scored": 322
+  },
+  "train_secs": 334.7
+ },
+ {
+  "fold": "B",
+  "train": [
+   "KDMX20240521",
+   "KDMX20230331"
+  ],
+  "test": "KTLX20130520",
+  "loss": "mse",
+  "seed": 1,
+  "n_train_pairs": 319,
+  "n_test_pairs": 322,
+  "ref_stats": {
+   "mean": 20.485389709472656,
+   "std": 12.557129859924316
+  },
+  "best_epoch": 2,
+  "final": {
+   "model": {
+    "rmse_dbz": 5.262,
+    "pearson_r": 0.9174,
+    "core_dice_45dbz": 0.5444
+   },
+   "pers": {
+    "rmse_dbz": 8.739,
+    "pearson_r": 0.7741,
+    "core_dice_45dbz": 0.5848
+   },
+   "n_pairs_scored": 322
+  },
+  "train_secs": 344.5
+ }
+]

@@ -1,0 +1,10 @@
+{
+  "id": "2011-04-28_day2",
+  "name": "Super Outbreak day 2, 28 April 2011 (training day-2)",
+  "window_utc": ["2011-04-28T00:00:00Z", "2011-04-29T00:00:00Z"],
+  "bbox": [-92.5, 29.5, -83.5, 37.0],
+  "radars": ["KOHX"],
+  "spc_years": [2011],
+  "label_types": [],
+  "notes": "Second day of the 27-28 Apr 2011 outbreak; same KOHX bbox as day 1. Used as an extra TRAIN event for Phase 1B segmentation (mixes events in training). Last ~3 volumes dropped at day boundary to avoid scans straddling splits."
+}

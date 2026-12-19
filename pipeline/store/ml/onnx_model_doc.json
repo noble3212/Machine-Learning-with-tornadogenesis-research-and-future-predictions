@@ -1,0 +1,44 @@
+{
+ "file": "unet_stormcore.onnx",
+ "ir_version": 13,
+ "opset": [
+  [
+   "ai.onnx",
+   17
+  ]
+ ],
+ "inputs": [
+  {
+   "name": "x",
+   "dtype": "float32",
+   "shape": [
+    "batch",
+    2,
+    480,
+    480
+   ],
+   "note": "NCHW; 461x461 grids zero-padded to 480x480 (divisible by 32); channels = z-scored REF, VEL (train stats); NaN fills applied"
+  }
+ ],
+ "outputs": [
+  {
+   "name": "logit",
+   "dtype": "float32",
+   "shape": [
+    "batch",
+    1,
+    480,
+    480
+   ],
+   "note": "storm-core logit; apply sigmoid; threshold 0.5; crop back to 461"
+  }
+ ],
+ "operators": [
+  "Concat",
+  "Conv",
+  "ConvTranspose",
+  "MaxPool",
+  "Relu"
+ ],
+ "dml_compatibility": "Conv/BN/ReLU/MaxPool/ConvTranspose/Cat/Sigmoid all supported by onnxruntime-directml (validated in Phase 1 dml.py self-test)"
+}

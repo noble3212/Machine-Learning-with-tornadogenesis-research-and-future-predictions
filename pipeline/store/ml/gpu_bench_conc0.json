@@ -1,0 +1,35 @@
+{
+ "config": {
+  "steps": 30,
+  "model": "SmallUNet(2,16)",
+  "data": "synthetic 8x2x256x256, seed 0",
+  "opt": "AdamW lr 2e-4",
+  "loss": "Dice+MSE-on-sigmoid (DML-safe)"
+ },
+ "runs": {
+  "dml0": {
+   "device": "dml0",
+   "steps": 30,
+   "ms_per_step_median": 143.38,
+   "ms_per_step_mean": 179.82,
+   "warmup_dropped_median": 142.89,
+   "loss_first5": [
+    1.23231,
+    1.23251,
+    1.23182,
+    1.23205,
+    1.23114
+   ],
+   "loss_last5": [
+    1.21883,
+    1.21832,
+    1.21624,
+    1.21672,
+    1.2152
+   ],
+   "loss_mean": 1.22492,
+   "vram_mb": null,
+   "n_params": 381649
+  }
+ }
+}

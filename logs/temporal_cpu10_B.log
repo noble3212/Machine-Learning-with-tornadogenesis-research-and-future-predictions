@@ -1,0 +1,8 @@
+device=cpu
+KOHX20211211: 346 tracks (298 pos) env_missing_frac=0.00
+KDGX20190418: 332 tracks (309 pos) env_missing_frac=0.00
+  [radar] test KOHX20211211: AUC 0.641+-0.017 CSI 0.815+-0.007 FAR 0.132+-0.002
+  [radar+env] test KOHX20211211: AUC 0.629+-0.021 CSI 0.811+-0.015 FAR 0.128+-0.003
+  [radar] test KDGX20190418: AUC 0.689+-0.042 CSI 0.749+-0.029 FAR 0.056+-0.009
+  [radar+env] test KDGX20190418: AUC 0.646+-0.046 CSI 0.672+-0.023 FAR 0.054+-0.008
+wrote C:\Users\user3\.lmstudio\apps\bionic\projects\d49037d8-47f4-5808-9028-c707de117f8f\workspace\severe-storm-project\pipeline\ml\..\store\ml\phase2\temporal_results_cpu10_partB.json

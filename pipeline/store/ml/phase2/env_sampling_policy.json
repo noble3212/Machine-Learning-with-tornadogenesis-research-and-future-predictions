@@ -1,0 +1,39 @@
+{
+ "id": "env-sampling-policy-v1",
+ "created_utc": "2026-12-17",
+ "scope": "Phase 2 environmental predictor sampling (and any future env joins)",
+ "rules": [
+  "R1: Environmental predictors must use data available BEFORE the prediction timestamp (valid_time <= prediction time). No future cycles for a given example.",
+  "R2: Preserve HRRR initialization time, forecast hour, and valid time separately for every sample (extract_env_hrrr.py records init_time/forecast_hour/valid_time).",
+  "R3: Never substitute post-event environmental conditions for pre-event conditions. The 21Z Greenfield sample (valid ~1 h after 19:57Z touchdown) is comparison-only and excluded from predictive use.",
+  "R4: Store multiple forecast cycles when available (16Z-20Z pre-event series for 2024-05-21; extend per event).",
+  "R5: Evaluate sensitivity to environmental sampling time: re-run baselines with different pre-prediction cycle choices and report the spread (see env_cycle_comparison.json: CAPE 520-3920 J/kg across 16-20Z at one point).",
+  "R6: For each training example (storm track at time T), use the LATEST valid pre-prediction sample: the most recent cycle with valid_time <= T. This makes the environmental series a temporal input series, not a single event constant.",
+  "R7: Missing variables are documented, never silently substituted (e.g., SRH/LCL absent from wrfsfcf00; fetch additional products or mark missing)."
+ ],
+ "causal_caveat": "Cross-cycle comparisons demonstrate temporal evolution of the sampled HRRR fields. They do not independently establish that the tornado caused every subsequent change (advection, model analysis updates, and convective-scale feedback all contribute). Attribute causally only with additional evidence.",
+ "temporal_series_20240521_greenfield_ia": {
+  "location": "41.04N 94.47W (nearest 3 km grid point 41.05N 94.47W)",
+  "cycles": {
+   "16": "env_20240521_t16z.json",
+   "17": "env_20240521_t17z.json",
+   "18": "env_20240521_t18z.json",
+   "19": "env_20240521_t19z.json",
+   "20": "env_20240521_t20z.json",
+   "21": "env_20240521_t21z.json"
+  },
+  "pre_predictive": [
+   "16",
+   "17",
+   "18",
+   "19",
+   "20"
+  ],
+  "comparison_only": [
+   "21"
+  ],
+  "touchdown_utc": "2024-05-21T19:57:00Z",
+  "legacy_single_sample": "env_20240521.json (21Z; preserved, superseded by the series)"
+ },
+ "application": "Phase 2 track-level examples: join env series by rule R6 (latest valid cycle <= example timestamp). Event-level train/test separation is unaffected: env cycles are shared context within an event, never split across train/test."
+}

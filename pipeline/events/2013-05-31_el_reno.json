@@ -1,0 +1,11 @@
+{
+  "id": "2013-05-31_el_reno",
+  "name": "El Reno, OK EF5 / widest-on-record tornado, 31 May 2013",
+  "window_utc": ["2013-05-31T21:00:00Z", "2013-06-01T04:00:00Z"],
+  "bbox": [-98.8, 34.9, -97.2, 36.1],
+  "radars": ["KTLX", "KVNX"],
+  "spc_years": [2013],
+  "label_types": ["tornado"],
+  "hrrr": false,
+  "notes": "2.6 km wide EF5 (SPC row width 4576 yd = 2.6 mi confirms identity); official touchdown 6:03 PM CDT = 2013-06-01T00:03Z. PRE-HRRR: ERA5/NARR fallback. Key case for near-ground vortex dynamics."
+}

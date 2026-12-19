@@ -1,0 +1,44 @@
+{
+ "file": "unet_stormcore_mc5.onnx",
+ "ir_version": 13,
+ "opset": [
+  [
+   "ai.onnx",
+   17
+  ]
+ ],
+ "inputs": [
+  {
+   "name": "x",
+   "dtype": "float32",
+   "shape": [
+    "batch",
+    5,
+    480,
+    480
+   ],
+   "note": "NCHW; 461x461 grids zero-padded to 480x480; channel order: ref,vel,sw,zdr,rho \u2014 z-scored with train-only stats (norm_stats_mc.json); NaN fills: ref/rho->train min, vel/sw/zdr->0 (mc_experiment.normalize_mc)"
+  }
+ ],
+ "outputs": [
+  {
+   "name": "logit",
+   "dtype": "float32",
+   "shape": [
+    "batch",
+    1,
+    480,
+    480
+   ],
+   "note": "storm-core logit; sigmoid; threshold 0.5; crop back to 461x461"
+  }
+ ],
+ "operators": [
+  "Concat",
+  "Conv",
+  "ConvTranspose",
+  "MaxPool",
+  "Relu"
+ ],
+ "dml_compatibility": "same op set as the validated 2-channel export (Conv/BN/ReLU/MaxPool/ConvTranspose/Cat/Sigmoid)"
+}
