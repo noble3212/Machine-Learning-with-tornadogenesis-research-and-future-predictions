@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, research pipeline, methodology, or findings,
+  please cite this work using the metadata below.
+
+title: >-
+  Machine Learning with Tornadogenesis Research and Future Predictions:
+  An Open Research Pipeline for Severe-Storm Analysis
+
+authors:
+  - family-names: Lucas
+    given-names: Trent
+    affiliation: Independent Researcher
+    orcid: ""
+
+type: software
+
+abstract: >-
+  An independent interdisciplinary research project investigating
+  machine-learning methods for severe-storm analysis and tornadogenesis.
+  The project integrates weather radar data processing, dual-polarization
+  radar segmentation, storm-object tracking, early-window structural
+  feature analysis, environmental data sampling, and radar nowcasting.
+  It provides reproducible experimental infrastructure for evaluating
+  machine-learning approaches to storm evolution and potential
+  tornadogenesis, including documented negative results and limitations.
+  The research is exploratory and does not constitute an operational
+  tornado-warning or prediction system.
+
+keywords:
+  - Machine Learning
+  - Tornadogenesis
+  - Severe Weather
+  - Meteorology
+  - Weather Radar
+  - NEXRAD
+  - Radar Segmentation
+  - Storm Tracking
+  - Nowcasting
+  - Scientific Computing
+  - Reproducible Research
+
+license: MIT
+
+repository-code: >-
+  https://github.com/noble3212/Machine-Learning-with-tornadogenesis-research-and-future-predictions
+
+url: >-
+  https://github.com/noble3212/Machine-Learning-with-tornadogenesis-research-and-future-predictions
