@@ -1,3 +1,4 @@
+
 cff-version: 1.2.0
 message: >-
   If you use this software, research pipeline, methodology, or findings,
@@ -8,9 +9,8 @@ title: >-
   An Open Research Pipeline for Severe-Storm Analysis
 
 authors:
-    given-names: noble
+  - given-names: Noble
     affiliation: Independent Researcher
-    orcid: ""
 
 type: software
 
@@ -46,3 +46,4 @@ repository-code: >-
 
 url: >-
   https://github.com/noble3212/Machine-Learning-with-tornadogenesis-research-and-future-predictions
+
